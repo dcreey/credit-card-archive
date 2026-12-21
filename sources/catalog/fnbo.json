@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://www.fnbo.com/personal-banking/checking/debit-cards",
+    "texts": [
+      "Debit Cards",
+      "Find Your Design"
+    ],
+    "from": "https://www.fnbo.com/credit-cards/"
+  },
+  {
+    "url": "https://www.fnbo.com/personal-banking/credit-cards",
+    "texts": [
+      "View All Credit Cards",
+      "Credit Card"
+    ],
+    "from": "https://www.fnbo.com/credit-cards/"
+  },
+  {
+    "url": "https://www.fnbo.com/personal-banking/credit-cards/fico-score",
+    "texts": [
+      "FICO Credit Score"
+    ],
+    "from": "https://www.fnbo.com/credit-cards/"
+  },
+  {
+    "url": "https://www.fnbo.com/small-business/credit-cards/evergreen",
+    "texts": [
+      "Evergreen® Business Edition® Credit Card"
+    ],
+    "from": "https://www.fnbo.com/credit-cards/"
+  },
+  {
+    "url": "https://www.fnbo.com/small-business/credit-cards/secured-business-edition",
+    "texts": [
+      "Business Edition® Secured Mastercard® Credit Card"
+    ],
+    "from": "https://www.fnbo.com/credit-cards/"
+  },
+  {
+    "url": "https://www.fnbo.com/commercial-banking/credit-cards",
+    "texts": [
+      "Commercial Card"
+    ],
+    "from": "https://www.fnbo.com/credit-cards/"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "url": "https://www.cardless.com/customers/coinbase",
+    "texts": [
+      "Coinbase"
+    ],
+    "from": "https://www.cardless.com/"
+  },
+  {
+    "url": "https://www.cardless.com/customers/latam-airlines",
+    "texts": [
+      "LATAM Airlines Delivering 40%+ more new accounts than its previous U.S. Bank program.",
+      "LATAM Airlines"
+    ],
+    "from": "https://www.cardless.com/"
+  },
+  {
+    "url": "https://www.cardless.com/customers/qatar-airways",
+    "texts": [
+      "Qatar Airways"
+    ],
+    "from": "https://www.cardless.com/"
+  },
+  {
+    "url": "https://www.cardless.com/customers/alibaba",
+    "texts": [
+      "Alibaba.com"
+    ],
+    "from": "https://www.cardless.com/"
+  },
+  {
+    "url": "https://www.cardless.com/customers/avianca-lifemiles",
+    "texts": [
+      "Avianca Lifemiles"
+    ],
+    "from": "https://www.cardless.com/"
+  },
+  {
+    "url": "https://www.cardless.com/customers/tap-air-portugal",
+    "texts": [
+      "TAP Air Portugal"
+    ],
+    "from": "https://www.cardless.com/"
+  }
+]

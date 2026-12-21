@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card Benefits (proof of concept)</title>
+<link rel="alternate" type="application/json" href="data/cards.json">
+<style>
+  :root {
+    --paper: #f6f4ee; --ink: #1b1b18; --muted: #5f5d55; --line: #dedad0; --accent: #2f6b3a; --warn: #9a5b00;
+    --serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #141412; --ink: #ecebe5; --muted: #a3a197; --line: #33322d; --accent: #7cc28a; --warn: #e0a04a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--sans); }
+  a { color: var(--accent); }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid var(--line); padding: 28px 0 20px; }
+  h1 { font: 400 34px/1.15 var(--serif); margin: 0 0 6px; }
+  h2 { font: 400 24px var(--serif); margin: 40px 0 8px; }
+  .lede, .muted { color: var(--muted); }
+  .tag { font: 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 16px; margin: 12px 0; }
+  .picker label { display: flex; gap: 8px; align-items: baseline; cursor: pointer; }
+  .picker small { color: var(--muted); }
+  .find { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 8px 0; }
+  .find input[type=search] { flex: 1 1 320px; font: 16px var(--sans); padding: 9px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink); }
+  .chip { display: inline-flex; gap: 6px; align-items: center; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 2px 10px; margin: 2px 4px 2px 0; font-size: 13px; cursor: pointer; background: none; font-weight: 400; }
+  .dim { opacity: .55; }
+  .issuer { grid-column: 1 / -1; font: 12px var(--mono); color: var(--muted); text-transform: uppercase; margin-top: 10px; }
+  .ask { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0; padding: 14px; border: 1px solid var(--line); border-radius: 8px; }
+  button { font: 600 14px var(--sans); padding: 8px 14px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--paper); cursor: pointer; }
+  button.ghost { background: transparent; color: var(--accent); }
+  button:disabled { opacity: .4; cursor: default; }
+  select { font: 14px var(--sans); padding: 7px; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); max-width: 100%; }
+  .card { border-top: 1px solid var(--line); padding: 16px 0; }
+  .card h3 { font: 600 18px var(--sans); margin: 0; }
+  .card .fee { color: var(--muted); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font: 12px var(--mono); text-transform: uppercase; color: var(--muted); font-weight: 400; }
+  td.n { font-family: var(--mono); white-space: nowrap; }
+  .unk { color: var(--warn); }
+  .pill { font: 12px var(--mono); padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line); white-space: nowrap; }
+  .ok { color: var(--accent); border-color: var(--accent); }
+  .part { color: var(--warn); border-color: var(--warn); }
+  .note { font-size: 13px; color: var(--muted); }
+  .totals { font-family: var(--mono); font-size: 14px; }
+  .state { font-size: 13px; margin: 4px 0 0; }
+  .state.warn { color: var(--warn); }
+  .bad { color: var(--warn); border-color: var(--warn); }
+  .scroll { overflow-x: auto; }
+  footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 20px 0 40px; color: var(--muted); font-size: 14px; }
+  #toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 6px; font-size: 14px; display: none; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Proof of concept · pages checked <span id="checked"></span></div>
+  <h1>Card benefits, read from the issuers' own pages</h1>
+  <p class="lede">Pick the cards you have. See every credit and when it resets, or hand the list to the AI assistant you use. Nothing you pick leaves this page unless you press an Ask button. No accounts, no tracking.</p>
+</div></header>
+
+<main class="wrap">
+  <h2>Your cards</h2>
+  <div class="find">
+    <input id="search" type="search" placeholder="Search 240+ cards: issuer, airline, hotel, store…" aria-label="Search cards" autocomplete="off">
+    <label><input type="checkbox" id="onlyDetailed"> Only cards with full details</label>
+    <label><input type="checkbox" id="showBiz"> Include business cards</label>
+    <label><input type="checkbox" id="showStore"> Include store-only cards</label>
+  </div>
+  <p class="note" id="chosen"></p>
+  <div class="picker" id="picker"></div>
+
+  <div class="ask">
+    <select id="question" aria-label="Question to ask">
+      <option value="credits">Which credits should I use before they reset?</option>
+      <option value="which">Which of my cards should I use for each kind of purchase?</option>
+      <option value="keep">Is each card worth its annual fee for me?</option>
+      <option value="gap">What kind of card would fill the gaps in my wallet?</option>
+    </select>
+    <button data-llm="claude">Ask Claude</button>
+    <button data-llm="chatgpt">Ask ChatGPT</button>
+    <button data-llm="gemini" class="ghost" title="Gemini has no link that fills in a prompt, so this copies it for you to paste">Copy for Gemini</button>
+    <button data-llm="copy" class="ghost">Copy prompt</button>
+    <span class="note" style="flex-basis:100%">Shopping for a new card instead? <button id="shop" class="ghost" type="button">Help me pick a card</button> asks your assistant about your spending, using every card here. Then press an Ask button.</span>
+    <span class="note" id="asknote"></span>
+  </div>
+
+  <div id="wallet"></div>
+
+  <h2>Page health</h2>
+  <p class="muted">A scheduled job re-reads every listed card's official page each day, and each issuer's list of cards each week. If a page stops loading, moves, or blocks the job, the card is flagged here and on its entry above, and its last good details stay up. If a page's benefit text changes, the card is flagged until its details are read again and checked.</p>
+  <p id="runsum" class="totals"></p>
+  <div class="scroll"><table id="problems"></table></div>
+
+  <h2>How much could be read automatically?</h2>
+  <p class="muted">One question for this proof of concept: for how many cards can a script get <em>all</em> the details from the issuer's public page, with no login? Each card's official page was fetched once with a plain request and once with headless Chrome, then the text was read by Claude. A card counts as complete when its fee, earn rates and every credit's amount, reset period and whether it needs activating are all on the page.</p>
+  <p id="summary" class="totals"></p>
+  <div class="scroll"><table id="coverage"></table></div>
+
+  <h2>All cards offered today</h2>
+  <p class="muted" id="catsum"></p>
+  <div class="scroll"><table id="catalog"></table></div>
+
+  <h2>For AI assistants</h2>
+  <p class="muted">The data is two files: <a href="data/catalog.json">data/catalog.json</a> (every card each issuer lists today) and <a href="data/cards.json">data/cards.json</a> (full details, so far for <span id="ndetail"></span> cards), plus <a href="data/health.json">data/health.json</a> (whether each card's page loaded on the last check, and when its benefits last changed). A scheduled job refreshes them, a person reviews each change to the details, and a CDN caches them. See <a href="llms.txt">llms.txt</a>.</p>
+</main>
+
+<footer><div class="wrap">Not financial advice. Terms change often; each card links to its source page. A Useful AI Lab experiment.</div></footer>
+<div id="toast"></div>
+
+<script>
+(async function () {
+  const get = async (u, fallback) => { try { const r = await fetch(u); return r.ok ? await r.json() : fallback; } catch { return fallback; } };
+  const [data, catalog, health, listings] = await Promise.all([get('data/cards.json'), get('data/catalog.json'), get('data/health.json', { cards: {} }), get('data/listings.json', { issuers: {} })]);
+  const cards = data.cards;
+  const byId = Object.fromEntries(cards.map((c) => [c.id, c]));
+  // Catalog entries point at their detailed record (matched by URL) when one exists.
+  const norm = (u) => u.replace(/\/$/, '');
+  const detailByUrl = Object.fromEntries(cards.map((c) => [norm(c.url), c]));
+  const all = catalog.cards.map((k) => ({ ...k, detail: detailByUrl[norm(k.url)] }));
+  const byKey = Object.fromEntries(all.map((k) => [k.id, k]));
+  const KEY = 'cards.selected.v2';
+  let selected = new Set(JSON.parse(localStorage.getItem(KEY) || '[]').filter((id) => byKey[id]));
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const money = (n) => n == null ? '' : '$' + (Number.isInteger(n) ? n : n.toFixed(2));
+  $('#checked').textContent = health.run ? health.run.date.slice(0, 10) : data.checked;
+  $('#ndetail').textContent = cards.length;
+  const day = (iso) => (iso ? iso.slice(0, 10) : 'never');
+  const WHY = { blocked: 'the site refused the request', gone: 'the page no longer exists', degraded: "the page loaded without the card's terms", error: 'the page did not load' };
+  // What we know about a card's page: is it loading, and do its details still match it?
+  function pageState(k) {
+    const h = health.cards[k.id];
+    const d = k.detail;
+    const out = [];
+    if (h && h.status !== 'ok') out.push({ warn: true, text: `The issuer's page has not loaded since ${day(h.since)} (${WHY[h.status] || h.status}${h.note ? ': ' + h.note : ''}). ${d ? `These details are from ${h.lastOk ? day(h.lastOk) : 'an earlier read'}; check the source before relying on them.` : ''}` });
+    else if (h && d && h.detailsStale) out.push({ warn: true, text: `The issuer's page changed on ${h.changed}, after these details were read. Check the source; an update is waiting for review.` });
+    else if (h) out.push({ warn: false, text: `Page read ${day(h.lastOk)}${h.changed && h.changed !== day(h.lastOk) ? `; benefits unchanged since ${h.changed}` : ''}.` });
+    if (d && d.reviewed === false) out.push({ warn: true, text: 'Details read automatically by Claude and not yet checked by a person.' });
+    return out;
+  }
+  const stateHtml = (k) => pageState(k).map((x) => `<p class="state${x.warn ? ' warn' : ''}">${x.warn ? '⚠ ' : ''}${esc(x.text)}</p>`).join('');
+  const flagged = (k) => pageState(k).some((x) => x.warn);
+  const listed = all.filter((k) => k.status === 'listed');
+  $('#search').placeholder = `Search ${listed.length} cards: issuer, airline, hotel, store…`;
+  const save = () => localStorage.setItem(KEY, JSON.stringify([...selected]));
+
+  function renderPicker() {
+    const q = $('#search').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const list = all.filter((k) => (k.status === 'listed' || q.length) && ($('#showBiz').checked || !k.business || selected.has(k.id)) && ($('#showStore').checked || !k.storeOnly || selected.has(k.id)) && (!$('#onlyDetailed').checked || k.detail)
+      && q.every((w) => (k.issuer + ' ' + k.name + ' ' + k.id).toLowerCase().includes(w)));
+    let html = '', last = '';
+    for (const k of list) {
+      if (k.issuer !== last) { html += `<div class="issuer">${esc(k.issuer)}</div>`; last = k.issuer; }
+      const tag = k.status === 'closed' ? `closed ${esc(k.closed)}` : k.detail ? (k.detail.annualFee ? '$' + k.detail.annualFee : '$0') + ' · details' : k.program ? 'program' : '';
+      html += `<label class="${k.detail || selected.has(k.id) ? '' : 'dim'}"><input type="checkbox" value="${k.id}" ${selected.has(k.id) ? 'checked' : ''}> <span>${esc(k.name)}${k.business ? ' <small>business</small>' : ''}${k.storeOnly ? ' <small>store only</small>' : ''} <small>${tag}</small>${flagged(k) ? ' <small class="unk" title="See the warning on the card">⚠</small>' : ''}</span></label>`;
+    }
+    $('#picker').innerHTML = html || '<p class="muted">No cards match.</p>';
+    $('#chosen').innerHTML = selected.size ? 'Picked: ' + [...selected].map((id) => `<button class="chip" data-id="${id}" title="Remove">${esc(byKey[id].name)} ×</button>`).join('') : `Showing ${list.length} of ${all.length}. Faded cards are listed by their issuer but their details haven't been read yet.`;
+  }
+  ['#search', '#onlyDetailed', '#showBiz', '#showStore'].forEach((s) => $(s).addEventListener('input', renderPicker));
+  $('#picker').addEventListener('change', (e) => {
+    e.target.checked ? selected.add(e.target.value) : selected.delete(e.target.value);
+    save(); renderPicker(); renderWallet();
+  });
+  $('#chosen').addEventListener('click', (e) => {
+    if (!e.target.dataset.id) return;
+    selected.delete(e.target.dataset.id); save(); renderPicker(); renderWallet();
+  });
+
+  function creditRow(cr) {
+    const act = cr.activation === true ? 'Yes' : cr.activation === false ? 'No' : '<span class="unk">Not stated</span>';
+    const amt = cr.each && cr.perYear ? `${money(cr.each)} → ${money(cr.perYear)}/yr` : cr.perYear ? `${money(cr.perYear)}/yr` : money(cr.each);
+    return `<tr><td>${esc(cr.name)}${cr.note ? `<div class="note">${esc(cr.note)}</div>` : ''}</td><td class="n">${amt}</td><td>${esc(data.periods[cr.period] || cr.period)}</td><td>${act}</td><td class="n">${cr.ends || ''}</td></tr>`;
+  }
+
+  function renderWallet() {
+    const picked = all.filter((k) => selected.has(k.id));
+    const mine = picked.filter((k) => k.detail).map((k) => k.detail);
+    const entryOf = Object.fromEntries(picked.filter((k) => k.detail).map((k) => [k.detail.id, k]));
+    const bare = picked.filter((k) => !k.detail);
+    document.querySelectorAll('.ask button[data-llm]').forEach((b) => (b.disabled = !shopping && !mine.length));
+    if (!picked.length) { $('#wallet').innerHTML = '<p class="muted">Pick a card above to see its credits.</p>'; return; }
+    const fees = mine.reduce((s, c) => s + (c.annualFee || 0), 0);
+    const credits = mine.reduce((s, c) => s + c.credits.reduce((t, cr) => t + (cr.perYear || 0), 0), 0);
+    let out = `<p class="totals">${picked.length} card${picked.length > 1 ? 's' : ''}${bare.length ? ` (${bare.length} without details yet)` : ''} · annual fees ${money(fees)} · credits if you use every one ${money(credits)}/yr</p>`;
+    for (const c of mine) {
+      out += `<div class="card"><h3>${esc(c.issuer)} ${esc(c.name)}</h3><div class="fee">${c.closed ? esc(c.closed) : `Annual fee ${money(c.annualFee)}${c.feeNote ? ' (' + esc(c.feeNote) + ')' : ''}`} · <a href="${esc(c.url)}" rel="noopener">source</a></div>${stateHtml(entryOf[c.id])}`;
+      if (c.earn.length) out += `<p class="note">${c.earn.map((e) => `<b>${e.rate}${e.unit}</b> ${esc(e.on)}${e.ends ? ' (to ' + e.ends + ')' : ''}`).join(' · ')}</p>`;
+      if (c.rotating && c.rotating.length) out += `<p class="note">${c.rotating.map((r) => (typeof r === 'string' ? esc(r) : `<b>${esc(r.quarter)}:</b> ${esc(r.categories)}`)).join('<br>')}</p>`;
+      if (c.credits.length) out += `<div class="scroll"><table><tr><th>Credit</th><th>Amount</th><th>Resets</th><th>Activate?</th><th>Ends</th></tr>${c.credits.map(creditRow).join('')}</table></div>`;
+      if (c.perks.length) out += `<p class="note">Also: ${c.perks.map(esc).join(' · ')}</p>`;
+      out += '</div>';
+    }
+    for (const k of bare) out += `<div class="card"><h3>${esc(k.issuer)} ${esc(k.name)}</h3><div class="fee">${k.status === 'closed' ? 'Closed to new applicants ' + esc(k.closed) + '. ' + esc(k.note || '') : 'Listed by the issuer today; details not read yet.'} · <a href="${esc(k.url)}" rel="noopener">${k.status === 'closed' ? 'source' : "issuer's page"}</a></div>${k.status === 'closed' ? '' : stateHtml(k)}</div>`;
+    $('#wallet').innerHTML = out;
+  }
+
+  // Coverage: what the public page gave us for each card
+  function coverage(c) {
+    if (c.closed) return { level: 'closed', missing: ['card discontinued'] };
+    const missing = [];
+    if (c.annualFee == null) missing.push('annual fee');
+    if (!c.earn.length) missing.push('earn rates');
+    const noAct = c.credits.filter((cr) => cr.activation == null).length;
+    if (noAct) missing.push(`activation for ${noAct} of ${c.credits.length} credits`);
+    for (const g of c.gaps || []) missing.push(g);
+    return { level: missing.length ? 'partial' : 'complete', missing };
+  }
+  const rows = cards.map((c) => ({ c, ...coverage(c) }));
+  const open = rows.filter((r) => r.level !== 'closed');
+  const basics = open.filter((r) => r.c.annualFee != null && r.c.earn.length).length;
+  const withCredits = open.filter((r) => r.c.credits.length);
+  const credOk = withCredits.filter((r) => r.c.credits.every((x) => x.activation != null)).length;
+  const premium = open.filter((r) => r.c.annualFee >= 300);
+  const premOk = premium.filter((r) => r.level === 'complete').length;
+  const chrome = cards.filter((c) => c.fetch === 'chrome').length;
+  const air = open.filter((r) => r.c.airline);
+  const airOk = air.filter((r) => r.level === 'complete').length;
+  $('#summary').innerHTML = [
+    `Fees and earn rates: ${basics} of ${open.length} open cards`,
+    `Every credit's amount, reset and activation: ${credOk} of ${withCredits.length} cards that have credits`,
+    `Fully complete premium cards ($300+ fee): ${premOk} of ${premium.length}`,
+    `Airline cards: ${air.length} read, ${airOk} complete, the rest with gaps listed below`,
+    `Fetching: ${cards.length - chrome} pages readable with a plain request, ${chrome} needed headless Chrome, 0 blocked (from a home internet connection; a scheduled job runs from data-center addresses, which get blocked more often, and that is untested)`,
+    `1 card (Citi Custom Cash) was discontinued in May 2026`,
+  ].map(esc).join('<br>');
+  $('#coverage').innerHTML = '<tr><th>Card</th><th>Result</th><th>Fetch</th><th>Credits</th><th>What was missing</th></tr>' + rows.map(({ c, level, missing }) =>
+    `<tr><td>${esc(c.issuer)} ${esc(c.name)}</td><td><span class="pill ${level === 'complete' ? 'ok' : 'part'}">${level}</span></td><td>${c.fetch === 'chrome' ? 'headless Chrome' : 'plain request'}${c.fetchNote ? `<div class="note">${esc(c.fetchNote)}</div>` : ''}</td><td class="n">${c.credits.length}</td><td class="note">${missing.map(esc).join('; ')}</td></tr>`).join('');
+
+  // Ask an assistant: the prompt holds the card names and their entries from the dataset, nothing else.
+  const QUESTIONS = {
+    credits: 'List every credit I should use, grouped by when it resets (monthly, quarterly, half-yearly, yearly), and flag any that need activating or end soon.',
+    which: 'Tell me which of my cards to use for each common kind of purchase (dining, groceries, gas, travel, streaming, everything else).',
+    keep: 'For each card with an annual fee, ask me which credits and perks I actually use, then tell me whether the card is worth keeping.',
+    shop: 'I am shopping for a new credit card. First ask me about my monthly spending by category, which airlines and hotels I use, whether I pay a balance, and which perks I would actually use. Then rank the cards below by value to me after annual fees, and explain the trade-offs. Use only this data; do not recommend sign-up links.',
+    gap: 'Looking at what my cards cover, which spending categories am I under-rewarded on, and what kind of card would fill that gap? Do not recommend specific sign-up links.',
+  };
+  // One short line per card keeps the prompt small enough for a link.
+  function compact(c) {
+    if (c.closed) return `${c.issuer} ${c.name}: ${c.closed}`;
+    const cr = c.credits.map((x) => `${x.name} ${x.perYear ? money(x.perYear) + '/yr' : money(x.each)} (${x.period}${x.each && x.perYear ? ', ' + money(x.each) + ' each' : ''}${x.activation ? ', activate' : ''}${x.ends ? ', ends ' + x.ends : ''})`);
+    return `${c.issuer} ${c.name}: fee ${money(c.annualFee)}${c.feeNote ? ' (' + c.feeNote + ')' : ''}. Earn: ${c.earn.map((e) => e.rate + e.unit + ' ' + e.on).join('; ')}.${cr.length ? ' Credits: ' + cr.join('; ') + '.' : ''}${c.perks.length ? ' Perks: ' + c.perks.join('; ') + '.' : ''} Source: ${c.url}`;
+  }
+  let shopping = false;
+  function prompt() {
+    const head = `Card data taken from each issuer's public page (pages last checked ${health.run ? day(health.run.date) : data.checked}). Terms change, so say if something looks out of date.`;
+    if (shopping) return `${QUESTIONS.shop}\n\n${head}\n${cards.filter((c) => !c.closed).map(compact).join('\n')}\n\nThese ${listed.length - cards.length} other cards are also offered today, details not collected yet (look up any that fit): ${listed.filter((k) => !k.detail).map((k) => k.issuer + ' ' + k.name).join('; ')}`;
+    const picked = all.filter((k) => selected.has(k.id));
+    const caveat = (k) => { const w = pageState(k).filter((x) => x.warn); return w.length ? ` (Warning: ${w.map((x) => x.text).join(' ')})` : ''; };
+    const lines = picked.map((k) => (k.detail ? compact(k.detail) : `${k.issuer} ${k.name}: details not collected yet; read them from the issuer's page ${k.url}`) + caveat(k));
+    return `I have these credit cards: ${picked.map((k) => k.issuer + ' ' + k.name).join(', ')}.\n\n${QUESTIONS[$('#question').value]}\n\n${head}\n${lines.join('\n')}`;
+  }
+  $('#shop').addEventListener('click', () => {
+    shopping = !shopping;
+    $('#shop').textContent = shopping ? 'Back to my cards' : 'Help me pick a card';
+    $('#question').disabled = shopping;
+    document.querySelectorAll('.ask button[data-llm]').forEach((b) => (b.disabled = !shopping && !selected.size));
+    toast(shopping ? 'Shopping mode: the Ask buttons now compare every card.' : 'Back to your cards.');
+  });
+  const toast = (t) => { const el = $('#toast'); el.textContent = t; el.style.display = 'block'; setTimeout(() => (el.style.display = 'none'), 2500); };
+  document.querySelector('.ask').addEventListener('click', async (e) => {
+    const llm = e.target.dataset && e.target.dataset.llm;
+    if (!llm) return;
+    const p = prompt();
+    const home = { claude: 'https://claude.ai/new', chatgpt: 'https://chatgpt.com/' }[llm];
+    if (home && encodeURIComponent(p).length < 8000) return window.open(home + '?q=' + encodeURIComponent(p), '_blank', 'noopener');
+    if (home) { await navigator.clipboard.writeText(p); toast('Prompt is too long for a link, so it was copied. Paste it in.'); return window.open(home, '_blank', 'noopener'); }
+    await navigator.clipboard.writeText(p);
+    if (llm === 'gemini') { toast('Prompt copied. Paste it into Gemini.'); window.open('https://gemini.google.com/app', '_blank', 'noopener'); }
+    else toast('Prompt copied.');
+  });
+  $('#asknote').textContent = 'Sends only the card names you picked and their public details.';
+
+  // Catalog summary by issuer
+  const iss = {};
+  for (const k of all) { const r = (iss[k.issuer] ||= { listed: 0, biz: 0, detail: 0, closed: 0 }); if (k.status === 'closed') r.closed++; else { r.listed++; if (k.business) r.biz++; if (k.detail) r.detail++; } }
+  $('#catsum').textContent = `${listed.length} cards listed today on the "all cards" pages of ${Object.keys(iss).length} issuers, checked ${catalog.checked}. "Listed" means the issuer links it from its own card list today; a card that disappears on a later check is marked no longer listed. Also included: ${all.filter((k) => k.source).length} well-known cards sold on the partner's own site (Apple, PayPal, Venmo, Target and others), each page checked to load. Not covered yet: most store cards (Synchrony, Bread and others run hundreds; only their general-use cards are here), most credit unions, and banks whose card pages the script couldn't read (USAA, KeyBank, Santander, Alliant), plus Robinhood, Lowe's, Mission Lane and Upgrade, whose pages didn't load or moved.`;
+  $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed today</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([n, r]) => `<tr><td>${esc(n)}</td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
+  // Page health: the last scheduled check, and every card that needs a person's attention.
+  if (health.run) {
+    const r = health.run;
+    const lf = Object.entries(listings.issuers || {}).filter(([, v]) => v.status !== 'ok');
+    $('#runsum').innerHTML = [
+      `Last check ${day(r.date)}, from ${r.from}: ${r.ok} of ${r.pages} card pages read (${r.plain} with a plain request, ${r.chrome} with headless Chrome)`,
+      `Not read: ${r.blocked} blocked, ${r.gone} gone, ${r.degraded} loaded without the card's terms, ${r.error} other errors`,
+      `Details waiting for a re-read after the page changed: ${r.stale}`,
+      !Object.keys(listings.issuers || {}).length ? 'Issuer card lists: not re-checked by the job yet' : lf.length ? `Issuer card lists that failed to load (previous list kept): ${lf.map(([k, v]) => k + ' (' + v.note + ')').join('; ')}` : `Issuer card lists: all ${Object.keys(listings.issuers).length} loaded`,
+    ].map(esc).join('<br>');
+    // Cards whose page failed or changed after their details were read. (Details not yet reviewed show on the card itself.)
+    const probs = all.filter((k) => { const h = health.cards[k.id]; return k.status === 'listed' && h && (h.status !== 'ok' || (k.detail && h.detailsStale)); })
+      .sort((a, b) => (health.cards[b.id].failStreak || 0) - (health.cards[a.id].failStreak || 0));
+    $('#problems').innerHTML = probs.length ? '<tr><th>Card</th><th>State</th><th>Since</th><th>Failed checks in a row</th><th>What happened</th></tr>' + probs.map((k) => {
+      const h = health.cards[k.id] || {};
+      const st = h.status !== 'ok' ? h.status : 'changed';
+      return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a></td><td><span class="pill bad">${st}</span></td><td class="n">${h.status !== 'ok' ? day(h.since) : h.changed || ''}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
+    }).join('') : '<tr><td class="note">Every listed card\'s page loaded on the last check, and no details are out of date.</td></tr>';
+  } else $('#runsum').textContent = 'No scheduled check has run yet.';
+  renderPicker();
+  renderWallet();
+})();
+</script>
+</body>
+</html>

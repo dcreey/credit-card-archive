@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://www.firsttechfed.com/bank/digital-banking/manage-cards",
+    "texts": [
+      "Manage Cards"
+    ],
+    "from": "https://www.firsttechfed.com/credit-cards"
+  },
+  {
+    "url": "https://www.firsttechfed.com/borrow/credit-cards",
+    "texts": [
+      "Credit Cards"
+    ],
+    "from": "https://www.firsttechfed.com/credit-cards"
+  }
+]

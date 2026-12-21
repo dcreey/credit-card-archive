@@ -1,0 +1,39 @@
+[
+  {
+    "url": "https://www.citizensbank.com/credit-cards/overview.aspx",
+    "texts": [
+      "Compare Credit Cards"
+    ],
+    "from": "https://www.citizensbank.com/credit-cards/overview.aspx"
+  },
+  {
+    "url": "https://www.citizensbank.com/credit-cards/summit-reserve.aspx",
+    "texts": [
+      "Citizens Summit Reserve® World Elite Mastercard®",
+      "on the Citizens Summit Reserve® World Elite Mastercard ®",
+      "website"
+    ],
+    "from": "https://www.citizensbank.com/credit-cards/overview.aspx"
+  },
+  {
+    "url": "https://www.citizensbank.com/credit-cards/summit.aspx",
+    "texts": [
+      "Citizens Summit® World Mastercard®"
+    ],
+    "from": "https://www.citizensbank.com/credit-cards/overview.aspx"
+  },
+  {
+    "url": "https://www.citizensbank.com/credit-cards/spring.aspx",
+    "texts": [
+      "Citizens Spring® World Mastercard®"
+    ],
+    "from": "https://www.citizensbank.com/credit-cards/overview.aspx"
+  },
+  {
+    "url": "https://www.citizensbank.com/credit-cards/amp.aspx",
+    "texts": [
+      "Citizens Amp® Mastercard®"
+    ],
+    "from": "https://www.citizensbank.com/credit-cards/overview.aspx"
+  }
+]

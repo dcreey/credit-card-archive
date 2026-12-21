@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://www.schoolsfirstfcu.org/products/checking-savings/debit-mastercard/",
+    "texts": [
+      "Debit Mastercard"
+    ],
+    "from": "https://www.schoolsfirstfcu.org/credit-cards"
+  },
+  {
+    "url": "https://www.schoolsfirstfcu.org/products/credit-cards-personal-loans/personal-loan/",
+    "texts": [
+      "Personal Loan"
+    ],
+    "from": "https://www.schoolsfirstfcu.org/credit-cards"
+  },
+  {
+    "url": "https://www.schoolsfirstfcu.org/products/credit-cards-personal-loans/overdraft-protection/",
+    "texts": [
+      "Overdraft Protection"
+    ],
+    "from": "https://www.schoolsfirstfcu.org/credit-cards"
+  },
+  {
+    "url": "https://www.schoolsfirstfcu.org/products/credit-cards-personal-loans/credit-cards/",
+    "texts": [
+      "All Cards"
+    ],
+    "from": "https://www.schoolsfirstfcu.org/credit-cards"
+  },
+  {
+    "url": "https://www.schoolsfirstfcu.org/products/just-for-school-employees/credit-card/",
+    "texts": [
+      "School Employee Credit Card"
+    ],
+    "from": "https://www.schoolsfirstfcu.org/credit-cards"
+  },
+  {
+    "url": "https://www.schoolsfirstfcu.org/products/credit-cards-personal-loans/credit-cards/better-than-average/",
+    "texts": [
+      "You’re Better Than Average"
+    ],
+    "from": "https://www.schoolsfirstfcu.org/credit-cards"
+  }
+]

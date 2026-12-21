@@ -1,0 +1,53 @@
+[
+  {
+    "url": "https://www.huntington.com/Personal/credit-card",
+    "texts": [
+      "Credit Card",
+      "Compare Credit Card Accounts & Apply",
+      "Credit cards"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  },
+  {
+    "url": "https://www.huntington.com/Personal/checking/platinum-debit-card",
+    "texts": [
+      "Platinum Debit Card"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  },
+  {
+    "url": "https://www.huntington.com/Personal/credit-card/cash-back-card",
+    "texts": [
+      "Huntington® Cashback Credit Card"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  },
+  {
+    "url": "https://www.huntington.com/Personal/credit-card/voice-rewards-credit-card",
+    "texts": [
+      "Huntington Voice Rewards Credit Card"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  },
+  {
+    "url": "https://www.huntington.com/Personal/credit-card/secured-credit-card",
+    "texts": [
+      "Huntington® Secured Credit Card"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  },
+  {
+    "url": "https://www.huntington.com/Personal/credit-card/voice-low-rate-credit-card",
+    "texts": [
+      "Huntington Voice Credit Card®"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  },
+  {
+    "url": "https://www.huntington.com/Personal/credit-card/osu-credit-card",
+    "texts": [
+      "The Ohio State Voice Credit Card®"
+    ],
+    "from": "https://www.huntington.com/Personal/credit-cards"
+  }
+]

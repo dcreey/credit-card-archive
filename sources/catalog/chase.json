@@ -1,0 +1,407 @@
+[
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire",
+    "texts": [
+      "Chase Sapphire (3) Opens Chase Sapphire brands page in the same window.",
+      "Chase Sapphire ® (3) Opens Chase Sapphire Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom",
+    "texts": [
+      "Chase Freedom (3) Opens Chase Freedom brands page in the same window.",
+      "Chase Freedom ® (3) Opens Chase Freedom Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+    "texts": [
+      "Slate Opens Slate brands page in the same window",
+      "Slate ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest",
+    "texts": [
+      "Southwest (5) Opens Southwest brands page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united",
+    "texts": [
+      "United (6) Opens United brands page in the same window.",
+      "United (6) Opens United Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy",
+    "texts": [
+      "Marriott Bonvoy (3) Opens Marriott Bonvoy brands page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/avios",
+    "texts": [
+      "British Airways/Avios (3) Opens Avios brands page in the same window.",
+      "British Airways/ Avios (3) Opens Avios Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/disney",
+    "texts": [
+      "Disney (3) Opens Disney brands page in the same window.",
+      "Disney ® (3) Opens Disney Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg",
+    "texts": [
+      "IHG (4) Opens IHG brands page in the same window.",
+      "IHG ® (4) Opens IHG Rewards Club Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt",
+    "texts": [
+      "World of Hyatt (2) Opens World of Hyatt brands page in the same window.",
+      "World of Hyatt (2) Opens World of Hyatt Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/chaseforbusiness",
+    "texts": [
+      "Chase for Business (5) Opens Ink Business brands page in the same window.",
+      "Chase for Business (5) Opens Chase for Business page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon",
+    "texts": [
+      "Amazon (2) Opens Amazon brands page in the same window.",
+      "Amazon (2) Opens Amazon Credit Cards category page in the same window."
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+    "texts": [
+      "Air Canada Opens Air Canada page in the same window.",
+      "Air Canada Aeroplan ® Card Links to product page",
+      "See details Opens Aeroplan(Registered Trademark) Card product page in the same window",
+      "Air Canada AEROPLAN ® Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
+    "texts": [
+      "DoorDash Opens DoorDash page in the same window.",
+      "DoorDash Rewards Mastercard ® Links to product page",
+      "DoorDash Rewards Mastercard ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
+    "texts": [
+      "Instacart Opens DoorDash page in the same window.",
+      "Instacart Opens Instacart page in the same window.",
+      "Instacart Mastercard ® Links to product page",
+      "Instacart Mastercard ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+    "texts": [
+      "Chase Sapphire Preferred ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "texts": [
+      "Chase Sapphire Reserve ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "texts": [
+      "Chase Freedom Unlimited ® Credit Card Links to product page",
+      "Chase Freedom Unlimited ® credit card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "texts": [
+      "Chase Freedom Flex ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+    "texts": [
+      "Chase Freedom Rise ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+    "texts": [
+      "United SM Explorer Card Links to product page",
+      "See details Opens United (Service Mark)Explorer Card product page in the same window",
+      "United SM Explorer Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+    "texts": [
+      "United Quest SM Card Links to product page",
+      "See details Opens United Quest(Service Mark) card product page in the same window",
+      "United Quest SM Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+    "texts": [
+      "United Gateway SM Card Links to product page",
+      "See details Opens United Gateway Credit Card product page in the same window",
+      "UNITED GATEWAY SM CREDIT CARD Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+    "texts": [
+      "United Club SM Card Links to product page",
+      "See details Opens United Club(Service Mark) Card product page in the same window",
+      "United Club SM Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+    "texts": [
+      "Southwest Rapid Rewards ® Plus Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+    "texts": [
+      "Southwest Rapid Rewards ® Priority Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+    "texts": [
+      "Southwest Rapid Rewards ® Premier Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+    "texts": [
+      "Marriott Bonvoy Boundless ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+    "texts": [
+      "Marriott Bonvoy Bountiful ® Credit Card Links to product page",
+      "MARRIOTT BONVOY BOUNTIFUL ® credit card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+    "texts": [
+      "Marriott Bonvoy Bold ® Credit Card Links to product page",
+      "Marriott Bonvoy Bold ® credit card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+    "texts": [
+      "IHG One Rewards Premier Select Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+    "texts": [
+      "IHG One Rewards Premier Credit Card Links to product page",
+      "See details Opens IHG One Rewards Premier credit card product page in the same window"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+    "texts": [
+      "IHG One Rewards Credit Card Links to product page",
+      "See details Opens IHG One Rewards Credit card product page in the same window"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+    "texts": [
+      "World of Hyatt Credit Card Links to product page",
+      "See details Opens World of Hyatt Credit Card product page in the same window"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
+    "texts": [
+      "Disney ® Inspire Visa ® Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+    "texts": [
+      "Disney ® Premier Visa ® Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
+    "texts": [
+      "Disney ® Visa ® Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+    "texts": [
+      "Prime Visa Links to product page",
+      "See details Button links to Prime Visa card product page in the same window",
+      "Prime Visa Credit card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
+    "texts": [
+      "Amazon Visa Links to product page",
+      "See details Button links to Amazon Visa product page in the same window",
+      "Amazon Visa credit card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+    "texts": [
+      "British Airways Visa Signature ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+    "texts": [
+      "Aer Lingus Visa Signature ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+    "texts": [
+      "Iberia Visa Signature ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+    "texts": [
+      "Ink Business Unlimited ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+    "texts": [
+      "Ink Business Cash ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+    "texts": [
+      "Ink Business Preferred ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+    "texts": [
+      "Ink Business Premier ® Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+    "texts": [
+      "Sapphire Reserve for Business SM Credit Card Links to product page",
+      "Sapphire Reserve For Business SM Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+    "texts": [
+      "United SM Business Card Links to product page",
+      "See details Opens United (Service Mark) Business Card product page in the same window",
+      "United SM Business Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+    "texts": [
+      "United Club SM Business Card Links to product page",
+      "UNITED CLUB SM BUSINESS Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+    "texts": [
+      "Southwest Rapid Rewards ® Performance Business Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+    "texts": [
+      "Southwest Rapid Rewards ® Premier Business Credit Card Links to product page"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  },
+  {
+    "url": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+    "texts": [
+      "World of Hyatt Business Credit Card Links to product page",
+      "See details Opens World of Hyatt Business Credit Card product page in the same window"
+    ],
+    "from": "https://creditcards.chase.com/all-credit-cards"
+  }
+]

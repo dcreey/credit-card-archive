@@ -1,0 +1,96 @@
+{
+  "unconfirmed": [
+    "Robinhood Gold Card",
+    "Lowe's Advantage Card",
+    "Mission Lane Visa",
+    "Upgrade Card"
+  ],
+  "cards": [
+    {
+      "issuer": "Goldman Sachs (Apple)",
+      "name": "Apple Card",
+      "url": "https://www.apple.com/apple-card/"
+    },
+    {
+      "issuer": "Fidelity",
+      "name": "Fidelity Rewards Visa Signature Card",
+      "url": "https://www.fidelity.com/cash-management/visa-signature-card"
+    },
+    {
+      "issuer": "Synchrony",
+      "name": "PayPal Cashback Mastercard",
+      "url": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard"
+    },
+    {
+      "issuer": "Synchrony",
+      "name": "Venmo Credit Card",
+      "url": "https://venmo.com/about/creditcard/"
+    },
+    {
+      "issuer": "Synchrony",
+      "name": "Verizon Visa Card",
+      "url": "https://www.verizon.com/solutions-and-services/verizon-visa-card/"
+    },
+    {
+      "issuer": "Synchrony",
+      "name": "Sam's Club Mastercard",
+      "url": "https://www.samsclub.com/content/credit"
+    },
+    {
+      "issuer": "TD Bank",
+      "name": "Target Circle Card",
+      "url": "https://www.target.com/circlecard",
+      "storeOnly": true
+    },
+    {
+      "issuer": "WebBank (Gemini)",
+      "name": "Gemini Credit Card",
+      "url": "https://www.gemini.com/credit-card"
+    },
+    {
+      "issuer": "U.S. Bank",
+      "name": "State Farm Premier Cash Rewards Visa Signature",
+      "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html"
+    },
+    {
+      "issuer": "U.S. Bank",
+      "name": "State Farm Good Neighbor Visa",
+      "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html"
+    },
+    {
+      "issuer": "Discover",
+      "name": "Discover it Secured Credit Card",
+      "url": "https://www.discover.com/credit-cards/secured-credit-card/"
+    },
+    {
+      "issuer": "OnePay (Walmart)",
+      "name": "OnePay CashRewards Card",
+      "url": "https://www.onepay.com/credit-card"
+    },
+    {
+      "issuer": "Cardless",
+      "name": "Qatar Airways Privilege Club Visa Infinite ($99)",
+      "url": "https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html#99"
+    },
+    {
+      "issuer": "Cardless",
+      "name": "Qatar Airways Privilege Club Visa Infinite ($499)",
+      "url": "https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html#499"
+    },
+    {
+      "issuer": "Cardless",
+      "name": "avianca lifemiles American Express Card",
+      "url": "https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard#card"
+    },
+    {
+      "issuer": "Cardless",
+      "name": "avianca lifemiles American Express Elite Card",
+      "url": "https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard#elite"
+    },
+    {
+      "issuer": "Cardless",
+      "name": "TAP Miles&Go American Express Card",
+      "url": "https://www.flytap.com/en-us/miles-and-go/tap-miles-and-go-american-express-credit-card"
+    }
+  ]
+}

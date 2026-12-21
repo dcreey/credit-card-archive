@@ -1,0 +1,12 @@
+# Raw pages fetched by the tools: large and copyrighted. Never commit them.
+sources/*
+# The card links found on each issuer's listing page are small and are kept, so the next run can compare.
+!sources/catalog/
+sources/catalog/*
+!sources/catalog/*.json
+.DS_Store
+node_modules/
+# Local editor and Claude Code settings (machine paths).
+.claude/
+# Benefit sentences copied from the issuers' pages: kept locally, not published (copyright).
+snapshots/

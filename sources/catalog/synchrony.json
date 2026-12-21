@@ -1,0 +1,779 @@
+[
+  {
+    "url": "https://www.synchrony.com/financing",
+    "texts": [
+      "Discover new ways to pay"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/credit-cards",
+    "texts": [
+      "Explore Credit Cards",
+      "Retail credit cards"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/synchrony-mastercards",
+    "texts": [
+      "Synchrony Mastercards"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/synchrony-project-card",
+    "texts": [
+      "Synchrony Project Card"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/home/synchrony-home-credit-card",
+    "texts": [
+      "Synchrony HOME"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/car-care/cardholder",
+    "texts": [
+      "Synchrony Car Care"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/luxury/cardholder",
+    "texts": [
+      "Synchrony Luxury",
+      "Jewelry"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/powersports",
+    "texts": [
+      "Synchrony Powersports",
+      "Powersports"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/sewing-more",
+    "texts": [
+      "Synchrony Sewing & More®"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/sport",
+    "texts": [
+      "Synchrony Sport®"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/music-and-sound",
+    "texts": [
+      "Synchrony Music & Sound"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/cutting-edge",
+    "texts": [
+      "Synchrony Cutting Edge"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/paylater",
+    "texts": [
+      "Synchrony Pay Later"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/lowespay",
+    "texts": [
+      "Lowe's Pay Later"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/secured-installment-loans",
+    "texts": [
+      "Synchrony Secured Installment Loans"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/locations",
+    "texts": [
+      "Where to shop",
+      "Find a location"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/how-it-works",
+    "texts": [
+      "How financing works"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/digital-wallets",
+    "texts": [
+      "Digital Wallets"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/mobile-app",
+    "texts": [
+      "MySynchrony mobile app"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/registration",
+    "texts": [
+      "Register your credit card"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking",
+    "texts": [
+      "Explore Synchrony Bank"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/high-yield-savings",
+    "texts": [
+      "High Yield Savings"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/money-market-account",
+    "texts": [
+      "Money Markets"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/cd",
+    "texts": [
+      "CDs"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/ira/ira-cd",
+    "texts": [
+      "IRA CDs"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/ira/ira-money-market-account",
+    "texts": [
+      "IRA Money Markets"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/compare-products",
+    "texts": [
+      "Compare products",
+      "Savings account rates"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/ratesandterms",
+    "texts": [
+      "Non-IRA product rates"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/products/ira-rates-and-terms",
+    "texts": [
+      "IRA product rates"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/about",
+    "texts": [
+      "About Synchrony Bank"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/contact-us",
+    "texts": [
+      "Contact us"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/resources/faq",
+    "texts": [
+      "Bank FAQs",
+      "Frequently asked questions"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace",
+    "texts": [
+      "Explore Marketplace",
+      "Marketplace"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/deals",
+    "texts": [
+      "Shop deals",
+      "Deals and offers"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/brands",
+    "texts": [
+      "Shop brands",
+      "Partner brands"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/search-results",
+    "texts": [
+      "Shop all categories",
+      "Apparel & Accessories",
+      "Art & Decor",
+      "Hardware",
+      "Home Specialty",
+      "Online Shopping"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/car-care-offers",
+    "texts": [
+      "Automotive"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/electronics-and-appliance",
+    "texts": [
+      "Electronics & Appliances"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/flooring",
+    "texts": [
+      "Flooring"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/heating-and-air-conditioning",
+    "texts": [
+      "Heating & Air Conditioning"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/home-furnishings",
+    "texts": [
+      "Home Furnishings"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/home-improvement",
+    "texts": [
+      "Home Improvement"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/lawn-and-garden",
+    "texts": [
+      "Lawn & Garden"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/music",
+    "texts": [
+      "Music"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/sewing",
+    "texts": [
+      "Sewing & More"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/sporting-goods",
+    "texts": [
+      "Sporting Goods"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/marketplace/health-wellness-offers",
+    "texts": [
+      "Shop all healthcare categories",
+      "Cosmetic",
+      "Dentistry",
+      "Health Retail Partners",
+      "Hearing",
+      "Healthcare Specialties"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business",
+    "texts": [
+      "Partner with Synchrony",
+      "Get started with Synchrony",
+      "Overview",
+      "Request information"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/financing-solutions",
+    "texts": [
+      "All financing solutions",
+      "Credit cards",
+      "Loans",
+      "Financing solutions"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/help/find-account",
+    "texts": [
+      "Commercial credit cards",
+      "Find account",
+      "Commercial Credit Cards Manage funding to help grow your business"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/ecommerce-solutions",
+    "texts": [
+      "eCommerce Solutions",
+      "eCommerce solutions"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/financing-solutions/capabilities",
+    "texts": [
+      "Capabilities"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/industries",
+    "texts": [
+      "All industries"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/automotive",
+    "texts": [
+      "Automotive"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/electronics-appliances",
+    "texts": [
+      "Electronics & appliances"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/flooring",
+    "texts": [
+      "Flooring"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/hardware",
+    "texts": [
+      "Hardware"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/heating-air-conditioning",
+    "texts": [
+      "Heating & air conditioning"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/home-furnishings",
+    "texts": [
+      "Home furnishings"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/home-improvement",
+    "texts": [
+      "Home improvement"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/jewelry",
+    "texts": [
+      "Jewelry"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/music",
+    "texts": [
+      "Music"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/outdoor-power-equipment",
+    "texts": [
+      "Outdoor power equipment"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/powersports",
+    "texts": [
+      "Powersports"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/sewing-and-vacuums",
+    "texts": [
+      "Sewing & vacuums"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/sporting-goods",
+    "texts": [
+      "Sporting goods"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/industries/trailers",
+    "texts": [
+      "Trailers"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/tools",
+    "texts": [
+      "All partner tools",
+      "Agentic commerce",
+      "Partner tools"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/tools/advertising-center",
+    "texts": [
+      "Advertising Center",
+      "Advertising Center Create and manage your ads"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/partner-center/marketing-assets",
+    "texts": [
+      "eCommerce Marketing Assets"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/tools/business-solutions",
+    "texts": [
+      "Synchrony Business Solutions"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/partner-center",
+    "texts": [
+      "eCommerce Partner Center"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/tools/synchrony-home-resources",
+    "texts": [
+      "Synchrony HOME resources"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/business/b2b/tools/contractor-toolbox",
+    "texts": [
+      "Toolbox"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/contenthub/insights",
+    "texts": [
+      "News & insights"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/help/faqs",
+    "texts": [
+      "FAQ",
+      "Frequently asked questions",
+      "Report card lost or stolen",
+      "Credit Card FAQs",
+      "Report a lost or stolen card"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/help/contact-us",
+    "texts": [
+      "Contact us",
+      "contact us"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us",
+    "texts": [
+      "Learn about Synchrony",
+      "About us"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/why-synchrony",
+    "texts": [
+      "Why Synchrony"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/leadership",
+    "texts": [
+      "Leadership"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/innovation",
+    "texts": [
+      "Innovation"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/corporate-responsibility",
+    "texts": [
+      "Corporate responsibility"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/suppliers",
+    "texts": [
+      "Suppliers"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/corporate-citizenship",
+    "texts": [
+      "Citizenship"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/about-us/ventures",
+    "texts": [
+      "Ventures"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/blog",
+    "texts": [
+      "Blog",
+      "Blogs"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/consumer-resources",
+    "texts": [
+      "Consumer resources"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/consumer-resources/autopay",
+    "texts": [
+      "Autopay"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/consumer-resources/paperless-statements",
+    "texts": [
+      "Paperless statements"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/consumer-resources/your-credit-score",
+    "texts": [
+      "Your credit score"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/quickaccess/signin/paylater",
+    "texts": [
+      "Pay Later Pay in 4, Pay Monthly",
+      "Pay Later Loans Pay in 4, Pay Monthly"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/quickaccess/signin/securedinstallments",
+    "texts": [
+      "Secured Installment Loans Powersports & Outdoor Power Equipment"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/sitemap",
+    "texts": [
+      "Sitemap"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/consumer-resources/pay-as-guest",
+    "texts": [
+      "Pay without sign in"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/consumer-resources/synchrony-payment-security",
+    "texts": [
+      "Optional payment security"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/resources/forms",
+    "texts": [
+      "Bank forms"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/mobile-app",
+    "texts": [
+      "Banking mobile app"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/banking/account-disclosures",
+    "texts": [
+      "Account agreement",
+      "Banking account agreements"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/web-accessibility-statement",
+    "texts": [
+      "Accessibility"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/legal/privacy-policy",
+    "texts": [
+      "Privacy",
+      "Washington - My health my data",
+      "CA Residents - Do not sell/share"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/legal/account-features/cardholder-agreements",
+    "texts": [
+      "Cardholder agreements"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/legal/terms-of-use",
+    "texts": [
+      "Terms of use"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/legal/fraud-protection",
+    "texts": [
+      "Fraud protection"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/s/vulnerability-disclosure",
+    "texts": [
+      "Report a vulnerability"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/legal/service-subpoenas-inquiries",
+    "texts": [
+      "Service of legal documents"
+    ],
+    "from": "https://www.synchrony.com/credit-cards"
+  }
+]

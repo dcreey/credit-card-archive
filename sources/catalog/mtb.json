@@ -1,0 +1,81 @@
+[
+  {
+    "url": "https://www3.mtb.com/personal/personal-banking/online-and-mobile-services/manage-your-cards",
+    "texts": [
+      "Manage Your Cards"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/debit-card/custom-cards",
+    "texts": [
+      "Customize Your Card",
+      "Learn How to Customize a Card"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/personal-banking/credit-cards/m-and-t-credit-card-rewards",
+    "texts": [
+      "M&T Rewards Program"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/credit-cards/signature-card",
+    "texts": [
+      "Learn More"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/credit-cards/card-with-rewards",
+    "texts": [
+      "Learn More"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/credit-cards/visa-credit-card",
+    "texts": [
+      "Learn More"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/credit-cards/secured-card",
+    "texts": [
+      "Learn More"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/debit-card/chip-technology",
+    "texts": [
+      "chip"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/debit-card/mt-assurance",
+    "texts": [
+      "fraud prevention and detection"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/online-and-mobile/manage-cards",
+    "texts": [
+      "tools",
+      "Manage Your Cards"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www3.mtb.com/personal/credit-cards/rewards",
+    "texts": [
+      "Learn More About M&T Rewards"
+    ],
+    "from": "https://www3.mtb.com/personal/credit-cards"
+  }
+]

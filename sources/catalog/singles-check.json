@@ -1,0 +1,164 @@
+[
+  {
+    "issuer": "Apple (Goldman Sachs)",
+    "name": "Apple Card",
+    "url": "https://www.apple.com/apple-card/",
+    "status": 200,
+    "how": "plain",
+    "textKB": 48,
+    "title": "Apple Card - Apple",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Robinhood",
+    "name": "Robinhood Gold Card",
+    "url": "https://robinhood.com/us/en/creditcard/",
+    "status": 404,
+    "how": "chrome",
+    "textKB": 2,
+    "title": "Page not found | Robinhood",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Elan (Fidelity)",
+    "name": "Fidelity Rewards Visa Signature Card",
+    "url": "https://www.fidelity.com/cash-management/visa-signature-card",
+    "status": 200,
+    "how": "plain",
+    "textKB": 18,
+    "title": "Fidelity Rewards Visa Signature Card | Credit Card | Fidelity",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Synchrony",
+    "name": "PayPal Cashback Mastercard",
+    "url": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+    "status": 403,
+    "how": "chrome",
+    "textKB": 7,
+    "title": "PayPal Cashback Mastercard®: Up to 3% Cash Back | PayPal US",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Synchrony",
+    "name": "Venmo Credit Card",
+    "url": "https://venmo.com/about/creditcard/",
+    "status": 200,
+    "how": "plain",
+    "textKB": 14,
+    "title": "Venmo Credit Card | Earn Unlimited Cash Back | Venmo",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Synchrony",
+    "name": "Verizon Visa Card",
+    "url": "https://www.verizon.com/solutions-and-services/verizon-visa-card/",
+    "status": 200,
+    "how": "plain",
+    "textKB": 10,
+    "title": "Verizon Visa® Card | Earn $150 Cash Back",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Synchrony",
+    "name": "Sam's Club Mastercard",
+    "url": "https://www.samsclub.com/content/credit",
+    "status": 200,
+    "how": "chrome",
+    "textKB": 1,
+    "title": "Credit Card - Sam's Club",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Synchrony",
+    "name": "Lowe's Advantage Card",
+    "url": "https://www.lowes.com/l/shop/credit-center",
+    "storeOnly": true,
+    "status": 403,
+    "how": "chrome",
+    "textKB": 0,
+    "title": "Access Denied",
+    "closedHint": ""
+  },
+  {
+    "issuer": "TD Bank",
+    "name": "Target Circle Card",
+    "url": "https://www.target.com/circlecard",
+    "storeOnly": true,
+    "status": 200,
+    "how": "plain",
+    "textKB": 7,
+    "title": "Target Circle™️ Card: Save 5% at Target",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Mission Lane",
+    "name": "Mission Lane Visa",
+    "url": "https://www.missionlane.com/credit-card",
+    "status": 403,
+    "how": "chrome",
+    "textKB": 2,
+    "title": "Not Found",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Upgrade",
+    "name": "Upgrade Card",
+    "url": "https://www.upgrade.com/credit-card/",
+    "status": 404,
+    "how": "chrome",
+    "textKB": 2,
+    "title": "Upgrade Logo",
+    "closedHint": ""
+  },
+  {
+    "issuer": "WebBank (Gemini)",
+    "name": "Gemini Credit Card",
+    "url": "https://www.gemini.com/credit-card",
+    "status": 200,
+    "how": "plain",
+    "textKB": 7,
+    "title": "Gemini: Earn Crypto Rewards with the Gemini Credit Card®",
+    "closedHint": ""
+  },
+  {
+    "issuer": "U.S. Bank",
+    "name": "State Farm Premier Cash Rewards Visa Signature",
+    "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html",
+    "status": 200,
+    "how": "plain",
+    "textKB": 13,
+    "title": "Premier Cash Rewards Visa Signature Card | Your go-to credit card | State Farm and U.S. Ba",
+    "closedHint": ""
+  },
+  {
+    "issuer": "U.S. Bank",
+    "name": "State Farm Good Neighbor Visa",
+    "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html",
+    "status": 200,
+    "how": "plain",
+    "textKB": 11,
+    "title": "Good Neighbor Visa Card | Grow your purchasing style | State Farm and U.S. Bank",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Discover",
+    "name": "Discover it Secured Credit Card",
+    "url": "https://www.discover.com/credit-cards/secured-credit-card/",
+    "status": 200,
+    "how": "plain",
+    "textKB": 15,
+    "title": "Discover it Secured Cash Back Credit Card | Discover",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Walmart (OnePay)",
+    "name": "OnePay Cash Back Card",
+    "url": "https://www.onepay.com/credit-card",
+    "status": 200,
+    "how": "plain",
+    "textKB": 12,
+    "title": "OnePay CashRewards Card | Cash Back Credit Card",
+    "closedHint": ""
+  }
+]

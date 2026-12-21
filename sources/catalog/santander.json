@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://www.santanderbank.com/mastercard.com/transitbenefit/",
+    "texts": [
+      "mastercard.com/transitbenefit"
+    ],
+    "from": "https://www.santanderbank.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www.santanderbank.com/personal/credit-card/",
+    "texts": [],
+    "from": "https://www.santanderbank.com/personal/credit-cards"
+  },
+  {
+    "url": "https://www.santanderbank.com/personal/credit-card",
+    "texts": [],
+    "from": "https://www.santanderbank.com/personal/credit-cards"
+  }
+]

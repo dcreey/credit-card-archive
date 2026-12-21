@@ -1,0 +1,266 @@
+[
+ {
+  "id": "amex-card-delta-skymiles-gold-american-express-card",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Gold American Express Card",
+  "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card"
+ },
+ {
+  "id": "amex-card-delta-skymiles-platinum-american-express-card",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Platinum American Express Card",
+  "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card"
+ },
+ {
+  "id": "amex-card-delta-skymiles-reserve-american-express-card",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Reserve American Express Card",
+  "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card"
+ },
+ {
+  "id": "amex-card-delta-skymiles-blue-american-express-card",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Blue American Express Card",
+  "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card"
+ },
+ {
+  "id": "amex-delta-skymiles-reserve",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Reserve Business Card",
+  "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve"
+ },
+ {
+  "id": "amex-delta-skymiles-platinum",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Platinum Business Card",
+  "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum"
+ },
+ {
+  "id": "amex-delta-skymiles-gold",
+  "issuer": "American Express",
+  "name": "Delta SkyMiles® Gold Business Card",
+  "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold"
+ },
+ {
+  "id": "barclays-cards-jetblue-business-card",
+  "issuer": "Barclays",
+  "name": "JetBlue Business Card",
+  "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card"
+ },
+ {
+  "id": "barclays-cards-jetblue-plus-card",
+  "issuer": "Barclays",
+  "name": "JetBlue Plus Card",
+  "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card"
+ },
+ {
+  "id": "barclays-cards-emirates-skywards-rewards-world-elite-mastercard",
+  "issuer": "Barclays",
+  "name": "Emirates Skywards Rewards World Elite Mastercard®",
+  "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard"
+ },
+ {
+  "id": "barclays-cards-jetblue-premier-card",
+  "issuer": "Barclays",
+  "name": "JetBlue Premier Card",
+  "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card"
+ },
+ {
+  "id": "barclays-cards-lufthansa-miles-more-world-elite-mastercard",
+  "issuer": "Barclays",
+  "name": "Miles & More® World Elite Mastercard®",
+  "url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard"
+ },
+ {
+  "id": "barclays-cards-emirates-skywards-premium-world-elite-mastercard",
+  "issuer": "Barclays",
+  "name": "Emirates Skywards Premium World Elite Mastercard®",
+  "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard"
+ },
+ {
+  "id": "barclays-cards-breeze-airways",
+  "issuer": "Barclays",
+  "name": "Breeze Easy® Visa® Credit Card",
+  "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways"
+ },
+ {
+  "id": "barclays-cards-frontier-airlines-world-mastercard",
+  "issuer": "Barclays",
+  "name": "Frontier Airlines World Mastercard®",
+  "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard"
+ },
+ {
+  "id": "barclays-cards-jetblue-card",
+  "issuer": "Barclays",
+  "name": "JetBlue Card",
+  "url": "https://cards.barclaycardus.com/banking/cards/jetblue-card"
+ },
+ {
+  "id": "bofa-products-alaska-airlines",
+  "issuer": "Bank of America",
+  "name": "Atmos Rewards Ascent Visa Signature® Credit Card",
+  "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card"
+ },
+ {
+  "id": "bofa-products-alaska-airlines-infinite",
+  "issuer": "Bank of America",
+  "name": "Atmos Rewards Summit Visa Infinite® Credit Card",
+  "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card"
+ },
+ {
+  "id": "bofa-products-allegiant",
+  "issuer": "Bank of America",
+  "name": "Allways Rewards Visa® card",
+  "url": "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card"
+ },
+ {
+  "id": "bofa-products-air-france",
+  "issuer": "Bank of America",
+  "name": "Air France KLM Visa Signature® Credit Card",
+  "url": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card"
+ },
+ {
+  "id": "cardless-customers-latam-airlines",
+  "issuer": "Cardless",
+  "name": "LATAM Airlines cards",
+  "url": "https://www.cardless.com/customers/latam-airlines"
+ },
+ {
+  "id": "cardless-customers-qatar-airways",
+  "issuer": "Cardless",
+  "name": "Qatar Airways Privilege Club cards",
+  "url": "https://www.cardless.com/customers/qatar-airways"
+ },
+ {
+  "id": "cardless-customers-avianca-lifemiles",
+  "issuer": "Cardless",
+  "name": "Avianca LifeMiles cards",
+  "url": "https://www.cardless.com/customers/avianca-lifemiles"
+ },
+ {
+  "id": "cardless-customers-tap-air-portugal",
+  "issuer": "Cardless",
+  "name": "TAP Air Portugal cards",
+  "url": "https://www.cardless.com/customers/tap-air-portugal"
+ },
+ {
+  "id": "chase-aircanada-aeroplan",
+  "issuer": "Chase",
+  "name": "Aeroplan Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan"
+ },
+ {
+  "id": "chase-united-united-explorer",
+  "issuer": "Chase",
+  "name": "United Explorer Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
+ },
+ {
+  "id": "chase-united-united-quest",
+  "issuer": "Chase",
+  "name": "United Quest Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest"
+ },
+ {
+  "id": "chase-united-united-gateway",
+  "issuer": "Chase",
+  "name": "United Gateway Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway"
+ },
+ {
+  "id": "chase-united-club-infinite",
+  "issuer": "Chase",
+  "name": "United Club Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite"
+ },
+ {
+  "id": "chase-southwest-plus",
+  "issuer": "Chase",
+  "name": "Southwest Rapid Rewards® Plus Credit Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+ },
+ {
+  "id": "chase-southwest-priority",
+  "issuer": "Chase",
+  "name": "Southwest Rapid Rewards® Priority Credit Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority"
+ },
+ {
+  "id": "chase-southwest-premier",
+  "issuer": "Chase",
+  "name": "Southwest Rapid Rewards® Premier Credit Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier"
+ },
+ {
+  "id": "chase-avios-british-airways",
+  "issuer": "Chase",
+  "name": "British Airways Visa Signature® Credit Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways"
+ },
+ {
+  "id": "chase-avios-aer-lingus",
+  "issuer": "Chase",
+  "name": "Aer Lingus Visa Signature® Credit Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus"
+ },
+ {
+  "id": "chase-avios-iberia",
+  "issuer": "Chase",
+  "name": "Iberia Visa Signature® Credit Card",
+  "url": "https://creditcards.chase.com/travel-credit-cards/avios/iberia"
+ },
+ {
+  "id": "chase-united-united-business-card",
+  "issuer": "Chase",
+  "name": "United Business Card",
+  "url": "https://creditcards.chase.com/business-credit-cards/united/united-business-card"
+ },
+ {
+  "id": "chase-united-united-club-business",
+  "issuer": "Chase",
+  "name": "United Club Business Card",
+  "url": "https://creditcards.chase.com/business-credit-cards/united/united-club-business"
+ },
+ {
+  "id": "chase-southwest-performance-business",
+  "issuer": "Chase",
+  "name": "Southwest Rapid Rewards® Performance Business Credit Card",
+  "url": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business"
+ },
+ {
+  "id": "chase-southwest-premier-business",
+  "issuer": "Chase",
+  "name": "Southwest Rapid Rewards® Premier Business Credit Card",
+  "url": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business"
+ },
+ {
+  "id": "citi-citi-aadvantage-executive-world-legend-mastercard",
+  "issuer": "Citi",
+  "name": "Citi® / AAdvantage® Executive card",
+  "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard"
+ },
+ {
+  "id": "citi-citi-aadvantage-platinum-select-world-elite-mastercard",
+  "issuer": "Citi",
+  "name": "Citi® / AAdvantage® Platinum Select® card",
+  "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"
+ },
+ {
+  "id": "citi-citi-aadvantage-business",
+  "issuer": "Citi",
+  "name": "Citi® / AAdvantage Business card",
+  "url": "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card"
+ },
+ {
+  "id": "citi-citi-aadvantage-globe-mastercard",
+  "issuer": "Citi",
+  "name": "Citi® / AAdvantage® Globe card",
+  "url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard"
+ },
+ {
+  "id": "citi-aadvantage-mile-up",
+  "issuer": "Citi",
+  "name": "AAdvantage® MileUp® card",
+  "url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card"
+ }
+]

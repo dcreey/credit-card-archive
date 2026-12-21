@@ -1,0 +1,55 @@
+[
+  {
+    "url": "https://www.truist.com/credit-cards/enjoy-cash",
+    "texts": [
+      "Truist Enjoy Cash",
+      "Cash rewards",
+      "Learn more about Truist Enjoy Cash credit card.",
+      "Learn more about the Truist Enjoy Cash card."
+    ],
+    "from": "https://www.truist.com/credit-cards"
+  },
+  {
+    "url": "https://www.truist.com/credit-cards/enjoy-travel",
+    "texts": [
+      "Truist Enjoy Travel",
+      "Travel rewards Travel rewards",
+      "Learn more about the Truist Enjoy Travel card."
+    ],
+    "from": "https://www.truist.com/credit-cards"
+  },
+  {
+    "url": "https://www.truist.com/credit-cards/future",
+    "texts": [
+      "Truist Future Card",
+      "Low rate Low rate",
+      "Learn more about the Truist Future card."
+    ],
+    "from": "https://www.truist.com/credit-cards"
+  },
+  {
+    "url": "https://www.truist.com/credit-cards/enjoy-beyond",
+    "texts": [
+      "Truist Enjoy Beyond",
+      "Premium rewards Premium rewards",
+      "Learn more about the Truist Enjoy Beyond card."
+    ],
+    "from": "https://www.truist.com/credit-cards"
+  },
+  {
+    "url": "https://www.truist.com/credit-cards/enjoy-cash-secured",
+    "texts": [
+      "Truist Enjoy Cash (secured)",
+      "Secured Secured",
+      "Learn more about the Truist Enjoy Cash Secured card."
+    ],
+    "from": "https://www.truist.com/credit-cards"
+  },
+  {
+    "url": "https://www.truist.com/credit-cards/deals",
+    "texts": [
+      "View deals"
+    ],
+    "from": "https://www.truist.com/credit-cards"
+  }
+]

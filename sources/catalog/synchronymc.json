@@ -1,0 +1,39 @@
+[
+  {
+    "url": "https://www.synchrony.com/financing/credit-cards",
+    "texts": [
+      "Explore Credit Cards",
+      "Retail credit cards"
+    ],
+    "from": "https://www.synchrony.com/financing/synchrony-mastercards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/synchrony-project-card",
+    "texts": [
+      "Synchrony Project Card"
+    ],
+    "from": "https://www.synchrony.com/financing/synchrony-mastercards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/home/synchrony-home-credit-card",
+    "texts": [
+      "Synchrony HOME"
+    ],
+    "from": "https://www.synchrony.com/financing/synchrony-mastercards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/car-care/cardholder",
+    "texts": [
+      "Synchrony Car Care"
+    ],
+    "from": "https://www.synchrony.com/financing/synchrony-mastercards"
+  },
+  {
+    "url": "https://www.synchrony.com/financing/luxury/cardholder",
+    "texts": [
+      "Synchrony Luxury",
+      "Jewelry"
+    ],
+    "from": "https://www.synchrony.com/financing/synchrony-mastercards"
+  }
+]

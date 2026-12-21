@@ -1,0 +1,188 @@
+[
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+    "texts": [
+      "Platinum Card®",
+      "View Details",
+      "Platinum Card ®",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+    "texts": [
+      "Business Platinum Card®",
+      "Business Platinum Card ®"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+    "texts": [
+      "American Express ® Gold Card",
+      "Learn More",
+      "View Details"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+    "texts": [
+      "Blue Cash Preferred ® Card",
+      "Learn More",
+      "View Details"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "texts": [
+      "Blue Cash Everyday ® Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+    "texts": [
+      "Delta SkyMiles ® Gold American Express Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+    "texts": [
+      "Delta SkyMiles ® Platinum American Express Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+    "texts": [
+      "Marriott Bonvoy Bevy ® American Express ® Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+    "texts": [
+      "Marriott Bonvoy Brilliant ® American Express ® Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+    "texts": [
+      "Hilton Honors American Express Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+    "texts": [
+      "Hilton Honors American Express Surpass ® Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+    "texts": [
+      "Delta SkyMiles ® Reserve American Express Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+    "texts": [
+      "Hilton Honors American Express Aspire Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
+    "texts": [
+      "Delta SkyMiles ® Blue American Express Card",
+      "Learn More"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+    "texts": [
+      "Business Gold Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+    "texts": [
+      "Graphite Business Cash Unlimited Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+    "texts": [
+      "Blue Business Cash ® Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+    "texts": [
+      "Blue Business ® Plus Credit Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+    "texts": [
+      "Delta SkyMiles ® Reserve Business Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+    "texts": [
+      "Business Green Rewards Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum/",
+    "texts": [
+      "Delta SkyMiles ® Platinum Business Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+    "texts": [
+      "Delta SkyMiles ® Gold Business Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+    "texts": [
+      "Marriott Bonvoy Business ® Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+    "texts": [
+      "Hilton Honors Business Card"
+    ],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  }
+]

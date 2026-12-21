@@ -1,0 +1,15 @@
+{
+  "name": "card-benefits",
+  "private": true,
+  "description": "Fees, earn rates, credits and perks of US credit cards, read from each issuer's public page.",
+  "license": "MIT",
+  "scripts": {
+    "pipeline": "node tools/pipeline.js",
+    "fetch": "node tools/fetch-all.js",
+    "extract": "node tools/extract.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}
