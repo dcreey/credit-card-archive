@@ -1,7 +1,7 @@
-# Security headers for every file. Same policy as usefulailab.org, plus connect-src 'self' so the page can load
+# Security headers for every file. Same policy as usefulailab.org, plus style-src and connect-src 'self' so pages can use style.css and load
 # its own data/*.json. Nothing loads from another site; the Ask buttons open the assistant in a new tab.
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   Referrer-Policy: no-referrer
   X-Content-Type-Options: nosniff
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()

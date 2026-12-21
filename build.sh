@@ -5,7 +5,7 @@
 set -e
 rm -rf dist
 mkdir -p dist/data
-cp index.html llms.txt robots.txt _headers dist/
+cp index.html coverage.html status.html style.css common.js llms.txt robots.txt _headers dist/
 cp data/cards.json data/catalog.json data/health.json dist/data/
 [ -f data/listings.json ] && cp data/listings.json dist/data/
 exit 0

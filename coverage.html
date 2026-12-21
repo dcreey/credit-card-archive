@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What’s covered · Card Wallet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="./">Card Wallet</a>
+  <a href="./">Wallet</a>
+  <a href="coverage.html" aria-current="page">What's covered</a>
+  <a href="status.html">Page status</a>
+  <a href="https://github.com/dcreey/credit-card-archive">Code and data</a>
+</div></nav>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>What's covered</h1>
+    <p class="lede">Which cards are here, and how much of each one a script can read from the bank's own public page, with no login.</p>
+  </section>
+
+  <h2>Cards offered today</h2>
+  <p class="muted" id="catsum"></p>
+  <div class="scroll"><table id="catalog"></table></div>
+
+  <h2>How much can be read automatically?</h2>
+  <p class="muted">Each card's official page is fetched with a plain request (and headless Chrome when that isn't enough), and the benefit text is read by Claude. A card counts as <b>complete</b> when its fee, earn rates and every credit's amount, reset period and whether it needs activating are all on the page. Anything the page doesn't say is listed as missing, never filled in from memory.</p>
+  <p id="summary" class="totals"></p>
+  <div class="scroll"><table id="coverage"></table></div>
+
+  <h2>Not covered yet</h2>
+  <p class="muted">Most store cards (Synchrony, Bread and others run hundreds; only their general-use cards are here), most credit unions, and banks whose card pages couldn't be read automatically (USAA, KeyBank, Santander, Alliant), plus Robinhood, Lowe's, Mission Lane and Upgrade, whose pages didn't load or moved. Cards sold on a partner's own site (Apple, PayPal, Venmo, Target and others) are included and checked like the rest.</p>
+</main>
+<footer><div class="wrap">
+  Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
+</div></footer>
+<script src="common.js"></script>
+<script>
+(async function () {
+  const { $, esc } = CW;
+  const { catalog, all, listed, cards } = await CW.load();
+
+  // Cards each issuer lists today
+  const iss = {};
+  for (const k of all) { if (k.program) continue; const r = (iss[k.issuer] ||= { listed: 0, biz: 0, detail: 0, closed: 0 }); if (k.status === 'closed') r.closed++; else if (k.status === 'listed') { r.listed++; if (k.business) r.biz++; if (k.detail) r.detail++; } }
+  const n = listed.filter((k) => !k.program).length;
+  $('#catsum').textContent = `${n} cards listed on the "all cards" pages of ${Object.keys(iss).length} issuers, last checked ${catalog.checked}. A card that disappears from its issuer's list is kept and marked as no longer listed. ${cards.length} cards have full details so far.`;
+  $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed today</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([name, r]) => `<tr><td>${esc(name)}</td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
+
+  // What each card's page gave us
+  function coverage(c) {
+    if (c.closed) return { level: 'closed', missing: ['card discontinued'] };
+    const missing = [];
+    if (c.annualFee == null) missing.push('annual fee');
+    if (!c.earn.length) missing.push('earn rates');
+    const noAct = c.credits.filter((cr) => cr.activation == null).length;
+    if (noAct) missing.push(`activation for ${noAct} of ${c.credits.length} credits`);
+    for (const g of c.gaps || []) missing.push(g);
+    return { level: missing.length ? 'partial' : 'complete', missing };
+  }
+  const rows = cards.map((c) => ({ c, ...coverage(c) }));
+  const open = rows.filter((r) => r.level !== 'closed');
+  const basics = open.filter((r) => r.c.annualFee != null && r.c.earn.length).length;
+  const withCredits = open.filter((r) => r.c.credits.length);
+  const credOk = withCredits.filter((r) => r.c.credits.every((x) => x.activation != null)).length;
+  const premium = open.filter((r) => r.c.annualFee >= 300);
+  const air = open.filter((r) => r.c.airline);
+  const pct = (a, b) => `${a} of ${b} (${Math.round((100 * a) / Math.max(b, 1))}%)`;
+  $('#summary').innerHTML = [
+    `Complete: ${pct(open.filter((r) => r.level === 'complete').length, open.length)} cards with details`,
+    `Fees and earn rates: ${pct(basics, open.length)}`,
+    `Every credit's amount, reset and activation: ${pct(credOk, withCredits.length)} cards that have credits`,
+    `Premium cards ($300+ fee) complete: ${pct(premium.filter((r) => r.level === 'complete').length, premium.length)}`,
+    `Airline cards complete: ${pct(air.filter((r) => r.level === 'complete').length, air.length)}`,
+  ].map(esc).join('<br>');
+  $('#coverage').innerHTML = '<tr><th>Card</th><th>Result</th><th>Read with</th><th>Credits</th><th>What was missing</th></tr>' + rows.sort((a, b) => (a.level > b.level ? 1 : -1)).map(({ c, level, missing }) =>
+    `<tr><td><a href="${esc(c.url)}" rel="noopener">${esc(c.issuer)} ${esc(c.name)}</a></td><td><span class="pill ${level === 'complete' ? 'ok' : 'part'}">${level}</span></td><td>${c.fetch === 'chrome' ? 'headless Chrome' : 'plain request'}</td><td class="n">${c.credits.length}</td><td class="note">${missing.map(esc).join('; ')}</td></tr>`).join('');
+})();
+</script>
+</body>
+</html>

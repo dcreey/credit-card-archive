@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page status · Card Wallet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="./">Card Wallet</a>
+  <a href="./">Wallet</a>
+  <a href="coverage.html">What's covered</a>
+  <a href="status.html" aria-current="page">Page status</a>
+  <a href="https://github.com/dcreey/credit-card-archive">Code and data</a>
+</div></nav>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Page status</h1>
+    <p class="lede">Every listed card's official page is re-read each day, and each bank's list of cards each week. If a page stops loading, moves, or blocks us, the card is flagged here and in the wallet, and its last good details stay up with their date. If a page's benefits change, the card is flagged until its details are read again and checked by a person.</p>
+  </section>
+
+  <h2>Last check</h2>
+  <p id="runsum" class="totals"></p>
+
+  <h2>Cards that need attention</h2>
+  <div class="scroll"><table id="problems"></table></div>
+
+  <h2>Recent changes</h2>
+  <p class="muted">Cards whose benefit text changed most recently, from the daily checks and, where available, the Internet Archive's older copies.</p>
+  <div class="scroll"><table id="changes"></table></div>
+</main>
+<footer><div class="wrap">
+  Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
+</div></footer>
+<script src="common.js"></script>
+<script>
+(async function () {
+  const { $, esc, day, pageState } = CW;
+  const { health, listings, history, all } = await CW.load();
+  const r = health.run;
+  if (!r) { $('#runsum').textContent = 'No check has run yet.'; return; }
+  const lf = Object.entries(listings.issuers || {}).filter(([, v]) => v.status !== 'ok');
+  $('#runsum').innerHTML = [
+    `${day(r.date)}, from ${r.from}: ${r.ok} of ${r.pages} card pages read (${r.plain} with a plain request, ${r.chrome} with headless Chrome)`,
+    `Not read: ${r.blocked} blocked, ${r.gone} gone, ${r.degraded} loaded without the card's terms, ${r.error} other errors`,
+    `Details waiting for a re-read after the page changed: ${r.stale}`,
+    !Object.keys(listings.issuers || {}).length ? "Banks' card lists: not re-checked by the daily job yet" : lf.length ? `Banks' card lists that failed to load (previous list kept): ${lf.map(([k, v]) => k + ' (' + v.note + ')').join('; ')}` : `Banks' card lists: all ${Object.keys(listings.issuers).length} loaded`,
+  ].map(esc).join('<br>');
+
+  const probs = all.filter((k) => { const h = health.cards[k.id]; return k.status === 'listed' && h && (h.status !== 'ok' || (k.detail && h.detailsStale)); })
+    .sort((a, b) => (health.cards[b.id].failStreak || 0) - (health.cards[a.id].failStreak || 0));
+  $('#problems').innerHTML = probs.length ? '<tr><th>Card</th><th>State</th><th>Since</th><th>Failed checks in a row</th><th>What happened</th></tr>' + probs.map((k) => {
+    const h = health.cards[k.id];
+    return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a></td><td><span class="pill bad">${h.status !== 'ok' ? h.status : 'changed'}</span></td><td class="n">${h.status !== 'ok' ? day(h.since) : h.changed || ''}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(health, k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
+  }).join('') : '<tr><td class="note">Every listed card\'s page loaded on the last check, and no details are out of date.</td></tr>';
+
+  // Latest change per card: from the Internet Archive history where we have it, else the daily checks.
+  const latest = all.filter((k) => k.status === 'listed').map((k) => {
+    const hist = (history.cards[k.id] || {}).versions || [];
+    const last = hist[hist.length - 1];
+    const h = health.cards[k.id] || {};
+    return { k, date: last ? last.from : null, versions: hist.length, archive: last && last.archive };
+  }).filter((x) => x.date).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 40);
+  $('#changes').innerHTML = latest.length ? '<tr><th>Card</th><th>Last changed</th><th>Versions seen</th><th>Archived copy</th></tr>' + latest.map((x) =>
+    `<tr><td>${esc(x.k.issuer)} ${esc(x.k.name)}</td><td class="n">${x.date}</td><td class="n">${x.versions}</td><td>${x.archive ? `<a href="${esc(x.archive)}" rel="noopener">Internet Archive</a>` : ''}</td></tr>`).join('') : '<tr><td class="note">No changes recorded yet.</td></tr>';
+})();
+</script>
+</body>
+</html>
