@@ -14,6 +14,7 @@ a { color: var(--accent); }
 
 nav { border-bottom: 1px solid var(--line); }
 nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 22px; align-items: baseline; padding-top: 14px; padding-bottom: 12px; }
+nav .links { display: flex; flex-wrap: wrap; gap: 4px 22px; }
 nav .brand { font: 400 20px var(--serif); color: var(--ink); text-decoration: none; margin-right: auto; }
 nav a { font-size: 14px; color: var(--muted); text-decoration: none; }
 nav a[aria-current] { color: var(--ink); font-weight: 600; }
@@ -77,3 +78,11 @@ code, .code { font: 13px var(--mono); background: var(--soft); border: 1px solid
 .code { display: block; padding: 10px 12px; white-space: pre-wrap; word-break: break-word; color: var(--ink); margin: 6px 0; }
 footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 20px 0 40px; color: var(--muted); font-size: 14px; }
 #toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 6px; font-size: 14px; display: none; }
+
+/* Phones: the name on its own line, the links in one row below it (scrolls sideways if it doesn't fit). */
+@media (max-width: 640px) {
+  nav .wrap { flex-wrap: nowrap; flex-direction: column; align-items: flex-start; gap: 6px; }
+  nav .links { flex-wrap: nowrap; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 100%; }
+  h1 { font-size: 31px; }
+  .hero { padding-top: 26px; }
+}
