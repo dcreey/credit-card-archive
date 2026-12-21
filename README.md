@@ -9,7 +9,8 @@ A static page and open dataset of US credit card benefits (fees, earn rates, sta
 1. **Card lists** (Mondays, `--discover`): `tools/discover.js` reads each issuer's "all cards" page; `tools/build-catalog.js` updates `data/catalog.json`. A card that disappears is kept as `not listed`. If an issuer's list comes back with far fewer cards than last time, the old list is kept and the failure goes in `data/listings.json`.
 2. **Card pages** (daily): `tools/fetch-all.js` fetches every listed card's page, with a plain request and, when that falls short, headless Chrome. Each result is `ok`, `blocked`, `gone`, `degraded` or `error` (`tools/lib.js`, `classify`). For a page that loads, the sentences about benefits go in `snapshots/<id>.txt` and their fingerprint (`textHash`) and the date they last changed go in `data/health.json`. A failed fetch never overwrites the last good snapshot. Results go in `data/health.json`, which the page shows on every card.
 3. **Alerts**: the job keeps one open GitHub issue labelled `page-health` with the latest report, and comments on it (which notifies watchers) when pages start failing or their benefits change. The run fails if more than 20% of pages fail, which usually means the sites are blocking the job rather than the pages changing.
-4. **Details** (only if the `ANTHROPIC_API_KEY` secret is set): `tools/extract.js` asks Claude to read the cards whose page changed, or that have no details yet, from their snapshot. The results go in a pull request, marked `reviewed: false`, for a person to check.
+4. **History** (Mondays): `tools/history.js` asks the Internet Archive for its copies of each card page, about one a quarter back to 2018, and records the annual fee each copy states. `data/history.json` lists, per card, the runs of copies with the same fee, with links to the archived pages; `data/history-captures.json` keeps what each copy gave so later runs fetch only new quarters. The first full run takes about a day (archive.org asks for a slow pace), so it's best run by hand: `node tools/history.js`, which can be stopped and re-run. Pages built by scripts (such as American Express's before 2026) often hold no terms in their archived copies; those copies are counted as `unreadable`.
+5. **Details** (only if the `ANTHROPIC_API_KEY` secret is set): `tools/extract.js` asks Claude to read the cards whose page changed, or that have no details yet, from their snapshot. The results go in a pull request, marked `reviewed: false`, for a person to check.
 
 ## Reviewing
 
@@ -29,7 +30,7 @@ node tools/pipeline.js --discover --no-extract
 
 ## Website
 
-Live at https://wallet.usefulailab.org: a Cloudflare Worker that serves files only (`wrangler.jsonc`), connected to this repo, so every push to `main` publishes within a couple of minutes, including the daily data commits. `sh build.sh` copies the page, `llms.txt`, `robots.txt`, `_headers` and `data/*.json` into `dist/`; nothing else is published. `_headers` allows no outside scripts, styles, images or trackers.
+Live at https://wallet.usefulailab.org: a Cloudflare Worker that serves files only (`wrangler.jsonc`), connected to this repo, so every push to `main` publishes within a couple of minutes, including the daily data commits. `sh build.sh` copies the three pages, `style.css`, `common.js`, `llms.txt`, `robots.txt`, `_headers` and the `data/*.json` files the pages use into `dist/`; nothing else is published. Caching and costs: [docs/caching.md](docs/caching.md). `_headers` allows no outside scripts, styles, images or trackers.
 
 ## Where the job runs
 
@@ -44,7 +45,8 @@ This is a practical summary, not legal advice.
 | Fees, earn rates, credit amounts, reset periods, dates | Yes (`data/cards.json`) | Facts. |
 | Perk and credit descriptions | Yes | Short, in our own words. |
 | Card names and links to each issuer's page | Yes | Names used to identify the card; each card links to its source. |
-| Issuers' page text (`sources/`, `snapshots/`) | **No** | The wording belongs to the issuers. Only a fingerprint of the text and the date it changed are published, so changes are still tracked. |
+| Past annual fees and their dates, links to the Internet Archive's copies (`data/history.json`) | Yes | Facts, and links to where the pages are archived. |
+| Issuers' page text, current or archived (`sources/`, `snapshots/`) | **No** | The wording belongs to the issuers. Only a fingerprint of the text and the date it changed are published, so changes are still tracked. |
 
 Card names and brands are the trademarks of their owners. This project isn't affiliated with any card issuer and has no affiliate links.
 

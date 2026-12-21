@@ -11,7 +11,7 @@ const ISSUER_NAMES = {
   chase: 'Chase', amex: 'American Express', citi: 'Citi', capitalone: 'Capital One', bofa: 'Bank of America',
   wellsfargo: 'Wells Fargo', usbank: 'U.S. Bank', discover: 'Discover', barclays: 'Barclays', pnc: 'PNC',
   truist: 'Truist', td: 'TD Bank', navyfederal: 'Navy Federal', usaa: 'USAA', penfed: 'PenFed',
-  citizens: 'Citizens', fifththird: 'Fifth Third', huntington: 'Huntington', regions: 'Regions', mtb: 'M&T Bank', bmo: 'BMO', fnbo: 'First National Bank of Omaha', becu: 'BECU', schoolsfirst: 'SchoolsFirst FCU', golden1: 'Golden 1', bread: 'Bread Financial', synchronymc: 'Synchrony', alliant: 'Alliant', creditone: 'Credit One', synchrony: 'Synchrony', cardless: 'Cardless', bilt: 'Bilt',
+  citizens: 'Citizens', fifththird: 'Fifth Third', huntington: 'Huntington', regions: 'Regions', mtb: 'M&T Bank', bmo: 'BMO', fnbo: 'First National Bank of Omaha', becu: 'BECU', schoolsfirst: 'SchoolsFirst FCU', golden1: 'Golden 1', keybank: 'KeyBank', imprint: 'Imprint', bread: 'Bread Financial', synchronymc: 'Synchrony', alliant: 'Alliant', creditone: 'Credit One', synchrony: 'Synchrony', cardless: 'Cardless', bilt: 'Bilt',
 };
 
 // Per issuer: drop = URL fragments that aren't single cards; name = names to use where link text is unclear;
@@ -25,7 +25,14 @@ const FIX = {
   capitalone: { names: Object.fromEntries(Object.entries({ ventureone: 'VentureOne', 'ventureone-good-credit': 'VentureOne (for good credit)', 'quicksilver-good-credit': 'Quicksilver (for good credit)', 'savor-good-credit': 'Savor (for good credit)', savorone: 'SavorOne', quicksilverone: 'QuicksilverOne', 't-mobile': 'T-Mobile Visa', rei: 'REI Co-op Mastercard', potterybarn: 'Pottery Barn Credit Card', westelm: 'West Elm Credit Card', 'williams-sonoma': 'Williams Sonoma Credit Card', thekeyrewards: 'The Key Rewards Visa (Williams Sonoma brands)', cabelas: "Cabela's CLUB Mastercard", 'bass-pro-shops': 'Bass Pro Shops CLUB Mastercard', 'bjs-wholesale-club': "BJ's One Mastercard", kohls: "Kohl's Card", 'discover-it-cash-back': 'Discover it Cash Back', 'club-business': 'Club Business Card', platinum: 'Platinum Mastercard', 'platinum-secured': 'Platinum Secured', 'savor-student': 'Savor Student', 'quicksilver-student': 'Quicksilver Student', 'quicksilver-secured': 'Quicksilver Secured' }).map(([k, v]) => [`credit-cards/${k}`, v])),
     exclude: /\/(fair-and-building|cash-back|travel-and-miles|students|compare|get-my-card|benefits|faq|homepage|charge-cards|lets-connect|business-hub|prequalify|credit-card-offers|reviews|[a-z-]*-rewards)\/?$|^small-business\/credit-cards\/(travel-and-miles|cash-back)/ },
   bofa: {},
-  wellsfargo: { exclude: /how-to|what-is/ },
+  wellsfargo: { exclude: /how-to|what-is/, names: { 'business-credit-cards/signify-business-cash-credit-card': 'Signify Business Cash Card' },
+    // Both Choice Privileges cards are issued by Wells Fargo but sold on Choice Hotels' page.
+    add: [{ name: 'Choice Privileges Mastercard', url: 'https://www.choicehotels.com/choice-privileges/earn-points/mastercard-credit-card' },
+      { name: 'Choice Privileges Select Mastercard', url: 'https://www.choicehotels.com/choice-privileges/earn-points/mastercard-credit-card#select' }] },
+  // Imprint runs co-branded cards for other companies; its partner pages describe the program, not each card's terms.
+  imprint: { program: true, names: Object.fromEntries(Object.entries({ shell: 'Shell', albertsons: 'Albertsons', 'brooks-brothers': 'Brooks Brothers', kroger: 'Kroger', rakuten: 'Rakuten', 'h-e-b': 'H-E-B', booking: 'Booking.com', 'turkish-airlines': 'Turkish Airlines', fetch: 'Fetch', 'central-market': 'Central Market', 'westgate-resorts': 'Westgate Resorts', 'holiday-inn': 'Holiday Inn', 'horizon-hobby': 'Horizon Hobby', cb2: 'CB2', 'crate-barrel': 'Crate & Barrel' }).map(([k, v]) => ['partners/' + k, v + ' card (Imprint)'])) },
+  keybank: { keep: /personal\/credit-cards\/(key-[a-z-]+-credit-card|keybank-[a-z-]+-mastercard)\.html$/,
+    names: { 'personal/credit-cards/key-cashback-credit-card.html': 'Key Cashback Credit Card', 'personal/credit-cards/key-secured-credit-card.html': 'Key Secured Credit Card', 'personal/credit-cards/keybank-latitude-mastercard.html': 'KeyBank Latitude Credit Card' } },
   usbank: { exclude: /extendpay|insider|co-branded-credit-cards|retrieve|benefits|business-credit-cards\.html|spend-management|accept-mail-offer/ },
   discover: { exclude: /reviews|card-smarts|calculator|credit-cards-to-build-credit/ },
   barclays: {},
@@ -66,7 +73,7 @@ function bestName(texts) {
   const opts = texts.map((t) => t.replace(/\s*(Opens|Button links|Links to)\b.*$/i, '').trim()).filter((t) => t && !junk.test(t) && t.length > 3);
   return opts.sort((a, b) => b.length - a.length)[0] || '';
 }
-const tidy = (s) => s.replace(/^on the /i, '').replace(/\s+(SPECIAL OFFER|Earn (up to )?[\d$]).*$/i, '').replace(/(\bCard®?)\s+(?!for\b|by\b|from\b)[A-Z][a-z].*$/, '$1').replace(/\s*®\s*/g, '® ').replace(/\s+SM\b/g, '').replace(/\s+/g, ' ').replace(/ ,/g, ',').replace(/® (?=[,)]|$)/g, '®').trim();
+const tidy = (s) => s.replace(/^(on the|more about) /i, '').replace(/^(Golden 1 )(on the|more about) /i, '$1').replace(/\s+(SPECIAL OFFER|Earn (up to )?[\d$]).*$/i, '').replace(/(\bCard®?)\s+(?!for\b|by\b|from\b)[A-Z][a-z].*$/, '$1').replace(/\s*®\s*/g, '® ').replace(/\s+SM\b/g, '').replace(/\s+/g, ' ').replace(/ ,/g, ',').replace(/® (?=[,)]|$)/g, '®').trim();
 const slug = (issuer, url) => issuer + '-' + new URL(url).pathname.replace(/\.(html|aspx)$/, '').split('/').filter(Boolean).slice(-2).join('-').replace(/-?credit-cards?-?/g, '-').replace(/^-|-$/g, '').replace(/--+/g, '-');
 
 const today = new Date().toISOString().slice(0, 10);
@@ -81,7 +88,7 @@ for (const [issuer, fix] of Object.entries(FIX)) for (const a of fix.add || []) 
   cards.push({ id: issuer + '-' + a.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-card-?$|-$/g, ''), issuer: ISSUER_NAMES[issuer], name: a.name, url: a.url, business: false, status: 'listed', firstSeen: (prevByUrl[a.url] || {}).firstSeen || today, lastSeen: today, details: detailed.has(a.url) });
   perIssuer[issuer] = (perIssuer[issuer] || 0) + 1;
 }
-for (const file of fs.readdirSync(dir).filter((f) => /^[a-z]+\.json$/.test(f)).sort()) {
+for (const file of fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f)).sort()) {
   const issuer = file.replace('.json', '');
   const fix = FIX[issuer] || {};
   const seen = new Set();

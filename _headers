@@ -1,12 +1,20 @@
-# Security headers for every file. Same policy as usefulailab.org, plus style-src and connect-src 'self' so pages can use style.css and load
-# its own data/*.json. Nothing loads from another site; the Ask buttons open the assistant in a new tab.
+# Security headers for every file: the usefulailab.org policy, plus style-src and connect-src 'self' so pages can
+# use style.css and load their own data/*.json. Nothing loads from another site; the Ask buttons open the
+# assistant in a new tab. Caching is explained in docs/caching.md.
 /*
   Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   Referrer-Policy: no-referrer
   X-Content-Type-Options: nosniff
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
 
-# The data changes once a day; let browsers and Cloudflare keep it for 10 minutes.
+# Linked as ?v=<content hash> by build.sh: a changed file gets a new address, so keep each version a year.
+/style.css
+  Cache-Control: public, max-age=31536000, immutable
+/common.js
+  Cache-Control: public, max-age=31536000, immutable
+
+# The data changes once a day. Browsers reuse it for 30 minutes, then show the copy they have while fetching
+# the new one in the background. Other sites and AI tools may fetch it.
 /data/*
-  Cache-Control: public, max-age=600
+  Cache-Control: public, max-age=1800, stale-while-revalidate=86400
   Access-Control-Allow-Origin: *

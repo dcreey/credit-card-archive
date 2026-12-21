@@ -4,7 +4,10 @@ const fs = require('fs'), path = require('path');
 const { execFileSync } = require('child_process');
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const list = JSON.parse(fs.readFileSync(path.join(__dirname, 'singles.json'), 'utf8'));
+// Usage: node tools/check-singles.js [file]  (default tools/singles.json; a file of candidates works too)
+const file = process.argv[2] || path.join(__dirname, 'singles.json');
+const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+const list = Array.isArray(raw) ? raw : raw.cards;
 const closedWords = /no longer (accepting|available|offered)|not accepting (new )?applications|has been discontinued/i;
 (async () => {
   const out = [];
@@ -21,5 +24,5 @@ const closedWords = /no longer (accepting|available|offered)|not accepting (new 
     out.push(row);
     console.log([c.name, status, how, row.textKB + 'KB', JSON.stringify(title), row.closedHint ? 'CLOSED? ' + row.closedHint : ''].join(' | '));
   }
-  fs.writeFileSync(path.join(__dirname, '..', 'sources', 'catalog', 'singles-check.json'), JSON.stringify(out, null, 2));
+  fs.writeFileSync(path.join(__dirname, '..', 'sources', 'catalog', process.argv[2] ? 'singles-candidates-check.json' : 'singles-check.json'), JSON.stringify(out, null, 2));
 })();

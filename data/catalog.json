@@ -3,6 +3,28 @@
   "method": "Cards linked from each issuer's own 'all cards' pages today, rendered in headless Chrome. 'listed' means the issuer lists it now; 'not listed' means it was listed on an earlier run and has since disappeared.",
   "cards": [
     {
+      "id": "wellsfargo-choice-privileges-mastercard",
+      "issuer": "Wells Fargo",
+      "name": "Choice Privileges Mastercard",
+      "url": "https://www.choicehotels.com/choice-privileges/earn-points/mastercard-credit-card",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "wellsfargo-choice-privileges-select-mastercard",
+      "issuer": "Wells Fargo",
+      "name": "Choice Privileges Select Mastercard",
+      "url": "https://www.choicehotels.com/choice-privileges/earn-points/mastercard-credit-card#select",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
       "id": "bilt-bilt-blue",
       "issuer": "Bilt",
       "name": "Bilt Blue Card",
@@ -11,7 +33,7 @@
       "status": "listed",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "details": false
+      "details": true
     },
     {
       "id": "bilt-bilt-obsidian",
@@ -2314,6 +2336,39 @@
       "details": false
     },
     {
+      "id": "golden1-member-cash-rewards-plus",
+      "issuer": "Golden 1",
+      "name": "Golden 1 Member Cash Rewards+",
+      "url": "https://www.golden1.com/credit-cards/member-cash-rewards-plus",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "golden1-member-rate-advantage",
+      "issuer": "Golden 1",
+      "name": "Golden 1 Member Rate Advantage",
+      "url": "https://www.golden1.com/credit-cards/member-rate-advantage",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "golden1-member-first",
+      "issuer": "Golden 1",
+      "name": "Golden 1 Member First",
+      "url": "https://www.golden1.com/credit-cards/member-first",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
       "id": "huntington-cash-back-card",
       "issuer": "Huntington",
       "name": "Huntington® Cashback Credit Card",
@@ -2362,6 +2417,219 @@
       "issuer": "Huntington",
       "name": "The Ohio State Voice Credit Card®",
       "url": "https://www.huntington.com/Personal/credit-card/osu-credit-card",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "imprint-partners-shell",
+      "issuer": "Imprint",
+      "name": "Shell card (Imprint)",
+      "url": "https://imprint.co/partners/shell",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-albertsons",
+      "issuer": "Imprint",
+      "name": "Albertsons card (Imprint)",
+      "url": "https://imprint.co/partners/albertsons",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-brooks-brothers",
+      "issuer": "Imprint",
+      "name": "Brooks Brothers card (Imprint)",
+      "url": "https://imprint.co/partners/brooks-brothers",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-kroger",
+      "issuer": "Imprint",
+      "name": "Kroger card (Imprint)",
+      "url": "https://imprint.co/partners/kroger",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-rakuten",
+      "issuer": "Imprint",
+      "name": "Rakuten card (Imprint)",
+      "url": "https://imprint.co/partners/rakuten",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-h-e-b",
+      "issuer": "Imprint",
+      "name": "H-E-B card (Imprint)",
+      "url": "https://imprint.co/partners/h-e-b",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-booking",
+      "issuer": "Imprint",
+      "name": "Booking.com card (Imprint)",
+      "url": "https://imprint.co/partners/booking",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-turkish-airlines",
+      "issuer": "Imprint",
+      "name": "Turkish Airlines card (Imprint)",
+      "url": "https://imprint.co/partners/turkish-airlines",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-fetch",
+      "issuer": "Imprint",
+      "name": "Fetch card (Imprint)",
+      "url": "https://imprint.co/partners/fetch",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-central-market",
+      "issuer": "Imprint",
+      "name": "Central Market card (Imprint)",
+      "url": "https://imprint.co/partners/central-market",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-westgate-resorts",
+      "issuer": "Imprint",
+      "name": "Westgate Resorts card (Imprint)",
+      "url": "https://imprint.co/partners/westgate-resorts",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-holiday-inn",
+      "issuer": "Imprint",
+      "name": "Holiday Inn card (Imprint)",
+      "url": "https://imprint.co/partners/holiday-inn",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-horizon-hobby",
+      "issuer": "Imprint",
+      "name": "Horizon Hobby card (Imprint)",
+      "url": "https://imprint.co/partners/horizon-hobby",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-cb2",
+      "issuer": "Imprint",
+      "name": "CB2 card (Imprint)",
+      "url": "https://imprint.co/partners/cb2",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "imprint-partners-crate-barrel",
+      "issuer": "Imprint",
+      "name": "Crate & Barrel card (Imprint)",
+      "url": "https://imprint.co/partners/crate-barrel",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false,
+      "program": true
+    },
+    {
+      "id": "keybank-key-secured",
+      "issuer": "KeyBank",
+      "name": "Key Secured Credit Card",
+      "url": "https://www.key.com/personal/credit-cards/key-secured-credit-card.html",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "keybank-keybank-latitude-mastercard",
+      "issuer": "KeyBank",
+      "name": "KeyBank Latitude Credit Card",
+      "url": "https://www.key.com/personal/credit-cards/keybank-latitude-mastercard.html",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "keybank-key-cashback",
+      "issuer": "KeyBank",
+      "name": "Key Cashback Credit Card",
+      "url": "https://www.key.com/personal/credit-cards/key-cashback-credit-card.html",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
@@ -2989,6 +3257,17 @@
       "details": true
     },
     {
+      "id": "wellsfargo-business-signify-business-cash",
+      "issuer": "Wells Fargo",
+      "name": "Signify Business Cash Card",
+      "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
       "id": "wellsfargo-autograph-journey-visa",
       "issuer": "Wells Fargo",
       "name": "Autograph Journey Visa Credit Card",
@@ -3214,6 +3493,42 @@
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
       "details": true
+    },
+    {
+      "id": "partner-robinhood-gold-card",
+      "issuer": "Coastal Community Bank (Robinhood)",
+      "name": "Robinhood Gold Card",
+      "url": "https://robinhood.com/creditcard",
+      "business": false,
+      "status": "listed",
+      "source": "card's own page",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "partner-amtrak-guest-rewards-preferred-mastercard",
+      "issuer": "First National Bank of Omaha",
+      "name": "Amtrak Guest Rewards Preferred Mastercard",
+      "url": "https://www.amtrak.com/guestrewards/apply",
+      "business": false,
+      "status": "listed",
+      "source": "card's own page",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
+    },
+    {
+      "id": "partner-amtrak-guest-rewards-mastercard",
+      "issuer": "First National Bank of Omaha",
+      "name": "Amtrak Guest Rewards Mastercard",
+      "url": "https://www.amtrak.com/guestrewards/apply#no-fee",
+      "business": false,
+      "status": "listed",
+      "source": "card's own page",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": false
     },
     {
       "id": "closed-citi-custom-cash-card",

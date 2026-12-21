@@ -1,9 +1,10 @@
 {
   "unconfirmed": [
-    "Robinhood Gold Card",
-    "Lowe's Advantage Card",
-    "Mission Lane Visa",
-    "Upgrade Card"
+    "Lowe's Advantage Card (page blocks automated requests)",
+    "Mission Lane Visa (page blocks automated requests)",
+    "Upgrade cards (no public card page found; the OneCard page is for activation)",
+    "USAA cards (listing page requires login)",
+    "Alliant cards (listing page blocks automated requests)"
   ],
   "cards": [
     {
@@ -91,6 +92,21 @@
       "issuer": "Cardless",
       "name": "TAP Miles&Go American Express Card",
       "url": "https://www.flytap.com/en-us/miles-and-go/tap-miles-and-go-american-express-credit-card"
+    },
+    {
+      "issuer": "Coastal Community Bank (Robinhood)",
+      "name": "Robinhood Gold Card",
+      "url": "https://robinhood.com/creditcard"
+    },
+    {
+      "issuer": "First National Bank of Omaha",
+      "name": "Amtrak Guest Rewards Preferred Mastercard",
+      "url": "https://www.amtrak.com/guestrewards/apply"
+    },
+    {
+      "issuer": "First National Bank of Omaha",
+      "name": "Amtrak Guest Rewards Mastercard",
+      "url": "https://www.amtrak.com/guestrewards/apply#no-fee"
     }
   ]
 }

@@ -29,8 +29,9 @@
   <h2>Cards that need attention</h2>
   <div class="scroll"><table id="problems"></table></div>
 
-  <h2>Recent changes</h2>
-  <p class="muted">Cards whose benefit text changed most recently, from the daily checks and, where available, the Internet Archive's older copies.</p>
+  <h2>Fee changes over the years</h2>
+  <p class="muted">From the Internet Archive's copies of each card's page, about one a quarter. Only the dates and fees are kept here; the links open the archived pages.</p>
+  <p class="totals" id="histsum"></p>
   <div class="scroll"><table id="changes"></table></div>
 </main>
 <footer><div class="wrap">
@@ -58,15 +59,16 @@
     return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a></td><td><span class="pill bad">${h.status !== 'ok' ? h.status : 'changed'}</span></td><td class="n">${h.status !== 'ok' ? day(h.since) : h.changed || ''}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(health, k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
   }).join('') : '<tr><td class="note">Every listed card\'s page loaded on the last check, and no details are out of date.</td></tr>';
 
-  // Latest change per card: from the Internet Archive history where we have it, else the daily checks.
-  const latest = all.filter((k) => k.status === 'listed').map((k) => {
-    const hist = (history.cards[k.id] || {}).versions || [];
-    const last = hist[hist.length - 1];
-    const h = health.cards[k.id] || {};
-    return { k, date: last ? last.from : null, versions: hist.length, archive: last && last.archive };
-  }).filter((x) => x.date).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 40);
-  $('#changes').innerHTML = latest.length ? '<tr><th>Card</th><th>Last changed</th><th>Versions seen</th><th>Archived copy</th></tr>' + latest.map((x) =>
-    `<tr><td>${esc(x.k.issuer)} ${esc(x.k.name)}</td><td class="n">${x.date}</td><td class="n">${x.versions}</td><td>${x.archive ? `<a href="${esc(x.archive)}" rel="noopener">Internet Archive</a>` : ''}</td></tr>`).join('') : '<tr><td class="note">No changes recorded yet.</td></tr>';
+  // Fee history per card, from the Internet Archive.
+  const H = history.cards || {};
+  const withHist = all.filter((k) => k.status === 'listed' && (H[k.id] || {}).versions && H[k.id].versions.length);
+  const feeChanged = withHist.filter((k) => H[k.id].versions.filter((v) => v.fee != null).length > 1)
+    .sort((a, b) => (H[a.id].versions.at(-1).from < H[b.id].versions.at(-1).from ? 1 : -1));
+  $('#histsum').textContent = withHist.length ? `${withHist.length} cards traced so far (updated ${history.updated}); ${feeChanged.length} changed their annual fee.` : 'Not traced yet.';
+  $('#changes').innerHTML = feeChanged.length ? '<tr><th>Card</th><th>Annual fee over time</th><th>Archived pages</th></tr>' + feeChanged.map((k) => {
+    const v = H[k.id].versions.filter((x) => x.fee != null);
+    return `<tr><td>${esc(k.issuer)} ${esc(k.name)}</td><td class="n">${v.map((x) => `$${x.fee} <span class="note">${x.from.slice(0, 7)}</span>`).join(' → ')}</td><td><a href="https://web.archive.org/web/*/${esc(H[k.id].url)}" rel="noopener">all copies</a></td></tr>`;
+  }).join('') : '<tr><td class="note">No fee changes found yet.</td></tr>';
 })();
 </script>
 </body>

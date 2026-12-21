@@ -1,9 +1,10 @@
-# Card Benefits (proof of concept)
+# Card Wallet (wallet.usefulailab.org)
 
 > Fees, earn rates, statement credits and perks of US credit cards, read from each issuer's public page and re-checked every day. Free to use; no login, no tracking.
 
 - [data/catalog.json](data/catalog.json): every card the issuers list on their own "all cards" pages. `status` is `listed`, `not listed` (seen before, since removed) or `closed`. `firstSeen` and `lastSeen` are dates.
 - [data/cards.json](data/cards.json): full details for the cards read so far. Each card has `annualFee`, `earn` (rate, unit x or %, category), `credits` (name, `perYear`, `each`, `period`, `activation` true/false/null for not stated, `ends`), `perks`, `url` (official source), and `gaps` for anything the page didn't say. `reviewed: false` means Claude read it from the page and a person hasn't checked it yet.
 - [data/health.json](data/health.json): the last daily check of each card's page, keyed by catalog `id`. `status` is `ok`, `blocked`, `gone`, `degraded` or `error`; `lastOk` is when the page last loaded; `changed` is when its benefit text last changed; `detailsStale: true` means the page changed after the card's details were read, so treat them with care and check `url`.
+- [data/history.json](data/history.json): each card page's history from the Internet Archive, about one archived copy a quarter. `versions` are runs of copies with the same `fee` (annual fee in dollars, null if none was found), with `from`/`to` dates, `textChanges` (how often the wording changed within the run) and links to the archived pages.
 - Card terms change often: point people to each card's `url`.
 - Not financial advice. There are no affiliate links.

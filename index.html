@@ -94,7 +94,7 @@
 <script>
 (async function () {
   const { $, esc, money, day, toast, pageState } = CW;
-  const { data, health, all, listed, cards } = await CW.load();
+  const { data, health, history, all, listed, cards } = await CW.load();
   const byKey = Object.fromEntries(all.map((k) => [k.id, k]));
   const KEY = 'cards.selected.v2';
   let selected = new Set(JSON.parse(localStorage.getItem(KEY) || '[]').filter((id) => byKey[id]));
@@ -131,6 +131,14 @@
     const amt = cr.each && cr.perYear ? `${money(cr.each)} → ${money(cr.perYear)}/yr` : cr.perYear ? `${money(cr.perYear)}/yr` : money(cr.each);
     return `<tr><td>${esc(cr.name)}${cr.note ? `<div class="note">${esc(cr.note)}</div>` : ''}</td><td class="n">${amt}</td><td>${esc(data.periods[cr.period] || cr.period)}</td><td>${act}</td><td class="n">${cr.ends || ''}</td></tr>`;
   }
+  // The card's annual fee over the years, from the Internet Archive's copies of its page.
+  function historyHtml(k) {
+    const h = (history.cards || {})[k.id];
+    const v = ((h || {}).versions || []).filter((x) => x.fee != null);
+    if (!v.length) return '';
+    const link = `<a href="https://web.archive.org/web/*/${esc(h.url)}" rel="noopener">archived pages</a>`;
+    return `<p class="state">${v.length > 1 ? `Annual fee over time: ${v.map((x) => `${money(x.fee)} (${x.from.slice(0, 7)})`).join(' → ')}` : `Annual fee ${money(v[0].fee)} in every archived copy since ${v[0].from.slice(0, 7)}`} · ${link}</p>`;
+  }
   function renderWallet() {
     const picked = all.filter((k) => selected.has(k.id));
     const withD = picked.filter((k) => k.detail);
@@ -141,7 +149,7 @@
     let out = `<p class="totals">${picked.length} card${picked.length > 1 ? 's' : ''} · annual fees ${money(fees)} · credits if you use every one ${money(credits)}/yr</p>`;
     for (const k of withD) {
       const c = k.detail;
-      out += `<div class="card"><h3>${esc(c.issuer)} ${esc(c.name)}</h3><div class="fee">Annual fee ${money(c.annualFee)}${c.feeNote ? ' (' + esc(c.feeNote) + ')' : ''} · <a href="${esc(c.url)}" rel="noopener">issuer's page</a></div>${stateHtml(k)}`;
+      out += `<div class="card"><h3>${esc(c.issuer)} ${esc(c.name)}</h3><div class="fee">Annual fee ${money(c.annualFee)}${c.feeNote ? ' (' + esc(c.feeNote) + ')' : ''} · <a href="${esc(c.url)}" rel="noopener">issuer's page</a></div>${stateHtml(k)}${historyHtml(k)}`;
       if (c.earn.length) out += `<p class="note">${c.earn.map((e) => `<b>${e.rate}${e.unit}</b> ${esc(e.on)}${e.ends ? ' (to ' + e.ends + ')' : ''}`).join(' · ')}</p>`;
       if (c.rotating && c.rotating.length) out += `<p class="note">${c.rotating.map((r) => (typeof r === 'string' ? esc(r) : `<b>${esc(r.quarter)}:</b> ${esc(r.categories)}`)).join('<br>')}</p>`;
       if (c.credits.length) out += `<div class="scroll"><table><tr><th>Credit</th><th>Amount</th><th>Resets</th><th>Activate?</th><th>Ends</th></tr>${c.credits.map(creditRow).join('')}</table></div>`;

@@ -1,0 +1,52 @@
+[
+  {
+    "issuer": "Coastal Community Bank (Robinhood)",
+    "name": "Robinhood Gold Card",
+    "url": "https://robinhood.com/creditcard",
+    "status": 200,
+    "how": "plain",
+    "textKB": 4,
+    "title": "Robinhood Gold Card",
+    "closedHint": ""
+  },
+  {
+    "issuer": "First National Bank of Omaha",
+    "name": "Amtrak Guest Rewards Preferred Mastercard",
+    "url": "https://www.amtrak.com/guestrewards/apply",
+    "status": 200,
+    "how": "plain",
+    "textKB": 54,
+    "title": "Amtrak Guest Rewards Credit Cards | Compare &amp; Apply",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Upgrade",
+    "name": "Upgrade Cash Rewards Visa",
+    "url": "https://www.upgrade.com/card/",
+    "status": 200,
+    "how": "plain",
+    "textKB": 2,
+    "title": "Upgrade OneCard Activate card page | Upgrade",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Upgrade",
+    "name": "Upgrade Cash Rewards Visa",
+    "url": "https://www.upgrade.com/credit-cards/",
+    "status": 404,
+    "how": "chrome",
+    "textKB": 2,
+    "title": "Upgrade Logo",
+    "closedHint": ""
+  },
+  {
+    "issuer": "Mission Lane",
+    "name": "Mission Lane Visa",
+    "url": "https://www.missionlane.com/",
+    "status": 403,
+    "how": "chrome",
+    "textKB": 5,
+    "title": "Mission Lane - Credit Cards Trusted by Millions",
+    "closedHint": ""
+  }
+]

@@ -1,0 +1,70 @@
+{
+ "cards": {
+  "amex-card-platinum": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/platinum",
+   "checked": "2026-12-21",
+   "lastCapture": "20261015072131",
+   "copies": 36,
+   "unreadable": 34,
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "to": "2026-10-15",
+     "fee": 895,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260701000616/https://www.americanexpress.com/us/credit-cards/card/platinum",
+     "lastArchive": "https://web.archive.org/web/20261015072131/https://www.americanexpress.com/us/credit-cards/card/platinum"
+    }
+   ]
+  },
+  "chase-sapphire-reserve": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+   "checked": "2026-12-21",
+   "lastCapture": "20261011104620",
+   "copies": 29,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2025-04-03",
+     "fee": 550,
+     "copies": 22,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20200114181737/https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+     "lastArchive": "https://web.archive.org/web/20250403095710/https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+    },
+    {
+     "from": "2025-07-02",
+     "to": "2026-10-11",
+     "fee": 795,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250702081517/https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+     "lastArchive": "https://web.archive.org/web/20261011104620/https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+    }
+   ]
+  },
+  "bilt-bilt-blue": {
+   "url": "https://www.bilt.com/card",
+   "checked": "2026-12-21",
+   "sharedPage": true,
+   "lastCapture": "20261001160625",
+   "copies": 4,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "to": "2026-10-01",
+     "fee": null,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260701203836/https://www.bilt.com/card",
+     "lastArchive": "https://web.archive.org/web/20261001160625/https://www.bilt.com/card"
+    }
+   ]
+  }
+ },
+ "about": "Each card page's history from the Internet Archive. versions: runs of archived copies (about one a quarter) that stated the same annual fee, with the dates of the first and last copy, the fee (null if none was found), how many times the benefit wording changed within the run (textChanges: rewording, new dates and welcome offers count too), and links to the first and last archived copy. unreadable: copies that held no terms, usually pages built by scripts.",
+ "updated": "2026-12-21"
+}

@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "url": "https://www.key.com/personal/credit-cards/rewards/index.html",
+    "texts": [
+      "KeyBank Rewards"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/credit-cards/frequently-asked-questions.html",
+    "texts": [
+      "Credit Card FAQs"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/credit-cards/key-secured-credit-card.html",
+    "texts": [
+      "Key Secured Credit Card",
+      "credit card to help build your credit",
+      "Key Secured Credit Card ®",
+      "Learn More"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/credit-cards/keybank-latitude-mastercard.html",
+    "texts": [
+      "KeyBank Latitude Credit Card",
+      "credit card with low interest rates",
+      "KeyBank Latitude ® Credit Card",
+      "Learn More"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/credit-cards/key-cashback-credit-card.html",
+    "texts": [
+      "Key Cashback Credit Card",
+      "card that earns you cashback",
+      "Key Cashback ® Credit Card",
+      "Learn More",
+      "earn up to 2% cashback on every purchase."
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/services/checking-savings/debit-cards.html",
+    "texts": [
+      "Debit Cards"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/credit-cards.html",
+    "texts": [
+      "Credit Cards"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  },
+  {
+    "url": "https://www.key.com/personal/credit-cards/%7B%7B%20domain%20%7D%7D/ibxao/ao/index.html",
+    "texts": [
+      "Apply Now"
+    ],
+    "from": "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+  }
+]
