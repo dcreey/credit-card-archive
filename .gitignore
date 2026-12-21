@@ -10,3 +10,4 @@ node_modules/
 .claude/
 # Benefit sentences copied from the issuers' pages: kept locally, not published (copyright).
 snapshots/
+dist/

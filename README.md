@@ -27,6 +27,10 @@ node tools/pipeline.js --discover --no-extract
 
 `sources/` (raw pages) and `snapshots/` (benefit text) stay on the machine that ran the job and are never committed.
 
+## Website
+
+Live at https://wallet.usefulailab.org: a Cloudflare Worker that serves files only (`wrangler.jsonc`), connected to this repo, so every push to `main` publishes within a couple of minutes, including the daily data commits. `sh build.sh` copies the page, `llms.txt`, `robots.txt`, `_headers` and `data/*.json` into `dist/`; nothing else is published. `_headers` allows no outside scripts, styles, images or trackers.
+
 ## Where the job runs
 
 GitHub's servers use data-center addresses, which some banks block. If the daily report shows many `blocked` pages, the same command can run on a home computer on a schedule (for example with `launchd` or `cron`), and commit and push the results.

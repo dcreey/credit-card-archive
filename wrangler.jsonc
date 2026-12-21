@@ -1,0 +1,7 @@
+// Cloudflare Workers static site for wallet.usefulailab.org: `sh build.sh` fills dist/, `npx wrangler deploy` publishes it.
+// dist/_headers sets the security headers. No Worker code runs: files only.
+{
+  "name": "card-wallet",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}
