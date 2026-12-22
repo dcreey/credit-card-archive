@@ -90,7 +90,7 @@ async function fetchCard(url, card) {
         if (best.status === 'ok') {
           const textHash = hash(best.benefits);
           fs.writeFileSync(path.join(root, 'snapshots', `${card.id}.txt`), `${card.name}\n${card.url}\n\n${best.benefits}\n`);
-          Object.assign(h, { lastOk: now, failStreak: 0, since: before.status === 'ok' ? before.since : today, textHash, changed: before.textHash && before.textHash !== textHash ? today : (before.changed || today), chars: best.benefits.length });
+          Object.assign(h, { lastOk: now, failStreak: 0, since: before.status === 'ok' ? before.since : today, textHash, changed: before.textHash && before.textHash !== textHash ? today : (before.changed || today), chars: best.benefits.length, fees: best.fees });
           if (!before.textHash) events.first.push(card);
           else if (before.textHash !== textHash) events.changed.push(card);
           if (before.status && before.status !== 'ok') events.recovered.push(card);
@@ -123,7 +123,7 @@ async function fetchCard(url, card) {
     chrome: all.filter((h) => h.status === 'ok' && h.method === 'chrome').length,
     stale: all.filter((h) => h.detailsStale).length,
   };
-  health.about = "One entry per card the issuer lists. status: ok (the card's page loaded with its terms), blocked (the site refused the request), gone (the page no longer exists), degraded (a page loaded without the card or its terms), error (timeout or other failure). lastOk is the last time the page was read; textHash identifies the benefit text, and changed is the date it last changed. detailsStale means the page changed after the card's details were read.";
+  health.about = "One entry per card the issuer lists. status: ok (the card's page loaded with its terms), blocked (the site refused the request), gone (the page no longer exists), degraded (a page loaded without the card or its terms), error (timeout or other failure). lastOk is the last time the page was read; textHash identifies the benefit text, and changed is the date it last changed. fees lists the annual fees the page states in dollars (more than one when the page also shows other cards or a fee after the first year). detailsStale means the page changed after the card's details were read.";
   if (!only) fs.writeFileSync(healthFile, JSON.stringify(health, null, 1) + '\n');
   else {
     // A partial run updates only the cards it fetched.

@@ -1,6 +1,9 @@
 // Reads card details from the saved benefit text (snapshots/<id>.txt) with Claude, for the cards that need it:
 // cards the catalog lists with no details yet, and cards whose page changed after their details were read.
-// Usage: node tools/extract.js [--limit N] [--only id,id] [--dry]
+// Usage: node tools/extract.js [--limit N] [--only id,id] [--dry] [--from folder]
+//
+// --from folder: take the details from <folder>/<id>.json (one object in the SCHEMA shape below) instead of
+// calling the API, for example when they were read in a Claude Code session with the same rules.
 //
 // Without ANTHROPIC_API_KEY (or with --dry) it only lists the queue. With a key, it writes the new details into
 // data/cards.json marked "reviewed": false; the scheduled job puts them in a pull request for a person to check.
@@ -14,6 +17,7 @@ const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
 const limit = +(opt('--limit') || Infinity);
 const only = opt('--only') ? opt('--only').split(',') : null;
 const MODEL = process.env.EXTRACT_MODEL || 'claude-opus-5-5';
+const from = opt('--from');
 const today = new Date().toISOString().slice(0, 10);
 
 const cardsFile = path.join(root, 'data', 'cards.json');
@@ -66,6 +70,7 @@ Rules:
 (async () => {
   console.log(`${queue.length} cards need details${only ? ' (selected)' : ''}.`);
   for (const k of queue) console.log(`- ${k.id}${byUrl[k.url.replace(/\/$/, '')] ? ' (page changed)' : ' (no details yet)'}`);
+  if (from) return mergeFrom(from);
   if (args.includes('--dry') || !process.env.ANTHROPIC_API_KEY) {
     if (!args.includes('--dry')) console.log('\nANTHROPIC_API_KEY is not set: nothing was read. Set it to read these cards automatically.');
     return;
@@ -93,6 +98,20 @@ Rules:
       console.log(`  ${k.id}: failed (${String(e.message || e).slice(0, 140)})`);
       continue;
     }
+    save(k, out, MODEL);
+    ok++;
+    console.log(`  ${k.id}: read (${out.earn.length} earn rates, ${out.credits.length} credits)`);
+  }
+  console.log(`\nRead ${ok} of ${queue.length}. New details are marked "reviewed": false until a person checks them (node tools/mark-reviewed.js <id>).`);
+})();
+
+function save(k, out, by) {
+    // The benefit text often leaves out the fee line ("ANNUAL FEE $95"); fetch-all records the fees the whole
+    // page states. Use that when it is a single amount.
+    const fees = health[k.id].fees || [];
+    if (out.annualFee === null && fees.length === 1) {
+      out = { ...out, annualFee: fees[0], gaps: out.gaps.filter((g) => !/annual fee/i.test(g)) };
+    }
     const prev = byUrl[k.url.replace(/\/$/, '')];
     const card = {
       ...(prev || {}),
@@ -106,16 +125,42 @@ Rules:
       credits: out.credits.map((c) => Object.fromEntries(Object.entries(c).filter(([key, v]) => ['activation', 'perYear'].includes(key) || (v !== '' && v !== null)))),
       gaps: out.gaps,
       sourceHash: health[k.id].textHash, checked: today,
-      reviewed: false, extractedBy: MODEL,
+      reviewed: false, extractedBy: by,
     };
     if (!card.feeNote) delete card.feeNote;
     if (!card.gaps.length) delete card.gaps;
     const i = db.cards.findIndex((c) => c.id === card.id);
     if (i >= 0) db.cards[i] = card; else db.cards.push(card);
     byUrl[k.url.replace(/\/$/, '')] = card;
-    ok++;
-    console.log(`  ${k.id}: read (${out.earn.length} earn rates, ${out.credits.length} credits)`);
     fs.writeFileSync(cardsFile, JSON.stringify(db, null, 2) + '\n'); // save as it goes
+}
+
+// Checks one result against SCHEMA (types, required keys, allowed values); returns a list of problems.
+function problems(v, sch = SCHEMA, at = '') {
+  const types = [].concat(sch.type || []);
+  const t = v === null ? 'null' : Array.isArray(v) ? 'array' : typeof v;
+  if (types.length && !types.includes(t)) return [`${at || 'value'}: ${t}, expected ${types.join('|')}`];
+  if (sch.enum && !sch.enum.includes(v)) return [`${at}: "${v}" not allowed`];
+  if (t === 'array') return v.flatMap((x, i) => problems(x, sch.items, `${at}[${i}]`));
+  if (t === 'object' && sch.properties) {
+    const out = (sch.required || []).filter((key) => !(key in v)).map((key) => `${at}.${key}: missing`);
+    for (const [key, x] of Object.entries(v)) out.push(...(sch.properties[key] ? problems(x, sch.properties[key], `${at}.${key}`) : [`${at}.${key}: unexpected`]));
+    return out;
   }
-  console.log(`\nRead ${ok} of ${queue.length}. New details are marked "reviewed": false until a person checks them (node tools/mark-reviewed.js <id>).`);
-})();
+  return [];
+}
+
+function mergeFrom(dir) {
+  let ok = 0;
+  for (const k of queue) {
+    const file = path.join(dir, `${k.id}.json`);
+    if (!fs.existsSync(file)) { console.log(`  ${k.id}: no file; skipped`); continue; }
+    let out;
+    try { out = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.log(`  ${k.id}: not JSON; skipped`); continue; }
+    const bad = problems(out);
+    if (bad.length) { console.log(`  ${k.id}: skipped (${bad.slice(0, 3).join('; ')})`); continue; }
+    save(k, out, process.env.EXTRACT_BY || 'Claude (Claude Code session)');
+    ok++;
+  }
+  console.log(`\nMerged ${ok} of ${queue.length}, marked "reviewed": false.`);
+}

@@ -101,17 +101,18 @@
   },
   "bmo-bmo-cash-back": {
    "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-cash-back-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "6c53850ffd8fddd4",
    "changed": "2026-12-21",
-   "chars": 4070
+   "chars": 4070,
+   "fees": []
   },
   "citizens-summit-reserve": {
    "url": "https://www.citizensbank.com/credit-cards/summit-reserve.aspx",
@@ -214,17 +215,18 @@
   },
   "penfed-power-cash-rewards-visa": {
    "url": "https://www.penfed.org/credit-cards/power-cash-rewards-visa",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "f882ffdf2a1f4c3f",
    "changed": "2026-12-21",
-   "chars": 3393
+   "chars": 3393,
+   "fees": []
   },
   "pnc-pnc-cash-rewards-visa": {
    "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
@@ -256,17 +258,18 @@
   },
   "fnbo-evergreen": {
    "url": "https://www.fnbo.com/small-business/credit-cards/evergreen",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "f4058484612914ab",
    "changed": "2026-12-21",
-   "chars": 513
+   "chars": 513,
+   "fees": []
   },
   "becu-rewards-points": {
    "url": "https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card",
@@ -284,17 +287,20 @@
   },
   "td-cash-card": {
    "url": "https://www.td.com/us/en/personal-banking/credit-cards/cash-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "07f63ec9b8267754",
    "changed": "2026-12-21",
-   "chars": 2980
+   "chars": 2980,
+   "fees": [
+    0
+   ]
   },
   "truist-enjoy-cash": {
    "url": "https://www.truist.com/credit-cards/enjoy-cash",
@@ -398,13 +404,13 @@
   },
   "schoolsfirst-just-for-school-employees": {
    "url": "https://www.schoolsfirstfcu.org/products/just-for-school-employees/credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "degraded",
    "method": "chrome",
    "http": null,
    "note": "no annual fee or benefit text found",
    "lastOk": null,
-   "failStreak": 1,
+   "failStreak": 2,
    "since": "2026-12-21",
    "textHash": null,
    "changed": null,
@@ -468,17 +474,17 @@
   },
   "partner-apple-card": {
    "url": "https://www.apple.com/apple-card/",
-   "checked": "2026-12-21T18:47:48.766Z",
-   "status": "degraded",
+   "checked": "2026-12-22T00:00:37.869Z",
+   "status": "ok",
    "method": "chrome",
    "http": null,
-   "note": "no annual fee or benefit text found",
-   "lastOk": null,
-   "failStreak": 1,
-   "since": "2026-12-21",
-   "textHash": null,
-   "changed": null,
-   "chars": 0
+   "note": "",
+   "lastOk": "2026-12-22T00:00:37.869Z",
+   "failStreak": 0,
+   "since": "2026-12-22",
+   "textHash": "f4944b36571eddc2",
+   "changed": "2026-12-22",
+   "chars": 8084
   },
   "partner-onepay-cashrewards-card": {
    "url": "https://www.onepay.com/credit-card",
@@ -496,17 +502,18 @@
   },
   "regions-prestige": {
    "url": "https://www.regions.com/personal-banking/credit-cards/prestige-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:05:37.479Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:05:37.479Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "527b3747c224f7de",
    "changed": "2026-12-21",
-   "chars": 3104
+   "chars": 3104,
+   "fees": []
   },
   "partner-qatar-airways-privilege-club-visa-infinite-99": {
    "url": "https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html#99",
@@ -540,17 +547,20 @@
   },
   "amex-business-american-express-business-platinum-amex": {
    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "5ab0781262c5ebce",
    "changed": "2026-12-21",
-   "chars": 12846
+   "chars": 12846,
+   "fees": [
+    895
+   ]
   },
   "partner-paypal-cashback-mastercard": {
    "url": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
@@ -568,13 +578,13 @@
   },
   "synchronymc-financing-synchrony-project-card": {
    "url": "https://www.synchrony.com/financing/synchrony-project-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "degraded",
    "method": "chrome",
    "http": null,
    "note": "no annual fee or benefit text found",
    "lastOk": null,
-   "failStreak": 1,
+   "failStreak": 2,
    "since": "2026-12-21",
    "textHash": null,
    "changed": null,
@@ -582,13 +592,13 @@
   },
   "partner-sam-s-club-mastercard": {
    "url": "https://www.samsclub.com/content/credit",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "blocked",
    "method": "plain",
    "http": 200,
    "note": "almost empty page (383 characters)",
    "lastOk": null,
-   "failStreak": 1,
+   "failStreak": 2,
    "since": "2026-12-21",
    "textHash": null,
    "changed": null,
@@ -698,17 +708,20 @@
   },
   "bmo-bmo-platinum": {
    "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "fa2482bc2ba7e6e6",
    "changed": "2026-12-21",
-   "chars": 1145
+   "chars": 1145,
+   "fees": [
+    0
+   ]
   },
   "discover-student-it-card": {
    "url": "https://www.discover.com/credit-cards/student-credit-card/it-card",
@@ -783,12 +796,12 @@
   },
   "bofa-products-unlimited-cash-back": {
    "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-21T23:38:01.764Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "56b626fc56e6e146",
@@ -910,17 +923,18 @@
   },
   "navyfederal-cash-rewards-secured": {
    "url": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards-secured.html",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "10955af37a0b83d7",
    "changed": "2026-12-21",
-   "chars": 1191
+   "chars": 1191,
+   "fees": []
   },
   "td-double-up": {
    "url": "https://www.td.com/us/en/personal-banking/credit-cards/double-up",
@@ -981,26 +995,27 @@
   },
   "bmo-bmo-platinum-rewards": {
    "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-rewards-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "5e2fb12c68449b00",
    "changed": "2026-12-21",
-   "chars": 3102
+   "chars": 3102,
+   "fees": []
   },
   "synchronymc-home-synchrony-home": {
    "url": "https://www.synchrony.com/financing/home/synchrony-home-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-21T23:38:01.764Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "dfcafb73a5395931",
@@ -1178,17 +1193,20 @@
   },
   "penfed-gold-visa": {
    "url": "https://www.penfed.org/credit-cards/gold-visa",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "184c923b4145a4b8",
    "changed": "2026-12-21",
-   "chars": 356
+   "chars": 356,
+   "fees": [
+    0
+   ]
   },
   "mtb-visa": {
    "url": "https://www3.mtb.com/personal/credit-cards/visa-credit-card",
@@ -1206,12 +1224,12 @@
   },
   "bofa-products-bankamericard": {
    "url": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-21T23:38:01.764Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "8e1ddc3a152fd728",
@@ -1279,59 +1297,65 @@
   },
   "pnc-pnc-spend-wise-visa": {
    "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-spend-wise-visa-credit-card.html",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "408ad8becc868a5c",
    "changed": "2026-12-21",
-   "chars": 291
+   "chars": 291,
+   "fees": [
+    0
+   ]
   },
   "bmo-bmo-premium-rewards": {
    "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-premium-rewards-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "22414939c441e17d",
    "changed": "2026-12-21",
-   "chars": 2236
+   "chars": 2236,
+   "fees": []
   },
   "td-flex-pay": {
    "url": "https://www.td.com/us/en/personal-banking/credit-cards/flex-pay",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "47185ac3c9d016e8",
    "changed": "2026-12-21",
-   "chars": 541
+   "chars": 541,
+   "fees": []
   },
   "regions-life": {
    "url": "https://www.regions.com/personal-banking/credit-cards/life-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:05:37.479Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:05:37.479Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "8143c7dcf877822d",
    "changed": "2026-12-21",
-   "chars": 843
+   "chars": 843,
+   "fees": []
   },
   "synchronymc-car-care-cardholder": {
    "url": "https://www.synchrony.com/financing/car-care/cardholder",
@@ -1589,17 +1613,17 @@
   },
   "huntington-voice-low-rate": {
    "url": "https://www.huntington.com/Personal/credit-card/voice-low-rate-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
-   "status": "degraded",
+   "checked": "2026-12-22T00:00:37.869Z",
+   "status": "ok",
    "method": "chrome",
    "http": null,
-   "note": "no annual fee or benefit text found",
-   "lastOk": null,
-   "failStreak": 1,
-   "since": "2026-12-21",
-   "textHash": null,
-   "changed": null,
-   "chars": 0
+   "note": "",
+   "lastOk": "2026-12-22T00:00:37.869Z",
+   "failStreak": 0,
+   "since": "2026-12-22",
+   "textHash": "a5c7f6d9270ed1c7",
+   "changed": "2026-12-22",
+   "chars": 287
   },
   "becu-business-banking-cash-back": {
    "url": "https://www.becu.org/business-banking/credit-card/cash-back-credit-card",
@@ -1617,17 +1641,20 @@
   },
   "bmo-bmo-escape": {
    "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-escape-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "d20e74d9cc1f4b89",
    "changed": "2026-12-21",
-   "chars": 3233
+   "chars": 3233,
+   "fees": [
+    150
+   ]
   },
   "mtb-secured-card": {
    "url": "https://www3.mtb.com/personal/credit-cards/secured-card",
@@ -1745,17 +1772,18 @@
   },
   "penfed-pathfinder-rewards-visa": {
    "url": "https://www.penfed.org/credit-cards/pathfinder-rewards-visa",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "1df98f724ab9b0d9",
    "changed": "2026-12-21",
-   "chars": 3162
+   "chars": 3162,
+   "fees": []
   },
   "creditone-american-express-for-rebuilding-credit": {
    "url": "https://www.creditonebank.com/credit-cards/american-express-for-rebuilding-credit",
@@ -1858,45 +1886,48 @@
   },
   "bmo-bmo-boost-secured": {
    "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-boost-secured-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "2d8f970a7c3dfe4d",
    "changed": "2026-12-21",
-   "chars": 1616
+   "chars": 1616,
+   "fees": []
   },
   "navyfederal-go-rewards": {
    "url": "https://www.navyfederal.org/loans-cards/credit-cards/go-rewards.html",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "d74e89c92e4bbb46",
    "changed": "2026-12-21",
-   "chars": 232
+   "chars": 232,
+   "fees": []
   },
   "td-business-solutions": {
    "url": "https://www.td.com/us/en/personal-banking/credit-cards/business-solutions-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "9722793aa090f0cf",
    "changed": "2026-12-21",
-   "chars": 1400
+   "chars": 1400,
+   "fees": []
   },
   "chase-sapphire-reserve": {
    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
@@ -1972,17 +2003,20 @@
   },
   "td-first-class-card": {
    "url": "https://www.td.com/us/en/personal-banking/credit-cards/first-class-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "f2c582de53efff79",
    "changed": "2026-12-21",
-   "chars": 2572
+   "chars": 2572,
+   "fees": [
+    89
+   ]
   },
   "usbank-altitude-go-secured-visa": {
    "url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
@@ -2029,45 +2063,52 @@
   },
   "regions-premium": {
    "url": "https://www.regions.com/personal-banking/credit-cards/premium-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:05:37.479Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:05:37.479Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "f799ec770ba5d790",
    "changed": "2026-12-21",
-   "chars": 2999
+   "chars": 2999,
+   "fees": [
+    29
+   ]
   },
   "creditone-sunoco-rewards-plus-mastercard": {
    "url": "https://www.creditonebank.com/credit-cards/sunoco-rewards-plus-mastercard",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:04:51.785Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:04:51.785Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "2d17d2c7b7e8f822",
    "changed": "2026-12-21",
-   "chars": 1335
+   "chars": 1335,
+   "fees": []
   },
   "capitalone-venture-business": {
    "url": "https://www.capitalone.com/small-business/credit-cards/venture-business",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "88c5e7b3dbffba4d",
    "changed": "2026-12-21",
-   "chars": 3385
+   "chars": 3385,
+   "fees": [
+    95
+   ]
   },
   "citi-citi-double-cash": {
    "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
@@ -2144,12 +2185,12 @@
   },
   "navyfederal-platinum": {
    "url": "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-21T23:38:01.764Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "02acd93eb15c5a68",
@@ -2186,17 +2227,20 @@
   },
   "citi-citi-strata": {
    "url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "06c017be3ea04e50",
    "changed": "2026-12-21",
-   "chars": 1886
+   "chars": 1886,
+   "fees": [
+    0
+   ]
   },
   "bofa-products-student-cash-back": {
    "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card",
@@ -2302,17 +2346,20 @@
   },
   "chase-freedom-rise": {
    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
-   "textHash": "13dcedb6dfb9b20f",
-   "changed": "2026-12-21",
-   "chars": 5313
+   "textHash": "1af3ebbe70605bcc",
+   "changed": "2026-12-22",
+   "chars": 6265,
+   "fees": [
+    0
+   ]
   },
   "bofa-products-unlimited-cash-back-student": {
    "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-student-credit-card",
@@ -2400,13 +2447,13 @@
   },
   "bofa-products-low-interest-student": {
    "url": "https://www.bankofamerica.com/credit-cards/products/low-interest-student-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "degraded",
    "method": "chrome",
    "http": null,
    "note": "no annual fee or benefit text found",
    "lastOk": null,
-   "failStreak": 1,
+   "failStreak": 2,
    "since": "2026-12-21",
    "textHash": null,
    "changed": null,
@@ -2457,17 +2504,18 @@
   },
   "amex-card-hilton-honors-surpass": {
    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "f9aea5469376c051",
    "changed": "2026-12-21",
-   "chars": 6393
+   "chars": 6393,
+   "fees": []
   },
   "capitalone-platinum": {
    "url": "https://www.capitalone.com/credit-cards/platinum",
@@ -2689,17 +2737,18 @@
   },
   "creditone-vegas-golden-knights-visa": {
    "url": "https://www.creditonebank.com/credit-cards/vegas-golden-knights-visa",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:04:51.785Z",
    "status": "ok",
    "method": "chrome",
    "http": null,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:04:51.785Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "48678587e25edd66",
    "changed": "2026-12-21",
-   "chars": 1516
+   "chars": 1516,
+   "fees": []
   },
   "amex-card-hilton-honors-aspire": {
    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire",
@@ -2759,17 +2808,18 @@
   },
   "usbank-business-business-altitude-connect": {
    "url": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:04:51.785Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:04:51.785Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "1b09c636e94d42b6",
    "changed": "2026-12-21",
-   "chars": 4451
+   "chars": 4451,
+   "fees": []
   },
   "amex-card-delta-skymiles-blue-american-express-card": {
    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card",
@@ -2876,17 +2926,20 @@
   },
   "amex-business-american-express-business-gold-card-amex": {
    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "3d41c15c992def9c",
    "changed": "2026-12-21",
-   "chars": 5541
+   "chars": 5541,
+   "fees": [
+    375
+   ]
   },
   "bofa-products-unlimited-cash-back-secured": {
    "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card",
@@ -2963,17 +3016,20 @@
   },
   "barclays-cards-barnes-noble-mastercard": {
    "url": "https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "c5bdfe175e2b9ff7",
    "changed": "2026-12-21",
-   "chars": 476
+   "chars": 476,
+   "fees": [
+    0
+   ]
   },
   "bofa-products-travel-rewards-secured": {
    "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-secured-credit-card",
@@ -3033,17 +3089,18 @@
   },
   "amex-blue-business-cash": {
    "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "c21a921b9386b1e8",
    "changed": "2026-12-21",
-   "chars": 2206
+   "chars": 2206,
+   "fees": []
   },
   "citi-citi-secured": {
    "url": "https://www.citi.com/credit-cards/citi-secured-credit-card",
@@ -3119,17 +3176,20 @@
   },
   "chase-marriott-bonvoy-boundless": {
    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
-   "textHash": "0def59da547147f6",
-   "changed": "2026-12-21",
-   "chars": 11216
+   "textHash": "82aa01400eaed157",
+   "changed": "2026-12-22",
+   "chars": 10579,
+   "fees": [
+    95
+   ]
   },
   "chase-southwest-premier": {
    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
@@ -3233,17 +3293,20 @@
   },
   "chase-marriott-bonvoy-bountiful": {
    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "77543d8dcc2deabf",
    "changed": "2026-12-21",
-   "chars": 6751
+   "chars": 6751,
+   "fees": [
+    250
+   ]
   },
   "capitalone-savorone": {
    "url": "https://www.capitalone.com/credit-cards/savorone",
@@ -3290,40 +3353,44 @@
   },
   "chase-marriott-bonvoy-bold": {
    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:04:51.785Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:04:51.785Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "5b8110a05268fd8f",
    "changed": "2026-12-21",
-   "chars": 7480
+   "chars": 7480,
+   "fees": [
+    0
+   ]
   },
   "amex-business-american-express-business-green-card-amex": {
    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "1531a0c55d66a50e",
    "changed": "2026-12-21",
-   "chars": 2670
+   "chars": 2670,
+   "fees": []
   },
   "citi-citi-home-depot-consumer": {
    "url": "https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-21T23:38:01.764Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "90e1b7360a0588b8",
@@ -3431,17 +3498,20 @@
   },
   "capitalone-savor-student": {
    "url": "https://www.capitalone.com/credit-cards/savor-student",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "35cc407a6995f597",
    "changed": "2026-12-21",
-   "chars": 2624
+   "chars": 2624,
+   "fees": [
+    0
+   ]
   },
   "chase-ihg-rewards-club-premier": {
    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
@@ -3474,13 +3544,13 @@
   },
   "citi-exxon-mobil": {
    "url": "https://www.citi.com/credit-cards/exxon-mobil-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "blocked",
    "method": "plain",
    "http": 200,
    "note": "almost empty page (848 characters)",
    "lastOk": null,
-   "failStreak": 1,
+   "failStreak": 2,
    "since": "2026-12-21",
    "textHash": null,
    "changed": null,
@@ -3488,17 +3558,20 @@
   },
   "capitalone-quicksilver-student": {
    "url": "https://www.capitalone.com/credit-cards/quicksilver-student",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "c3db55a359260c1e",
    "changed": "2026-12-21",
-   "chars": 2376
+   "chars": 2376,
+   "fees": [
+    0
+   ]
   },
   "chase-ihg-rewards-club-one-rewards": {
    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
@@ -3516,17 +3589,18 @@
   },
   "amex-business-amex-marriott-bonvoy-business": {
    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "91102b77d37ad2f2",
    "changed": "2026-12-21",
-   "chars": 5555
+   "chars": 5555,
+   "fees": []
   },
   "bofa-products-allegiant": {
    "url": "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card",
@@ -3559,17 +3633,20 @@
   },
   "chase-travel-world-of-hyatt": {
    "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "1446f20330675b0e",
    "changed": "2026-12-21",
-   "chars": 7525
+   "chars": 7525,
+   "fees": [
+    95
+   ]
   },
   "bofa-products-air-france": {
    "url": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card",
@@ -3588,17 +3665,18 @@
   },
   "amex-business-hilton-honors": {
    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "63f7520f464af80a",
    "changed": "2026-12-21",
-   "chars": 3324
+   "chars": 3324,
+   "fees": []
   },
   "barclays-cards-jetblue-card": {
    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-card",
@@ -3645,45 +3723,52 @@
   },
   "capitalone-kohls": {
    "url": "https://www.capitalone.com/credit-cards/kohls",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "bf6f3061d564e9c3",
    "changed": "2026-12-21",
-   "chars": 1900
+   "chars": 1900,
+   "fees": []
   },
   "chase-disney-premier": {
    "url": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "cf27668bc3d3c8b3",
    "changed": "2026-12-21",
-   "chars": 8903
+   "chars": 8903,
+   "fees": [
+    49
+   ]
   },
   "chase-disney-inspire": {
    "url": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
-   "textHash": "7802503e315e0b88",
-   "changed": "2026-12-21",
-   "chars": 9774
+   "textHash": "b6e0267af25f116b",
+   "changed": "2026-12-22",
+   "chars": 11662,
+   "fees": [
+    149
+   ]
   },
   "bofa-products-norwegian-cruise-lines": {
    "url": "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card",
@@ -3771,17 +3856,20 @@
   },
   "barclays-cards-aarp-travel-rewards-mastercard": {
    "url": "https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "fe861c82e4f76fdd",
    "changed": "2026-12-21",
-   "chars": 1064
+   "chars": 1064,
+   "fees": [
+    0
+   ]
   },
   "capitalone-westelm": {
    "url": "https://www.capitalone.com/credit-cards/westelm",
@@ -3900,17 +3988,20 @@
   },
   "barclays-cards-aarp-essential-rewards-mastercard": {
    "url": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "536109e4a4663c3b",
    "changed": "2026-12-21",
-   "chars": 1159
+   "chars": 1159,
+   "fees": [
+    0
+   ]
   },
   "chase-ink-unlimited": {
    "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
@@ -3928,31 +4019,37 @@
   },
   "chase-ink-business-preferred": {
    "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "0c59dd99d8c3ec59",
    "changed": "2026-12-21",
-   "chars": 3935
+   "chars": 3935,
+   "fees": [
+    95
+   ]
   },
   "chase-ink-cash": {
    "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:04:51.785Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:04:51.785Z",
    "failStreak": 0,
    "since": "2026-12-21",
-   "textHash": "58ff79aa56aedd29",
-   "changed": "2026-12-21",
-   "chars": 5555
+   "textHash": "6a931c67c1477b79",
+   "changed": "2026-12-22",
+   "chars": 6066,
+   "fees": [
+    0
+   ]
   },
   "chase-business-sapphire-reserve": {
    "url": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
@@ -3984,13 +4081,13 @@
   },
   "capitalone-cabelas": {
    "url": "https://www.capitalone.com/credit-cards/cabelas",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-21T23:38:01.764Z",
    "status": "degraded",
    "method": "plain",
    "http": 200,
    "note": "no annual fee or benefit text found",
    "lastOk": null,
-   "failStreak": 1,
+   "failStreak": 2,
    "since": "2026-12-21",
    "textHash": null,
    "changed": null,
@@ -4012,17 +4109,20 @@
   },
   "chase-ink-premier": {
    "url": "https://creditcards.chase.com/business-credit-cards/ink/premier",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
-   "textHash": "ba935999d167cec8",
-   "changed": "2026-12-21",
-   "chars": 3064
+   "textHash": "52819738655b298e",
+   "changed": "2026-12-22",
+   "chars": 3636,
+   "fees": [
+    195
+   ]
   },
   "capitalone-bjs-wholesale-club": {
    "url": "https://www.capitalone.com/credit-cards/bjs-wholesale-club",
@@ -4100,17 +4200,191 @@
   },
   "chase-world-of-hyatt-hyatt-business-card": {
    "url": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
-   "checked": "2026-12-21T18:47:48.766Z",
+   "checked": "2026-12-22T00:03:24.162Z",
    "status": "ok",
    "method": "plain",
    "http": 200,
    "note": "",
-   "lastOk": "2026-12-21T18:47:48.766Z",
+   "lastOk": "2026-12-22T00:03:24.162Z",
    "failStreak": 0,
    "since": "2026-12-21",
    "textHash": "0bb8a38934ecd9c8",
    "changed": "2026-12-21",
-   "chars": 9809
+   "chars": 9809,
+   "fees": [
+    199
+   ]
+  },
+  "wellsfargo-choice-privileges-mastercard": {
+   "url": "https://www.choicehotels.com/choice-privileges/earn-points/mastercard-credit-card",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "blocked",
+   "method": "plain",
+   "http": 403,
+   "note": "HTTP 403",
+   "lastOk": null,
+   "failStreak": 1,
+   "since": "2026-12-21",
+   "textHash": null,
+   "changed": null,
+   "chars": 0
+  },
+  "wellsfargo-choice-privileges-select-mastercard": {
+   "url": "https://www.choicehotels.com/choice-privileges/earn-points/mastercard-credit-card#select",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "blocked",
+   "method": "plain",
+   "http": 403,
+   "note": "HTTP 403",
+   "lastOk": null,
+   "failStreak": 1,
+   "since": "2026-12-21",
+   "textHash": null,
+   "changed": null,
+   "chars": 0
+  },
+  "golden1-member-cash-rewards-plus": {
+   "url": "https://www.golden1.com/credit-cards/member-cash-rewards-plus",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "6ea0d115f740dce4",
+   "changed": "2026-12-21",
+   "chars": 1627
+  },
+  "golden1-member-rate-advantage": {
+   "url": "https://www.golden1.com/credit-cards/member-rate-advantage",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "chrome",
+   "http": null,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "bb88b95d2d71bbbe",
+   "changed": "2026-12-21",
+   "chars": 954
+  },
+  "golden1-member-first": {
+   "url": "https://www.golden1.com/credit-cards/member-first",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "chrome",
+   "http": null,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "5380ef87a7bce6b9",
+   "changed": "2026-12-21",
+   "chars": 834
+  },
+  "keybank-key-secured": {
+   "url": "https://www.key.com/personal/credit-cards/key-secured-credit-card.html",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "03bcecf2fe30c98b",
+   "changed": "2026-12-21",
+   "chars": 1426
+  },
+  "keybank-keybank-latitude-mastercard": {
+   "url": "https://www.key.com/personal/credit-cards/keybank-latitude-mastercard.html",
+   "checked": "2026-12-22T00:03:24.162Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-22T00:03:24.162Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "4a04b176bfb41bca",
+   "changed": "2026-12-21",
+   "chars": 1307,
+   "fees": [
+    0
+   ]
+  },
+  "keybank-key-cashback": {
+   "url": "https://www.key.com/personal/credit-cards/key-cashback-credit-card.html",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "605b3e8e5d584616",
+   "changed": "2026-12-21",
+   "chars": 4873
+  },
+  "wellsfargo-business-signify-business-cash": {
+   "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "431b27da673dd963",
+   "changed": "2026-12-21",
+   "chars": 2189
+  },
+  "partner-robinhood-gold-card": {
+   "url": "https://robinhood.com/creditcard",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "chrome",
+   "http": null,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "79f81a3a40836573",
+   "changed": "2026-12-21",
+   "chars": 848
+  },
+  "partner-amtrak-guest-rewards-preferred-mastercard": {
+   "url": "https://www.amtrak.com/guestrewards/apply",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "8e67c9d498d72bae",
+   "changed": "2026-12-21",
+   "chars": 5064
+  },
+  "partner-amtrak-guest-rewards-mastercard": {
+   "url": "https://www.amtrak.com/guestrewards/apply#no-fee",
+   "checked": "2026-12-21T23:38:01.764Z",
+   "status": "ok",
+   "method": "plain",
+   "http": 200,
+   "note": "",
+   "lastOk": "2026-12-21T23:38:01.764Z",
+   "failStreak": 0,
+   "since": "2026-12-21",
+   "textHash": "8e67c9d498d72bae",
+   "changed": "2026-12-21",
+   "chars": 5064
   }
  },
  "run": {

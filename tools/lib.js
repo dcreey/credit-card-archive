@@ -55,6 +55,19 @@ function benefitText(text) {
   }
   return out.join('\n');
 }
+// Annual fees the page states in dollars ("ANNUAL FEE $95", "Annual Fee* $150", "$395 annual fee"), smallest first.
+// Kept apart from the benefit text so adding it doesn't change every page's fingerprint. Fees for employee,
+// additional or authorized-user cards, intro or first-year fees and fees by credit tier are skipped.
+function pageFees(text) {
+  const out = new Set();
+  const re = /annual fee[\s:*†‡]{0,6}\$(\d{1,3}(?:,\d{3})?)(?!\d)|\$(\d{1,3}(?:,\d{3})?) annual fee/gi;
+  for (const m of text.matchAll(re)) {
+    const near = text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30).toLowerCase();
+    if (/employee|additional card|authorized user|companion|each card|intro|first year|credit\)/.test(near)) continue;
+    out.add(+(m[1] || m[2]).replace(',', ''));
+  }
+  return [...out].sort((a, b) => a - b);
+}
 const hash = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 16);
 
 // Words in a card's name that should appear on its own page ("Sapphire", "Delta", "Quest").
@@ -71,9 +84,10 @@ function classify(r, card) {
   const words = nameWords(card.name);
   const lower = text.toLowerCase();
   const named = words.length === 0 || words.filter((w) => lower.includes(w)).length >= Math.ceil(words.length / 2);
-  const terms = /annual fee|\$\d+ ?\/ ?(year|yr)/i.test(text) && /\$\d/.test(text);
+  // A fee stated in dollars, or a page that says the card has no annual fee or no fees at all (Apple Card).
+  const terms = (/annual fee|\$\d+ ?\/ ?(year|yr)/i.test(text) && /\$\d/.test(text)) || /\bno (annual )?fees\b|\bno annual fee\b/i.test(text);
   const benefits = benefitText(text);
-  const base = { text, benefits, named, terms };
+  const base = { text, benefits, named, terms, fees: pageFees(text) };
   if (r.error) return { status: 'error', note: r.error, ...base };
   if (r.http === 404 || r.http === 410) return { status: 'gone', note: `HTTP ${r.http}`, ...base };
   if (r.http === 403 || r.http === 429 || r.http === 503 || (BLOCKED.test(text.slice(0, 3000)) && text.length < 20000)) return { status: 'blocked', note: r.http ? `HTTP ${r.http}` : 'challenge page', ...base };
@@ -86,4 +100,4 @@ function classify(r, card) {
   return { status: 'ok', note: moved ? `now at ${r.finalUrl}` : '', ...base };
 }
 
-module.exports = { UA, CHROME, fetchPlain, fetchChrome, toText, benefitText, hash, classify, nameWords };
+module.exports = { UA, CHROME, fetchPlain, fetchChrome, toText, benefitText, pageFees, hash, classify, nameWords };
