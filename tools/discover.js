@@ -12,7 +12,6 @@ const out = path.join(__dirname, '..', 'sources', 'catalog');
 
 // pages: the issuer's listing pages. card: which links count as card product pages.
 const ISSUERS = {
-  usaa: { pages: ['https://www.usaa.com/banking/credit-cards/'], generic: true },
   fifththird: { pages: ['https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards.html'], generic: true },
   huntington: { pages: ['https://www.huntington.com/Personal/credit-cards'], generic: true },
   keybank: { pages: ['https://www.key.com/personal/credit-cards/compare-credit-cards.html'], generic: true },
@@ -48,12 +47,12 @@ const ISSUERS = {
   alliant_old: { pages: ['https://www.alliantcreditunion.org/bank/credit-cards'], card: /^https:\/\/www\.alliantcreditunion\.org\/bank\/[a-z0-9-]*credit-card[a-z0-9-]*$/ },
   creditone: { pages: ['https://www.creditonebank.com/credit-cards'], card: /^https:\/\/www\.creditonebank\.com\/credit-cards\/[a-z0-9-]+$/ },
   cardless: { pages: ['https://www.cardless.com/'], card: /^https:\/\/www\.cardless\.com\/customers\/[a-z-]+$/ },
-  synchrony: { pages: ['https://www.synchrony.com/credit-cards'], card: /^https:\/\/www\.synchrony\.com\/[a-z0-9-\/]+$/ },
+  synchrony: { pages: ['https://www.synchrony.com/credit-cards'], card: /^https:\/\/www\.synchrony\.com\/[a-z0-9/-]+$/ },
 };
 
 // Headless Chrome first (runs the page's scripts); if it hangs, a plain request.
 async function render(url) {
-  try { return chrome(url); } catch (e) {
+  try { return chrome(url); } catch {
     const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, signal: AbortSignal.timeout(30000) });
     return '<!-- plain request -->' + await r.text();
   }
@@ -83,7 +82,7 @@ for (const [issuer, cfg] of Object.entries(ISSUERS)) {
   const found = new Map();
   const report = [];
   for (const page of cfg.pages) {
-    let html = '';
+    let html;
     const saved = path.join(out, `${issuer}-${cfg.pages.indexOf(page)}.html`);
     try { html = cached && fs.existsSync(saved) ? fs.readFileSync(saved, 'utf8') : await render(page); } catch (e) { report.push(`${page}: error ${String(e.message).slice(0, 80)}`); continue; }
     if (!cached) fs.writeFileSync(saved, html);

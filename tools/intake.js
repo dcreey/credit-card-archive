@@ -7,7 +7,7 @@
 // quotes no page text, only what the check found (loads or not, the card's name on it, the fee and earn rates).
 const fs = require('fs');
 const path = require('path');
-const { fetchPlain, fetchChrome, classify, benefitFacts } = require('./lib.js');
+const { fetchPlain, classify, benefitFacts } = require('./lib.js');
 
 const root = path.join(__dirname, '..');
 const [cmd, eventFile] = process.argv.slice(2);
@@ -27,7 +27,7 @@ function fields(body) {
 }
 const f = fields(issue.body);
 // Plain text only: no @mentions, links or markup end up in the bot's reply or in tools/singles.json.
-const clean = (v, n) => v.replace(/[\r\n]+/g, ' ').replace(/[@<>\[\]()`*_#|\\]/g, '').replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').slice(0, n).trim();
+const clean = (v, n) => v.replace(/[\r\n]+/g, ' ').replace(/[@<>[\]()`*_#|\\]/g, '').replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').slice(0, n).trim();
 const name = clean(f['card name'] || '', 120);
 const issuer = clean(f['issuer'] || '', 80);
 const rawUrl = (f["the card's official page"] || '').trim().split(/\s/)[0];
@@ -59,13 +59,13 @@ const norm = (u) => u.replace(/[?#].*$/, '').replace(/\/$/, '').toLowerCase();
       return;
     }
     const card = { name, url: rawUrl };
-    let r = await fetchPlain(rawUrl);
+    const r = await fetchPlain(rawUrl);
     let c = classify(r, card);
-    if (c.status !== 'ok') { r = await fetchChrome(rawUrl); const c2 = classify(r, card); if (c2.status === 'ok' || c2.benefits.length > c.benefits.length) c = c2; }
+    // A plain download only: the page's scripts never run here, since anyone can suggest any page.
     const facts = benefitFacts(c.benefits);
     const label = issuer && !name.toLowerCase().startsWith(issuer.toLowerCase()) ? `${issuer} ${name}` : name;
-    lines.push(`Thanks for suggesting **${label}**. Here's what an automatic check of ${rawUrl} found:`, '');
-    lines.push(`- Page: ${c.status === 'ok' ? 'loads, with the card\'s terms' : `${c.status}${c.note ? ` (${c.note})` : ''}`}`);
+    lines.push(`Thanks for suggesting **${label}**. Here's what an automatic check of \`${rawUrl.replace(/`/g, '')}\` found (the address is shown as text, not a link):`, '');
+    lines.push(`- Page: ${c.status === 'ok' ? 'loads, with the card\'s terms' : `${c.status}${c.note ? ` (${c.note.replace(/https?:\/\/\S+/g, 'another address')})` : ''}`}`);
     lines.push(`- Card's name on the page: ${c.named ? 'yes' : 'no'}`);
     lines.push(`- Annual fee stated: ${c.fees.length ? c.fees.map((x) => '$' + x).join(', ') : 'none found'}`);
     lines.push(`- Earn rates found: ${facts.rates.length ? facts.rates.join(', ') : 'none'}`);

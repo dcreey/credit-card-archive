@@ -24,10 +24,10 @@ jobs:
       group: intake-check-${{ github.event.issue.number }}
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
       - name: Check the suggested page
@@ -51,14 +51,18 @@ jobs:
       issues: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
       - name: Add the card
         run: |
           node tools/intake.js add "$GITHUB_EVENT_PATH"
           node tools/build-catalog.js
+          # The new card's site is allowed (a maintainer approved it by labelling); everything else is checked as usual.
+          node tools/validate.js --allow-host "$(node -e "const s=require('./tools/singles.json').cards;console.log(new URL(s[s.length-1].url).hostname)")"
       - name: Open a pull request
         env:
           GH_TOKEN: ${{ github.token }}
@@ -71,6 +75,7 @@ jobs:
           git switch -c "$B"
           git add tools/singles.json data/catalog.json
           git commit -m "Add a suggested card (issue #$N)"
+          gh auth setup-git   # the token is used for this push only, not left in the checkout
           git push -u origin "$B" --force
           gh pr create --title "Add a suggested card (issue #$N)" --body "From issue #$N, checked by tools/intake.js. Merging adds the card to the catalog; the next weekly run reads its page.
 

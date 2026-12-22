@@ -15,7 +15,7 @@ Only facts are published: amounts, rates, dates, short descriptions in our own w
 
 Output per card:
 
-```
+```text
 { "periods": [ { "from": "YYYY-MM-DD", "annualFee": number|null,
                  "earn": [{"rate": number, "unit": "x"|"%", "on": string}],
                  "credits": [{"name": string, "perYear": number|null, "period": "monthly"|"quarterly"|"semiannual"|"calendar-year"|"cardmember-year"|"every-4-years"|"once"|"unknown"}],

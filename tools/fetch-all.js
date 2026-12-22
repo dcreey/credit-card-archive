@@ -174,13 +174,11 @@ function settle(card, h) {
   for (let pass = 2; pass <= reads; pass++) {
     const again = [...pages.entries()].filter(([, cards]) => cards.every((c) => health.cards[c.id] && health.cards[c.id].checked === now && health.cards[c.id].status === 'ok'));
     console.log(`\nRead ${pass} of ${reads}: ${again.length} pages`);
-    let i = 0;
     const left = [...again];
     await Promise.all(Array.from({ length: 6 }, async () => {
       while (left.length) {
         const [url, cards] = left.shift();
         const best = await fetchCard(url, cards[0]);
-        i++;
         if (best.status !== 'ok') continue;
         for (const card of cards) observe(card, best, health.cards[card.id]);
       }

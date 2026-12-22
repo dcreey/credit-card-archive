@@ -98,7 +98,7 @@ function feeOf(text, k) {
   const noFee = [...t.matchAll(/no annual fee(.{0,30})|annual fee\s*[–—-]\s*none/gi)].find((m) => m[1] === undefined || (
     !/with\s*$/i.test(t.slice(Math.max(0, m.index - 6), m.index)) &&
     !/^\s*[A-Z][\w ]{0,20}[®™℠]/.test(m[1]) && // a cross-sell: "No annual fee AAdvantage® MileUp® card"
-    !/^\s*\*?\s*(\(\d+\)\s*)?(opens|category|page|cards|(business )?credit cards|low intro|0% intro|[}\/"]|for (companion|authorized|additional|employee))/i.test(m[1])));
+    !/^\s*\*?\s*(\(\d+\)\s*)?(opens|category|page|cards|(business )?credit cards|low intro|0% intro|[}/"]|for (companion|authorized|additional|employee))/i.test(m[1])));
   return noFee ? 0 : null;
 }
 

@@ -5,7 +5,18 @@ window.CW = (function () {
   const money = (n) => (n == null ? '' : '$' + (Number.isInteger(n) ? n : n.toFixed(2)));
   const day = (iso) => (iso ? iso.slice(0, 10) : 'never');
   const norm = (u) => u.replace(/\/$/, '');
-  const get = async (u, fallback) => { try { const r = await fetch(u); return r.ok ? await r.json() : fallback; } catch { return fallback; } };
+  // Every data file passes through clean() before any page uses it. The data is read automatically from banks'
+  // pages, so nothing in it is trusted as markup: < and > are dropped and " becomes ” (no tags, no breaking out
+  // of an attribute), control characters go, and a link that isn't http(s) (javascript:, data:) is emptied.
+  // tools/validate.js refuses such data before it's published; this is the second guard.
+  const clean = (v) => {
+    // eslint-disable-next-line no-control-regex -- control characters are exactly what this removes
+    if (typeof v === 'string') return /^\s*(javascript|data|vbscript|file):/i.test(v) ? '' : v.replace(/[<>\u0000-\u0008\u000b-\u001f\u007f]/g, '').replace(/"/g, '”');
+    if (Array.isArray(v)) return v.map(clean);
+    if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, clean(x)]));
+    return v;
+  };
+  const get = async (u, fallback) => { try { const r = await fetch(u); return r.ok ? clean(await r.json()) : fallback; } catch { return fallback; } };
   const toast = (t) => { const el = $('#toast'); el.textContent = t; el.style.display = 'block'; setTimeout(() => (el.style.display = 'none'), 2600); };
 
   async function load() {

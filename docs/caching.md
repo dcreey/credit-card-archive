@@ -21,6 +21,7 @@ The maps need a Cache Rule and Tiered Caching because every request that reaches
 | Pages (`index.html`, `coverage.html`, `status.html`), `llms.txt` | Cloudflare's default: `public, max-age=0, must-revalidate`, with an ETag | Always current; an unchanged page costs only a tiny "not modified" reply. |
 
 Rules:
+
 - **Never** give a file without `?v=` a long lifetime: visitors would keep an old copy. A new stylesheet or script goes in the `for a in …` line of `build.sh`, and gets its own entry in `_headers`.
 - `_headers` entries for the same path combine. To change one of `/*`'s headers for a path, remove it first with `! Header-Name` (Cloudflare's docs), or the two values merge.
 - Free plan limits: 20,000 files and 25 MiB per file. The site is under 0.5 MB.
@@ -30,8 +31,8 @@ Rules:
 | Step | Where | Cost | Kept down by |
 | --- | --- | --- | --- |
 | Weekly page checks and card lists | GitHub Actions | free (public repository) | — |
-| Rebuilding the site after the weekly data commit | Cloudflare Workers Builds | free up to 3,000 build minutes a month; a build takes about a minute | one commit a week, only when something changed |
-| Reading new or changed cards with Claude | Claude API | about $0.05 a card; **the only cost** | runs only with the `ANTHROPIC_API_KEY` secret; only cards whose page text changed (by `textHash`) or that have no details; at most 40 a run (`--limit 40` in the workflow) |
+| Rebuilding the site after the weekly data is merged | Cloudflare Workers Builds | free up to 3,000 build minutes a month; a build takes about a minute | one merge a week at most |
+| Reading new or changed cards with Claude | Claude Code sessions a person starts | none beyond the person's own plan | never automatic; no workflow calls Claude or holds an API key |
 | Card history from the Internet Archive | GitHub Actions, weekly (the first backfill by hand) | free | one copy a quarter; what each copy gave is kept in `data/history-captures.json` (committed, not published), so later runs fetch only quarters not yet recorded |
 
 Without an API key, the whole pipeline is free; cards just wait for a person to read them.

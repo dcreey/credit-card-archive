@@ -1,0 +1,73 @@
+# Lints every pull request and every push to main. Read-only, no secrets, so it is safe on pull requests from forks.
+# (The weekly "Weekly data" pull request is opened by the job's own token, which doesn't start workflows; its data
+# is checked by tools/validate.js before the pull request is made.)
+#   workflows   actionlint (with ShellCheck on each run: step) and zizmor (Actions security)
+#   shell       ShellCheck on build.sh
+#   JavaScript  ESLint on tools/, common.js and the scripts inside each page
+#   HTML        html-validate        CSS  Stylelint        Markdown  markdownlint
+#   data        every JSON and YAML file parses, and tools/validate.js passes on the data in the repository
+name: Lint
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0   # tools/validate.js compares with the published (base) version
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - name: Install the linters (exact versions from package-lock.json)
+        run: npm ci --ignore-scripts
+
+      - name: Workflows (actionlint, ShellCheck)
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/actionlint.tgz" https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
+          echo "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  $RUNNER_TEMP/actionlint.tgz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/actionlint.tgz" -C "$RUNNER_TEMP" actionlint
+          "$RUNNER_TEMP/actionlint" -color
+
+      - name: Workflow security (zizmor)
+        run: pipx run zizmor==1.33.1 --offline --format plain .github/workflows
+
+      - name: Shell (ShellCheck)
+        run: shellcheck build.sh
+
+      - name: JavaScript (ESLint)
+        run: npx eslint .
+
+      - name: HTML (html-validate)
+        run: npx html-validate '*.html'
+
+      - name: CSS (Stylelint)
+        run: npx stylelint style.css
+
+      - name: Markdown (markdownlint)
+        run: npx markdownlint-cli2 README.md 'docs/*.md'
+
+      - name: JSON and YAML parse
+        run: |
+          git ls-files '*.json' | xargs -I{} node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' {}
+          git ls-files '*.yml' '*.yaml' | xargs ruby -ryaml -e 'ARGV.each { |f| YAML.load_file(f) }'
+
+      - name: Data (tools/validate.js)
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE" ] && git cat-file -e "$BASE" 2>/dev/null; then node tools/validate.js --base "$BASE"; else node tools/validate.js; fi

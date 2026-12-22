@@ -26,10 +26,10 @@
     <p class="lede">Pick your cards. See every credit, when it resets, and whether you need to activate it. Then ask your own AI the questions that matter to you. No account, no tracking: your picks stay in this browser.</p>
 
     <div class="uses" role="group" aria-label="What do you want to do?">
-      <button class="use" data-q="credits"><b>Use every credit</b><span>What to spend before it resets, and what to activate.</span></button>
-      <button class="use" data-q="which"><b>Pick the right card</b><span>Which card to use for groceries, travel, dining…</span></button>
-      <button class="use" data-q="keep"><b>Is the fee worth it?</b><span>Weigh each annual fee against what you'd use.</span></button>
-      <button class="use" data-q="shop"><b>Find a new card</b><span>Compare every card for how you spend. No cards needed.</span></button>
+      <button type="button" class="use" data-q="credits"><b>Use every credit</b><span>What to spend before it resets, and what to activate.</span></button>
+      <button type="button" class="use" data-q="which"><b>Pick the right card</b><span>Which card to use for groceries, travel, dining…</span></button>
+      <button type="button" class="use" data-q="keep"><b>Is the fee worth it?</b><span>Weigh each annual fee against what you'd use.</span></button>
+      <button type="button" class="use" data-q="shop"><b>Find a new card</b><span>Compare every card for how you spend. No cards needed.</span></button>
     </div>
 
     <ol class="how">
@@ -60,10 +60,10 @@
       <option value="gap">What kind of card would fill the gaps in my wallet?</option>
       <option value="shop">I'm shopping for a new card: compare every card for me</option>
     </select>
-    <button data-llm="claude">Ask Claude</button>
-    <button data-llm="chatgpt">Ask ChatGPT</button>
-    <button data-llm="copy" class="ghost">Copy for any AI</button>
-    <span class="note" id="asknote" style="flex-basis:100%"></span>
+    <button type="button" data-llm="claude">Ask Claude</button>
+    <button type="button" data-llm="chatgpt">Ask ChatGPT</button>
+    <button type="button" data-llm="copy" class="ghost">Copy for any AI</button>
+    <span class="note" id="asknote"></span>
   </div>
 
   <h2>Use it with your own AI</h2>

@@ -1,8 +1,15 @@
-# Once a week: re-reads each issuer's list of cards and every card's official page (each page 4 times, to tell
-# a page served in several versions from a real change), and fetches newer Internet Archive copies.
-# Commits what changed (data/; the page text itself stays on the runner, see README "Data and copyright"), keeps one "Page health" issue up to date, and comments on it when
-# pages start failing or their benefits change (the numbers on a page changed two days running; data/changes.json), so a person gets notified. New details read by Claude (only when
-# the ANTHROPIC_API_KEY secret is set) go in a pull request for review instead of straight to the site.
+# Once a week: re-reads each issuer's list of cards and every card's official page (each page 4 times, to tell a
+# page served in several versions from a real change), saves changed pages to the Internet Archive, and fetches
+# newer Archive copies. The result is proposed as one pull request, "Weekly data"; nothing is published until a
+# person merges it.
+#
+# Two jobs, so the code that reads untrusted pages never holds a key that can change the repository:
+#   read     reads the pages with read-only access and no secrets, and hands over its data files
+#   propose  never opens a web page; checks those files with tools/validate.js as it is on main (fixed shapes,
+#            ordinary text, links only to sites already in the catalog, limits on a week's change) and, only if
+#            they pass, puts them in the pull request. If they fail, the run fails (GitHub emails a failed scheduled
+#            run to the repository's owner) and nothing is proposed.
+# No step uses Claude or any other AI; reading benefit changes into the history is done in sessions a person runs.
 name: Update card data
 
 on:
@@ -15,37 +22,36 @@ on:
         type: boolean
         default: true
 
-permissions:
-  contents: write
-  issues: write
-  pull-requests: write
+permissions: {}
 
 concurrency:
   group: update
   cancel-in-progress: false
 
 jobs:
-  update:
+  read:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
-    env:
-      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    timeout-minutes: 300
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
 
-      - name: Fetch pages
-        id: fetch
+      - name: Read card lists and pages
+        env:
+          EVENT: ${{ github.event_name }}
+          DISCOVER: ${{ inputs.discover }}
         run: |
           set +e
-          ARGS="--no-extract --reads 4"
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.discover }}" = "true" ]; then ARGS="$ARGS --discover"; fi
-          node tools/pipeline.js $ARGS
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          ARGS=(--no-extract --reads 4)
+          if [ "$EVENT" = "schedule" ] || [ "$DISCOVER" = "true" ]; then ARGS+=(--discover); fi
+          node tools/pipeline.js "${ARGS[@]}"
+          echo "pipeline exit code $?"
 
       # A public copy of each page whose benefits just changed, to cite and to read later (data/changes.json).
       - name: Save changed pages to the Internet Archive
@@ -56,60 +62,70 @@ jobs:
       # Newer Internet Archive copies of each card page (only quarters not yet recorded, and copies saved on change days).
       - name: Card history from the Internet Archive
         continue-on-error: true
-        timeout-minutes: 60
+        timeout-minutes: 90
         run: node tools/history.js
 
-      - name: Commit page health
+      # Only the data files go on; the page text stays on this machine.
+      - name: Collect the data files
         run: |
+          mkdir -p out/data out/sources/catalog
+          for f in health changes catalog history history-captures listings; do [ -f "data/$f.json" ] && cp "data/$f.json" out/data/; done
+          for f in sources/catalog/*.json; do case "$(basename "$f" .json)" in *[!a-z0-9]*) ;; *) cp "$f" out/sources/catalog/;; esac; done
+          find out -type f | sort | head -50
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: weekly-data
+          path: out/
+          retention-days: 14
+
+  propose:
+    needs: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Needs "Allow GitHub Actions to create and approve pull requests" (Settings → Actions → General).
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: weekly-data
+          path: ${{ runner.temp }}/new
+
+      # tools/validate.js comes from this checkout of main, not from the reading job.
+      - name: Check the data
+        run: node tools/validate.js --dir "$RUNNER_TEMP/new"
+
+      - name: Propose it in the "Weekly data" pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node tools/pr-summary.js "$RUNNER_TEMP/new" --run "$RUN" > "$RUNNER_TEMP/body.md"
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add data/health.json data/changes.json data/catalog.json sources/catalog/*.json
-          [ -f data/listings.json ] && git add data/listings.json
-          [ -f data/history.json ] && git add data/history.json data/history-captures.json
-          git diff --cached --quiet || git commit -m "Page check $(date -u +%F)"
-          git push
-
-      - name: Update the page-health issue
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create page-health --color B60205 --description "Card pages that failed or changed" 2>/dev/null || true
-          # Labels the issue forms use (.github/ISSUE_TEMPLATE); a form's label only applies if it exists.
-          gh label create "new card" --color 0E8A16 --description "A card suggested with the Add a card form" 2>/dev/null || true
-          gh label create "add card" --color 1D76DB --description "Maintainer: add this suggested card" 2>/dev/null || true
-          gh label create correction --color FBCA04 --description "A correction to a card's details" 2>/dev/null || true
-          N=$(gh issue list --label page-health --state open --json number --jq '.[0].number')
-          BODY="$(cat sources/report.md)
-
-          _Updated by the daily job: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}_"
+          git switch -c weekly-data
+          # Copy only the files the check covered, by name.
+          for f in health changes catalog history history-captures listings; do [ -f "$RUNNER_TEMP/new/data/$f.json" ] && cp "$RUNNER_TEMP/new/data/$f.json" data/; done
+          for f in "$RUNNER_TEMP"/new/sources/catalog/*.json; do case "$(basename "$f" .json)" in *[!a-z0-9]*) ;; *) cp "$f" sources/catalog/;; esac; done
+          git add data sources/catalog
+          if git diff --cached --name-only | grep -vE '^(data/[a-z-]+\.json|sources/catalog/[a-z0-9]+\.json)$'; then echo "::error::Unexpected files staged"; exit 1; fi
+          if git diff --cached --quiet; then echo "Nothing changed this week."; exit 0; fi
+          git commit -q -m "Weekly data $(date -u +%F)"
+          # One rolling pull request: each week replaces the branch, so unmerged weeks don't pile up.
+          gh auth setup-git   # the token is used for this push only, not left in the checkout
+          git push --force origin weekly-data
+          N=$(gh pr list --head weekly-data --state open --json number --jq '.[0].number')
           if [ -z "$N" ]; then
-            gh issue create --title "Page health" --label page-health --body "$BODY"
+            gh pr create --head weekly-data --base main --title "Weekly data $(date -u +%F)" --body-file "$RUNNER_TEMP/body.md"
           else
-            gh issue edit "$N" --body "$BODY"
-            # A comment notifies watchers; only add one when something new needs a look.
-            if node -e "const r=require('./sources/report.json');process.exit(r.failing||r.benefits||r.failRate>0.2?0:1)"; then
-              gh issue comment "$N" --body "$BODY"
-            fi
+            gh pr edit "$N" --title "Weekly data $(date -u +%F)" --body-file "$RUNNER_TEMP/body.md"
           fi
-
-      - name: Read changed cards with Claude
-        if: ${{ env.HAS_KEY == 'true' }}
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          node tools/extract.js --limit 40
-          if ! git diff --quiet data/cards.json; then
-            B="details/$(date -u +%F)"
-            git switch -c "$B"
-            git add data/cards.json
-            git commit -m "Details read from changed or new card pages ($(date -u +%F))"
-            git push -u origin "$B"
-            gh pr create --title "Card details to review ($(date -u +%F))" --body "Read by Claude from each card's benefit text on its official page. Check each card against its page, then run \`node tools/mark-reviewed.js <id>\` for the ones that are right before merging."
-          fi
-
-      - name: Fail if most pages failed
-        if: ${{ steps.fetch.outputs.code != '0' }}
-        run: |
-          echo "::error::More than 20% of card pages failed, or the pipeline errored. The site may be blocking GitHub's servers."
-          exit 1

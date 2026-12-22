@@ -156,7 +156,7 @@ function mergeFrom(dir) {
     const file = path.join(dir, `${k.id}.json`);
     if (!fs.existsSync(file)) { console.log(`  ${k.id}: no file; skipped`); continue; }
     let out;
-    try { out = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.log(`  ${k.id}: not JSON; skipped`); continue; }
+    try { out = JSON.parse(fs.readFileSync(file, 'utf8')); } catch { console.log(`  ${k.id}: not JSON; skipped`); continue; }
     const bad = problems(out);
     if (bad.length) { console.log(`  ${k.id}: skipped (${bad.slice(0, 3).join('; ')})`); continue; }
     save(k, out, process.env.EXTRACT_BY || 'Claude (Claude Code session)');

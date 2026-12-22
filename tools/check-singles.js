@@ -12,8 +12,8 @@ const closedWords = /no longer (accepting|available|offered)|not accepting (new 
 (async () => {
   const out = [];
   for (const c of list) {
-    let status = null, html = '', how = 'plain';
-    try { const r = await fetch(c.url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(25000) }); status = r.status; html = await r.text(); } catch (e) { status = 'error'; }
+    let status, html, how = 'plain';
+    try { const r = await fetch(c.url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(25000) }); status = r.status; html = await r.text(); } catch { status = 'error'; }
     const text = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
     if (status !== 200 || text(html).length < 2000) {
       try { html = execFileSync(CHROME, ['--headless=new', '--disable-gpu', `--user-agent=${UA}`, '--virtual-time-budget=12000', '--dump-dom', c.url], { encoding: 'utf8', timeout: 90000, maxBuffer: 50 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }); how = 'chrome'; } catch { how = 'chrome failed'; }
