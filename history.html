@@ -25,8 +25,8 @@
     <p>For analysis, the full history of every card is one file: <a href="https://github.com/dcreey/credit-card-archive/blob/main/data/benefits-history.json">data/benefits-history.json</a> on GitHub (<a href="https://github.com/dcreey/credit-card-archive/blob/main/docs/benefit-history.md">how it's made</a>).</p>
   </section>
 
-  <input id="find" type="search" list="cardlist" placeholder="Type a card name" aria-label="Card" style="width:100%;max-width:520px">
-  <datalist id="cardlist"></datalist>
+  <div class="find card-search"><input id="find" type="search" placeholder="Search a card: Sapphire, Delta Gold, Capital One…" aria-label="Search a card" autocomplete="off"></div>
+  <ul id="results" class="results"></ul>
   <div id="card"></div>
 </main>
 <footer><div class="wrap">
@@ -43,7 +43,6 @@
   // "Chase Sapphire Reserve", not "Chase Chase Sapphire Reserve" when the name already starts with the bank.
   const label = (id) => { const k = byId[id]; if (!k) return id; return k.name.toLowerCase().startsWith(k.issuer.toLowerCase()) ? k.name : `${k.issuer} ${k.name}`; };
   const ids = Object.keys(B).filter((id) => byId[id]).sort((a, b) => label(a).localeCompare(label(b)));
-  $('#cardlist').innerHTML = ids.map((id) => `<option value="${esc(label(id))}">`).join('');
 
   // "2019-02-14" → "Feb 2019"; a span → "Feb 2019 – Jul 2020", or one month when it starts and ends in the same month.
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -73,12 +72,32 @@
       (c.notes ? `<p class="note">Reading notes: ${esc(c.notes)}</p>` : '') +
       '<p class="note">Dates are when the Internet Archive saved the page, often a few months apart, so each change happened some time before the date shown.</p>';
   }
-  $('#find').addEventListener('change', () => {
-    const id = ids.find((x) => label(x) === $('#find').value);
-    if (id) { history.replaceState(null, '', '#' + id); show(id); }
-  });
+  // Search: every word typed must appear in the card's name or bank, in any order; ® and punctuation are ignored.
+  const flat = (t) => t.toLowerCase().replace(/[®™℠]/g, '').replace(/[^a-z0-9&+]+/g, ' ').trim();
+  const hay = Object.fromEntries(ids.map((id) => [id, flat(label(id))]));
+  let matches = [];
+  function pick(id) {
+    $('#find').value = label(id);
+    $('#results').innerHTML = '';
+    history.replaceState(null, '', '#' + id);
+    show(id);
+  }
+  function search() {
+    const words = flat($('#find').value).split(' ').filter(Boolean);
+    matches = words.length ? ids.filter((id) => words.every((w) => hay[id].includes(w))) : [];
+    if (!words.length) { $('#results').innerHTML = ''; return; }
+    const changes = (id) => B[id].periods.length - 1;
+    $('#results').innerHTML = matches.length
+      ? matches.slice(0, 12).map((id, i) => `<li><button type="button" data-id="${esc(id)}"${i ? '' : ' class="on"'}>${esc(label(id))}<small>${changes(id) ? changes(id) + (changes(id) === 1 ? ' change' : ' changes') : 'no changes'}</small></button></li>`).join('') +
+        (matches.length > 12 ? `<li class="none">${matches.length - 12} more. Keep typing to narrow it down.</li>` : '')
+      : '<li class="none">No card matches. Try fewer words, or the bank name.</li>';
+  }
+  $('#find').addEventListener('input', search);
+  $('#find').addEventListener('focus', () => $('#find').select());
+  $('#find').addEventListener('keydown', (e) => { if (e.key === 'Enter' && matches.length) { e.preventDefault(); pick(matches[0]); } });
+  $('#results').addEventListener('click', (e) => { const b = e.target.closest('button[data-id]'); if (b) pick(b.dataset.id); });
   const start = decodeURIComponent(location.hash.slice(1));
-  if (B[start]) { $('#find').value = label(start); show(start); }
+  if (B[start]) pick(start);
 })();
 </script>
 </body>
