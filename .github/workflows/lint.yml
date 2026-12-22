@@ -53,7 +53,7 @@ jobs:
           "$RUNNER_TEMP/ratchet" lint .github/workflows/*.yml
 
       - name: Workflow security (zizmor)
-        run: pipx run zizmor==1.33.1 --offline --format plain .github/workflows
+        run: pipx run zizmor==1.33.1 --offline --format plain .github
 
       - name: Shell (ShellCheck)
         run: shellcheck build.sh

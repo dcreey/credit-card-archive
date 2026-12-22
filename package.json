@@ -7,7 +7,7 @@
     "pipeline": "node tools/pipeline.js",
     "fetch": "node tools/fetch-all.js",
     "extract": "node tools/extract.js",
-    "lint": "eslint . && html-validate \"*.html\" && stylelint style.css && markdownlint-cli2 README.md \"docs/*.md\" && actionlint && ratchet lint .github/workflows/*.yml && shellcheck build.sh && zizmor --offline .github/workflows && node tools/validate.js"
+    "lint": "eslint . && html-validate \"*.html\" && stylelint style.css && markdownlint-cli2 README.md \"docs/*.md\" && actionlint && ratchet lint .github/workflows/*.yml && shellcheck build.sh && zizmor --offline .github && node tools/validate.js"
   },
   "engines": {
     "node": ">=22"
@@ -24,5 +24,8 @@
     "markdownlint-cli2": "0.25.0",
     "stylelint": "18.2.0",
     "stylelint-config-recommended": "19.1.0"
+  },
+  "overrides": {
+    "katex": "0.18.2"
   }
 }
