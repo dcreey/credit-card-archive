@@ -13,8 +13,9 @@
   <a class="brand" href="./">Card Wallet</a>
   <div class="links">
   <a href="./" aria-current="page">Wallet</a>
-  <a href="coverage.html">What's covered</a>
-  <a href="status.html">Page status</a>
+  <a href="history.html">History</a>
+  <a href="coverage.html">Coverage</a>
+  <a href="status.html">Status</a>
   <a href="https://github.com/dcreey/credit-card-archive">GitHub</a>
   </div>
 </div></nav>
@@ -136,7 +137,7 @@
     const h = (history.cards || {})[k.id];
     const v = ((h || {}).versions || []).filter((x) => x.fee != null);
     if (!v.length) return '';
-    const link = `<a href="https://web.archive.org/web/*/${esc(h.url)}" rel="noopener">archived pages</a>`;
+    const link = `<a href="history.html#${esc(k.id)}">benefits over time</a> · <a href="https://web.archive.org/web/*/${esc(h.url)}" rel="noopener">archived pages</a>`;
     return `<p class="state">${v.length > 1 ? `Annual fee over time: ${v.map((x) => `${money(x.fee)} (${x.from.slice(0, 7)})`).join(' → ')}` : `Annual fee ${money(v[0].fee)} in every archived copy since ${v[0].from.slice(0, 7)}`} · ${link}</p>`;
   }
   function renderWallet() {

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benefits over time · Card Wallet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="./">Card Wallet</a>
+  <div class="links">
+  <a href="./">Wallet</a>
+  <a href="history.html" aria-current="page">History</a>
+  <a href="coverage.html">Coverage</a>
+  <a href="status.html">Status</a>
+  <a href="https://github.com/dcreey/credit-card-archive">GitHub</a>
+  </div>
+</div></nav>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Benefits over time</h1>
+    <p class="lede">How each card's fee, earn rates, credits and perks changed since 2018, read from the Internet Archive's copies of its official page (about one a quarter). Each period links to the archived page it starts on. Read automatically by Claude and not yet checked by a person.</p>
+  </section>
+
+  <h2>One card</h2>
+  <input id="find" type="search" list="cardlist" placeholder="Type a card name" aria-label="Card" style="width:100%;max-width:520px">
+  <datalist id="cardlist"></datalist>
+  <div id="card"></div>
+
+  <h2>Recent changes across all cards</h2>
+  <p class="totals" id="sum"></p>
+  <input id="filter" type="search" placeholder="Filter: issuer, card, or a word like lounge, credit, fee" aria-label="Filter changes" style="width:100%;max-width:520px">
+  <div class="scroll"><table id="changes"></table></div>
+  <p class="muted">All of it as data: <a href="data/benefits-history.json">data/benefits-history.json</a>. Dates are those of the archived copies, so a change happened between the last copy of one period and the first copy of the next.</p>
+</main>
+<footer><div class="wrap">
+  Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
+</div></footer>
+<script src="common.js"></script>
+<script>
+(async function () {
+  const { $, esc, money, get } = CW;
+  const [bh, catalog, current] = await Promise.all([get('data/benefits-history.json', { cards: {} }), get('data/catalog.json'), get('data/cards.json', { cards: [] })]);
+  const today = Object.fromEntries(current.cards.map((c) => [c.id, c]));
+  const B = bh.cards || {};
+  const byId = Object.fromEntries(catalog.cards.map((k) => [k.id, k]));
+  const label = (id) => (byId[id] ? `${byId[id].issuer} ${byId[id].name}` : id);
+  const ids = Object.keys(B).filter((id) => byId[id]).sort((a, b) => label(a).localeCompare(label(b)));
+  $('#cardlist').innerHTML = ids.map((id) => `<option value="${esc(label(id))}">`).join('');
+
+  // "2019-02-14" → "Feb 2019"; a span → "Feb 2019 – Jul 2020", or one month when it starts and ends in the same month.
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const month = (d) => `${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`;
+  const span = (a, b) => (month(a) === month(b) ? month(a) : `${month(a)} – ${month(b)}`);
+  const earn = (p) => p.earn.map((e) => `${e.rate}${e.unit === '%' ? '%' : 'x'} ${esc(e.on)}`).join('<br>');
+  const credits = (p) => p.credits.map((c) => `${esc(c.name)}${c.perYear ? ` ${money(c.perYear)}/yr` : ''}`).join('<br>');
+  function show(id) {
+    const c = B[id];
+    if (!c) { $('#card').innerHTML = ''; return; }
+    $('#card').innerHTML = `<p class="totals">${esc(label(id))}. The Internet Archive saved its page ${c.copies} time${c.copies > 1 ? 's' : ''} between ${month(c.periods[0].from)} and ${month(c.periods.at(-1).to)}; ${c.periods.length > 1 ? `its benefits changed ${c.periods.length - 1 === 1 ? 'once' : (c.periods.length - 1) + ' times'} in that time` : 'no change to its benefits was found'}. · <a href="https://web.archive.org/web/*/${esc(c.url)}" rel="noopener">every saved copy</a>${byId[id] ? ` · <a href="${esc(byId[id].url)}" rel="noopener">the card's page today</a>` : ''}</p>` +
+      (c.notes ? `<p class="note">${esc(c.notes)}</p>` : '') +
+      '<div class="scroll"><table><tr><th>When</th><th>Fee</th><th>Earn</th><th>Credits</th><th>Perks</th><th>What changed</th></tr>' +
+      (today[id] ? `<tr class="today"><td class="n"><b>Today</b><div class="note">page read ${esc(today[id].checked || '')}</div></td><td class="n">${today[id].annualFee == null ? '<span class="unk">?</span>' : money(today[id].annualFee)}</td><td>${earn(today[id])}</td><td>${credits(today[id])}</td><td>${today[id].perks.map(esc).join('<br>')}</td><td class="note">From today's page. Anything here that the last archived period lacks was probably left out of that copy, not ended.</td></tr>` : '') +
+      [...c.periods].reverse().map((p) => `<tr><td class="n"><a href="${esc(p.archive)}" rel="noopener">${span(p.from, p.to)}</a></td><td class="n">${p.annualFee == null ? '<span class="unk">?</span>' : money(p.annualFee)}</td><td>${earn(p)}</td><td>${credits(p)}</td><td>${p.perks.map(esc).join('<br>')}</td><td>${esc(p.changes || '')}</td></tr>`).join('') +
+      '</table></div>';
+  }
+  $('#find').addEventListener('change', () => {
+    const id = ids.find((x) => label(x) === $('#find').value);
+    if (id) { history.replaceState(null, '', '#' + id); show(id); }
+  });
+  const start = decodeURIComponent(location.hash.slice(1));
+  if (B[start]) { $('#find').value = label(start); show(start); }
+
+  // Every change, newest first.
+  const all = [];
+  for (const id of ids) B[id].periods.forEach((p) => { if (p.changes) all.push({ id, p }); });
+  all.sort((a, b) => (a.p.from < b.p.from ? 1 : -1));
+  $('#sum').textContent = `${all.length} benefit changes across ${ids.length} cards since 2018 (updated ${bh.updated ? month(bh.updated) : '–'}).`;
+  function list() {
+    const q = $('#filter').value.toLowerCase().trim();
+    const rows = all.filter((x) => !q || `${label(x.id)} ${x.p.changes}`.toLowerCase().includes(q)).slice(0, 300);
+    $('#changes').innerHTML = rows.length ? '<tr><th>When</th><th>Card</th><th>What changed</th></tr>' + rows.map((x) =>
+      `<tr><td class="n"><a href="${esc(x.p.archive)}" rel="noopener"> ${month(x.p.from)}</a></td><td><a href="#${esc(x.id)}" data-id="${esc(x.id)}">${esc(label(x.id))}</a></td><td>${esc(x.p.changes)}</td></tr>`).join('') : '<tr><td class="note">No changes match.</td></tr>';
+  }
+  $('#filter').addEventListener('input', list);
+  $('#changes').addEventListener('click', (e) => {
+    const a = e.target.closest('a[data-id]');
+    if (!a) return;
+    e.preventDefault();
+    history.replaceState(null, '', '#' + a.dataset.id);
+    $('#find').value = label(a.dataset.id); show(a.dataset.id);
+    $('#card').scrollIntoView({ behavior: 'smooth' });
+  });
+  list();
+})();
+</script>
+</body>
+</html>
