@@ -31,6 +31,7 @@
 
   <h2>Recent changes across all cards</h2>
   <p class="totals" id="sum"></p>
+  <select id="year" aria-label="Year"><option value="">All years</option></select>
   <input id="filter" type="search" placeholder="Filter: issuer, card, or a word like lounge, credit, fee" aria-label="Filter changes" style="width:100%;max-width:520px">
   <div class="scroll"><table id="changes"></table></div>
   <p class="muted">All of it as data: <a href="data/benefits-history.json">data/benefits-history.json</a>. Dates are those of the archived copies, so a change happened between the last copy of one period and the first copy of the next.</p>
@@ -78,13 +79,17 @@
   for (const id of ids) B[id].periods.forEach((p) => { if (p.changes) all.push({ id, p }); });
   all.sort((a, b) => (a.p.from < b.p.from ? 1 : -1));
   $('#sum').textContent = `${all.length} benefit changes across ${ids.length} cards since 2018 (updated ${bh.updated ? month(bh.updated) : '–'}).`;
+  const years = [...new Set(all.map((x) => x.p.from.slice(0, 4)))].sort().reverse();
+  $('#year').innerHTML += years.map((y) => `<option>${y}</option>`).join('');
   function list() {
     const q = $('#filter').value.toLowerCase().trim();
-    const rows = all.filter((x) => !q || `${label(x.id)} ${x.p.changes}`.toLowerCase().includes(q)).slice(0, 300);
+    const y = $('#year').value;
+    const rows = all.filter((x) => (!y || x.p.from.startsWith(y)) && (!q || `${label(x.id)} ${x.p.changes}`.toLowerCase().includes(q)));
     $('#changes').innerHTML = rows.length ? '<tr><th>When</th><th>Card</th><th>What changed</th></tr>' + rows.map((x) =>
       `<tr><td class="n"><a href="${esc(x.p.archive)}" rel="noopener"> ${month(x.p.from)}</a></td><td><a href="#${esc(x.id)}" data-id="${esc(x.id)}">${esc(label(x.id))}</a></td><td>${esc(x.p.changes)}</td></tr>`).join('') : '<tr><td class="note">No changes match.</td></tr>';
   }
   $('#filter').addEventListener('input', list);
+  $('#year').addEventListener('change', list);
   $('#changes').addEventListener('click', (e) => {
     const a = e.target.closest('a[data-id]');
     if (!a) return;
