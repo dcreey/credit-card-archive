@@ -1,6 +1,6 @@
 # Card Benefits
 
-A static page and open dataset of US credit card benefits (fees, earn rates, statement credits, perks), read from each issuer's own public page. No accounts, no tracking, no backend.
+A static page and open dataset of US credit card benefits (fees, earn rates, statement credits, perks), read from each issuer's own public page. No accounts, no tracking, no backend. A [Useful AI Lab](https://usefulailab.org) project: <https://usefulailab.org/projects/card-benefits>.
 
 ## How the data stays current
 

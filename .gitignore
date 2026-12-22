@@ -11,3 +11,6 @@ node_modules/
 # Benefit sentences copied from the issuers' pages: kept locally, not published (copyright).
 snapshots/
 dist/
+# Secrets: never commit them.
+.env
+.env.*
