@@ -1,7 +1,8 @@
 # Lints every pull request and every push to main. Read-only, no secrets, so it is safe on pull requests from forks.
 # (The weekly "Weekly data" pull request is opened by the job's own token, which doesn't start workflows; its data
 # is checked by tools/validate.js before the pull request is made.)
-#   workflows   actionlint (with ShellCheck on each run: step) and zizmor (Actions security)
+#   workflows   actionlint (with ShellCheck on each run: step), zizmor (Actions security), and ratchet (every action
+#               pinned to a full commit ID)
 #   shell       ShellCheck on build.sh
 #   JavaScript  ESLint on tools/, common.js and the scripts inside each page
 #   HTML        html-validate        CSS  Stylelint        Markdown  markdownlint
@@ -25,13 +26,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (v6.0.3+ needed: this repository uses SHA-256 commit IDs)
         with:
           persist-credentials: false
           fetch-depth: 0   # tools/validate.js compares with the published (base) version
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: 26
+          package-manager-cache: false   # no shared cache between jobs
 
       - name: Install the linters (exact versions from package-lock.json)
         run: npm ci --ignore-scripts
@@ -42,6 +44,13 @@ jobs:
           echo "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  $RUNNER_TEMP/actionlint.tgz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/actionlint.tgz" -C "$RUNNER_TEMP" actionlint
           "$RUNNER_TEMP/actionlint" -color
+
+      - name: Every action pinned to a commit (ratchet)
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/ratchet.tgz" https://github.com/sethvargo/ratchet/releases/download/v0.12.0/ratchet_0.12.0_linux_amd64.tar.gz
+          echo "0d14cb829d3f5068454402f8198b0d9a29b776c8a070ef3f7e7bbb4f53d16aa15309f8e5042cbb3330b2d415b3c058ef269be946cc267098e2e4ad8a75fa1b5c  $RUNNER_TEMP/ratchet.tgz" | sha512sum -c -
+          tar -xzf "$RUNNER_TEMP/ratchet.tgz" -C "$RUNNER_TEMP" ratchet
+          "$RUNNER_TEMP/ratchet" lint .github/workflows/*.yml
 
       - name: Workflow security (zizmor)
         run: pipx run zizmor==1.33.1 --offline --format plain .github/workflows

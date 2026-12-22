@@ -7,13 +7,13 @@
     "pipeline": "node tools/pipeline.js",
     "fetch": "node tools/fetch-all.js",
     "extract": "node tools/extract.js",
-    "lint": "eslint . && html-validate \"*.html\" && stylelint style.css && markdownlint-cli2 README.md \"docs/*.md\" && actionlint && shellcheck build.sh && zizmor --offline .github/workflows && node tools/validate.js"
+    "lint": "eslint . && html-validate \"*.html\" && stylelint style.css && markdownlint-cli2 README.md \"docs/*.md\" && actionlint && ratchet lint .github/workflows/*.yml && shellcheck build.sh && zizmor --offline .github/workflows && node tools/validate.js"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.23.0"
+    "@anthropic-ai/sdk": "^1.24.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",

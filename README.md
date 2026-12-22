@@ -47,7 +47,7 @@ The data comes from banks' pages and from anyone who opens an issue, so all of i
 
 ## Running it yourself
 
-Needs Node 20+ and Google Chrome (or set `CHROME_PATH`).
+Needs Node 22+ and Google Chrome (or set `CHROME_PATH`).
 
 ```sh
 npm ci
@@ -56,7 +56,7 @@ node tools/pipeline.js --discover --no-extract
 
 `sources/` (raw pages) and `snapshots/` (benefit text) stay on the machine that ran the job and are never committed.
 
-Before a pull request, `npm run lint` runs the same checks as `.github/workflows/lint.yml` (it also needs `actionlint`, `shellcheck` and `zizmor`, for example from Homebrew).
+Before a pull request, `npm run lint` runs the same checks as `.github/workflows/lint.yml` (it also needs `actionlint`, `ratchet`, `shellcheck` and `zizmor`, for example from Homebrew).
 
 ## Website
 
