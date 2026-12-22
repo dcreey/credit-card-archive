@@ -44,7 +44,6 @@ const ISSUERS = {
   usaa: { pages: ['https://www.usaa.com/banking/credit-cards/'], card: /^https:\/\/www\.usaa\.com\/banking\/credit-cards\/[a-z0-9-]+\/?$/ },
   penfed: { pages: ['https://www.penfed.org/credit-cards'], card: /^https:\/\/www\.penfed\.org\/credit-cards\/[a-z0-9-]+$/ },
   citizens: { pages: ['https://www.citizensbank.com/credit-cards/overview.aspx'], card: /^https:\/\/www\.citizensbank\.com\/credit-cards\/[a-z0-9-]+\.aspx$/ },
-  alliant_old: { pages: ['https://www.alliantcreditunion.org/bank/credit-cards'], card: /^https:\/\/www\.alliantcreditunion\.org\/bank\/[a-z0-9-]*credit-card[a-z0-9-]*$/ },
   creditone: { pages: ['https://www.creditonebank.com/credit-cards'], card: /^https:\/\/www\.creditonebank\.com\/credit-cards\/[a-z0-9-]+$/ },
   cardless: { pages: ['https://www.cardless.com/'], card: /^https:\/\/www\.cardless\.com\/customers\/[a-z-]+$/ },
   synchrony: { pages: ['https://www.synchrony.com/credit-cards'], card: /^https:\/\/www\.synchrony\.com\/[a-z0-9/-]+$/ },
