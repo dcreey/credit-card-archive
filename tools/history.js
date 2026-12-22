@@ -35,6 +35,8 @@ const capFile = path.join(root, 'data', 'history-captures.json');
 const caps = fs.existsSync(capFile) ? JSON.parse(fs.readFileSync(capFile, 'utf8')) : {};
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data', 'catalog.json'), 'utf8')).cards;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const changesFile = path.join(root, 'data', 'changes.json');
+const changeCopies = fs.existsSync(changesFile) ? JSON.parse(fs.readFileSync(changesFile, 'utf8')).changes.filter((c) => c.archive).map((c) => ({ id: c.id, ts: c.archive.split('/')[4] })) : [];
 
 // The Wayback Machine asks clients to go slowly. One request at a time, and back off when it says so.
 // Requests go through curl: archive.org answers Node's own fetch with 429 whatever its headers (December 2026).
@@ -140,11 +142,16 @@ function feeOf(text, k) {
     try { rows = JSON.parse(idx.body || '[]').slice(1); } catch { rows = []; }
     // The index gives the first copy of each month. Keep one per quarter (the default) unless --per month,
     // and skip copies identical to the one before (same digest).
+    // Copies saved when the daily read spotted a benefit change (tools/archive-save.js) are always kept.
+    const keep = new Set(changeCopies.filter((c) => c.id === k.id).map((c) => c.ts));
     const period = (ts) => (per === 'month' ? ts.slice(0, 6) : ts.slice(0, 4) + 'Q' + Math.ceil(+ts.slice(4, 6) / 3));
-    rows = rows.filter((r, i) => i === 0 || period(r[0]) !== period(rows[i - 1][0]));
-    rows = rows.filter((r, i) => i === 0 || r[3] !== rows[i - 1][3]);
+    rows = rows.filter((r, i) => keep.has(r[0]) || i === 0 || period(r[0]) !== period(rows[i - 1][0]));
+    rows = rows.filter((r, i) => keep.has(r[0]) || i === 0 || r[3] !== rows[i - 1][3]);
     // On later runs, the quarter of the last copy already has its copy.
-    if (prev.lastCapture) rows = rows.filter((r) => period(r[0]) !== period(prev.lastCapture));
+    if (prev.lastCapture) rows = rows.filter((r) => keep.has(r[0]) || period(r[0]) !== period(prev.lastCapture));
+    // The index shows one copy a month, so a change-day copy may not be listed: add it by its timestamp.
+    for (const ts of keep) if (!rows.some((r) => r[0] === ts)) rows.push([ts, url]);
+    rows.sort((x, y) => (x[0] < y[0] ? -1 : 1));
     const captures = [...(caps[k.id] || [])];
     const dir = path.join(root, 'sources', 'wayback', k.id);
     fs.mkdirSync(dir, { recursive: true });

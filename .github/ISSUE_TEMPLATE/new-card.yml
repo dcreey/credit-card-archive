@@ -1,0 +1,35 @@
+name: Add a card
+description: Suggest a credit card the wallet is missing.
+title: "Add a card: "
+labels: ["new card"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! An automatic check reads the page you give and replies here within a few minutes. A maintainer then adds the card.
+        Only cards open to new applicants, from the issuer's or partner's own official page (not a review site or an affiliate link).
+  - type: input
+    attributes:
+      label: Card name
+      description: As the issuer writes it.
+      placeholder: Sapphire Preferred
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Issuer
+      description: The bank or company that issues it.
+      placeholder: Chase
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: The card's official page
+      description: The issuer's own page for this card, starting with https://
+      placeholder: https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Anything else
+      description: Optional. For example, if the card is new, or sold only in stores.

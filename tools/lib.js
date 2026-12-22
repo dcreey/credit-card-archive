@@ -68,6 +68,50 @@ function pageFees(text) {
   }
   return [...out].sort((a, b) => a - b);
 }
+// The numbers that describe a card's ongoing benefits, from its benefit text: earn rates ("4x", "3%") and credit
+// amounts ("$300"). Only numbers, so they can be published and compared day to day without keeping the page text.
+// Rewording leaves them alone; a new rate, a cut credit or a new fee changes them. Welcome offers, APRs and
+// "worth $X" value claims are left out because they move without the card changing.
+function benefitFacts(text) {
+  const rates = new Set();
+  const amounts = new Set();
+  for (const line of text.split('\n')) {
+    if (/\bapr\b|annual percentage|balance transfer|cash advance|welcome|bonus (points|miles|cash)|after (you )?spend/i.test(line)) continue;
+    for (const m of line.matchAll(/(?<![\d$.,])(\d{1,2}(?:\.\d{1,2})?)\s?(x|%)(?![\w])/gi)) {
+      // An APR ("20.24%") is not a reward rate: percents above 10 or with two decimals are left out.
+      const v = +m[1], pct = m[2] === '%';
+      if (v > 0 && (pct ? v <= 10 && !/\.\d\d/.test(m[1]) : v <= 25)) rates.add(`${+m[1]}${m[2].toLowerCase()}`);
+    }
+    if (!/credit|reimburse|statement|promo|discount|off\b|back on|per (year|month)|each (year|month|quarter)|annually|monthly/i.test(line)) continue;
+    for (const m of line.matchAll(/\$(\d{1,3}(?:,\d{3})*)(?![\d,])/g)) {
+      const near = line.slice(Math.max(0, m.index - 30), m.index + m[0].length + 30).toLowerCase();
+      if (/value|valued|worth|bonus|spend|fee|purchase of|minimum|or more|\+ in|limit/.test(near)) continue;
+      const n = +m[1].replace(/,/g, '');
+      if (n >= 5 && n <= 2000) amounts.add(n); // larger sums are spending thresholds, not credits
+    }
+  }
+  const num = (a, b) => parseFloat(a) - parseFloat(b) || (a < b ? -1 : 1);
+  return { fees: pageFees(text), rates: [...rates].sort(num), amounts: [...amounts].sort((a, b) => a - b) };
+}
+// What moved between two benefitFacts, in words ("annual fee $95 → $150; a 4x rate now appears on the page; the
+// $300 amount is no longer on the page"), or '' if nothing.
+function factChanges(a, b) {
+  if (!a || !b) return '';
+  const diff = (x, y) => [x.filter((v) => !y.includes(v)), y.filter((v) => !x.includes(v))];
+  const out = [];
+  const money = (v) => `$${v.toLocaleString('en-US')}`;
+  const list = (xs) => (xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
+  const the = (xs, one, many) => `the ${list(xs)} ${xs.length > 1 ? many : one}`;
+  if (a.fees.join() !== b.fees.join() && a.fees.length && b.fees.length) out.push(`annual fee ${a.fees.map(money).join('/')} → ${b.fees.map(money).join('/')}`);
+  const [rGone, rNew] = diff(a.rates, b.rates);
+  if (rNew.length) out.push(`${the(rNew, 'rate now appears', 'rates now appear')} on the page`);
+  if (rGone.length) out.push(`${the(rGone, 'rate is', 'rates are')} no longer on the page`);
+  const [aGone, aNew] = diff(a.amounts, b.amounts);
+  if (aNew.length) out.push(`${the(aNew.map(money), 'credit or discount amount now appears', 'credit or discount amounts now appear')} on the page`);
+  if (aGone.length) out.push(`${the(aGone.map(money), 'amount is', 'amounts are')} no longer on the page`);
+  const s = out.join('; ');
+  return s && s[0].toUpperCase() + s.slice(1);
+}
 const hash = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 16);
 
 // Words in a card's name that should appear on its own page ("Sapphire", "Delta", "Quest").
@@ -100,4 +144,4 @@ function classify(r, card) {
   return { status: 'ok', note: moved ? `now at ${r.finalUrl}` : '', ...base };
 }
 
-module.exports = { UA, CHROME, fetchPlain, fetchChrome, toText, benefitText, pageFees, hash, classify, nameWords };
+module.exports = { UA, CHROME, fetchPlain, fetchChrome, toText, benefitText, pageFees, benefitFacts, factChanges, hash, classify, nameWords };

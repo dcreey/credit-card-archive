@@ -1,0 +1,78 @@
+# Suggested cards (the "Add a card" issue form): checks the page and replies, then adds the card once a
+# maintainer labels the issue "add card". Only people with write access to the repository can add labels.
+# The issue text is never put into a command: tools/intake.js reads it from the event file as data.
+name: Card suggestions
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+# Each job gets only what it needs; the check, which opens a page anyone can suggest, can't write to the code.
+permissions: {}
+
+jobs:
+  check:
+    if: ${{ contains(github.event.issue.labels.*.name, 'new card') && github.event.action != 'labeled' && github.event.issue.state == 'open' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    # Editing the issue again replaces a check still running. (Opening an issue also fires "labeled" for the
+    # form's label; that run skips this job, so it can't cancel it.)
+    concurrency:
+      group: intake-check-${{ github.event.issue.number }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the suggested page
+        run: node tools/intake.js check "$GITHUB_EVENT_PATH"
+      - name: Reply
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          for l in checked "needs a look" "needs info" "already listed"; do gh label create "$l" --color C5DEF5 2>/dev/null || true; gh issue edit "$N" --remove-label "$l" 2>/dev/null || true; done
+          gh issue comment "$N" --body-file sources/intake-reply.md
+          gh issue edit "$N" --add-label "$(cat sources/intake-label)"
+
+  add:
+    if: ${{ github.event.action == 'labeled' && github.event.label.name == 'add card' && github.event.issue.state == 'open' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Needs "Allow GitHub Actions to create and approve pull requests" (Settings → Actions → General).
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Add the card
+        run: |
+          node tools/intake.js add "$GITHUB_EVENT_PATH"
+          node tools/build-catalog.js
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          if git diff --quiet tools/singles.json; then gh issue comment "$N" --body-file sources/intake-reply.md; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          B="add-card/$N"
+          git switch -c "$B"
+          git add tools/singles.json data/catalog.json
+          git commit -m "Add a suggested card (issue #$N)"
+          git push -u origin "$B" --force
+          gh pr create --title "Add a suggested card (issue #$N)" --body "From issue #$N, checked by tools/intake.js. Merging adds the card to the catalog; the next weekly run reads its page.
+
+          Closes #$N"
+          gh issue comment "$N" --body-file sources/intake-reply.md

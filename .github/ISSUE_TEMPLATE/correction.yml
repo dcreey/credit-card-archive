@@ -1,0 +1,36 @@
+name: Fix a card's details
+description: Something about a card is wrong, out of date, or its page moved.
+title: "Fix: "
+labels: ["correction"]
+body:
+  - type: input
+    attributes:
+      label: Card
+      description: The card's name as the wallet shows it.
+      placeholder: Chase Sapphire Reserve
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: What's wrong
+      options:
+        - A detail is wrong (fee, earn rate, credit or perk)
+        - Its benefits history is wrong
+        - The card's page moved or no longer works
+        - The card is closed to new applicants
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What it should say
+      description: In your own words. Please don't paste the issuer's page text.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Where it says so
+      description: A link to the issuer's own page (or an Internet Archive copy) that shows it.
+      placeholder: https://
+    validations:
+      required: true

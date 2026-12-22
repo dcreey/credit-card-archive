@@ -30,13 +30,13 @@
   <div id="card"></div>
 </main>
 <footer><div class="wrap">
-  Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
+  Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. Missing a card, or found a mistake? <a href="https://github.com/dcreey/credit-card-archive/issues/new/choose">Tell us</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
 </div></footer>
 <script src="common.js"></script>
 <script>
 (async function () {
   const { $, esc, money, get } = CW;
-  const [bh, catalog, current] = await Promise.all([get('data/benefits-history.json', { cards: {} }), get('data/catalog.json'), get('data/cards.json', { cards: [] })]);
+  const [bh, catalog, current, spotted] = await Promise.all([get('data/benefits-history.json', { cards: {} }), get('data/catalog.json'), get('data/cards.json', { cards: [] }), get('data/changes.json', { changes: [] })]);
   const today = Object.fromEntries(current.cards.map((c) => [c.id, c]));
   const B = bh.cards || {};
   const byId = Object.fromEntries(catalog.cards.map((k) => [k.id, k]));
@@ -59,7 +59,9 @@
     const n = c.periods.length - 1;
     const first = c.periods[0];
     // The changes, newest first, ending with what the earliest saved copy showed.
-    const rows = [...c.periods].slice(1).reverse().map((p) => `<tr><td class="n"><a href="${esc(p.archive)}" rel="noopener">${month(p.from)}</a></td><td>${esc(p.changes || 'Changed (see the full benefits below)')}</td></tr>`).join('') +
+    // Changes the weekly check spotted that haven't been read into the history yet: newest, so they go first.
+    const fresh = spotted.changes.filter((x) => x.id === id && !x.read).reverse().map((x) => `<tr class="today"><td class="n">${x.archive ? `<a href="${esc(x.archive)}" rel="noopener">${month(x.seen)}</a>` : month(x.seen)}</td><td>Spotted by the weekly check: ${esc(x.what)}. <span class="note">Only the numbers so far; the full change is read in later.</span></td></tr>`).join('');
+    const rows = fresh + [...c.periods].slice(1).reverse().map((p) => `<tr><td class="n"><a href="${esc(p.archive)}" rel="noopener">${month(p.from)}</a></td><td>${esc(p.changes || 'Changed (see the full benefits below)')}</td></tr>`).join('') +
       `<tr><td class="n"><a href="${esc(first.archive)}" rel="noopener">${month(first.from)}</a></td><td class="note">Earliest saved copy: ${first.annualFee == null ? 'fee not stated' : money(first.annualFee) + ' annual fee'}${first.earn.length ? '; ' + first.earn.map(rate).join(', ') : ''}</td></tr>`;
     $('#card').innerHTML =
       `<h2>${esc(label(id))}</h2>` +

@@ -29,9 +29,9 @@ Rules:
 
 | Step | Where | Cost | Kept down by |
 | --- | --- | --- | --- |
-| Daily page checks, weekly card lists | GitHub Actions | free (public repository) | — |
-| Rebuilding the site after the daily data commit | Cloudflare Workers Builds | free up to 3,000 build minutes a month; a build takes about a minute | one commit a day, only when something changed |
+| Weekly page checks and card lists | GitHub Actions | free (public repository) | — |
+| Rebuilding the site after the weekly data commit | Cloudflare Workers Builds | free up to 3,000 build minutes a month; a build takes about a minute | one commit a week, only when something changed |
 | Reading new or changed cards with Claude | Claude API | about $0.05 a card; **the only cost** | runs only with the `ANTHROPIC_API_KEY` secret; only cards whose page text changed (by `textHash`) or that have no details; at most 40 a run (`--limit 40` in the workflow) |
-| Card history from the Internet Archive | GitHub Actions, Mondays (the first backfill also by hand) | free | one copy a quarter; what each copy gave is kept in `data/history-captures.json` (committed, not published), so later runs fetch only quarters not yet recorded |
+| Card history from the Internet Archive | GitHub Actions, weekly (the first backfill by hand) | free | one copy a quarter; what each copy gave is kept in `data/history-captures.json` (committed, not published), so later runs fetch only quarters not yet recorded |
 
 Without an API key, the whole pipeline is free; cards just wait for a person to read them.

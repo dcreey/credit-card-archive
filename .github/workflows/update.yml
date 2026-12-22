@@ -1,18 +1,19 @@
-# Re-reads every card's official page each day, and each issuer's list of cards each Monday.
+# Once a week: re-reads each issuer's list of cards and every card's official page (each page 4 times, to tell
+# a page served in several versions from a real change), and fetches newer Internet Archive copies.
 # Commits what changed (data/; the page text itself stays on the runner, see README "Data and copyright"), keeps one "Page health" issue up to date, and comments on it when
-# pages start failing or their benefits change, so a person gets notified. New details read by Claude (only when
+# pages start failing or their benefits change (the numbers on a page changed two days running; data/changes.json), so a person gets notified. New details read by Claude (only when
 # the ANTHROPIC_API_KEY secret is set) go in a pull request for review instead of straight to the site.
 name: Update card data
 
 on:
   schedule:
-    - cron: '17 11 * * *'   # every day, 11:17 UTC
+    - cron: '17 11 * * 1'   # Mondays, 11:17 UTC
   workflow_dispatch:
     inputs:
       discover:
         description: "Also re-read each issuer's list of cards"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
@@ -26,7 +27,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     env:
       HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
@@ -41,23 +42,28 @@ jobs:
         id: fetch
         run: |
           set +e
-          ARGS="--no-extract"
-          if [ "${{ inputs.discover }}" = "true" ] || [ "$(date -u +%u)" = "1" ]; then ARGS="$ARGS --discover"; fi
+          ARGS="--no-extract --reads 4"
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.discover }}" = "true" ]; then ARGS="$ARGS --discover"; fi
           node tools/pipeline.js $ARGS
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
-      # Mondays: newer Internet Archive copies of each card page (only quarters not yet recorded; a few minutes).
+      # A public copy of each page whose benefits just changed, to cite and to read later (data/changes.json).
+      - name: Save changed pages to the Internet Archive
+        continue-on-error: true
+        timeout-minutes: 15
+        run: node tools/archive-save.js
+
+      # Newer Internet Archive copies of each card page (only quarters not yet recorded, and copies saved on change days).
       - name: Card history from the Internet Archive
         continue-on-error: true
         timeout-minutes: 60
-        run: |
-          if [ "${{ inputs.discover }}" = "true" ] || [ "$(date -u +%u)" = "1" ]; then node tools/history.js; fi
+        run: node tools/history.js
 
       - name: Commit page health
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add data/health.json data/catalog.json sources/catalog/*.json
+          git add data/health.json data/changes.json data/catalog.json sources/catalog/*.json
           [ -f data/listings.json ] && git add data/listings.json
           [ -f data/history.json ] && git add data/history.json data/history-captures.json
           git diff --cached --quiet || git commit -m "Page check $(date -u +%F)"
@@ -68,6 +74,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create page-health --color B60205 --description "Card pages that failed or changed" 2>/dev/null || true
+          # Labels the issue forms use (.github/ISSUE_TEMPLATE); a form's label only applies if it exists.
+          gh label create "new card" --color 0E8A16 --description "A card suggested with the Add a card form" 2>/dev/null || true
+          gh label create "add card" --color 1D76DB --description "Maintainer: add this suggested card" 2>/dev/null || true
+          gh label create correction --color FBCA04 --description "A correction to a card's details" 2>/dev/null || true
           N=$(gh issue list --label page-health --state open --json number --jq '.[0].number')
           BODY="$(cat sources/report.md)
 
@@ -77,7 +87,7 @@ jobs:
           else
             gh issue edit "$N" --body "$BODY"
             # A comment notifies watchers; only add one when something new needs a look.
-            if node -e "const r=require('./sources/report.json');process.exit(r.failing||r.changed||r.failRate>0.2?0:1)"; then
+            if node -e "const r=require('./sources/report.json');process.exit(r.failing||r.benefits||r.failRate>0.2?0:1)"; then
               gh issue comment "$N" --body "$BODY"
             fi
           fi

@@ -38,3 +38,12 @@ Output per card:
 - A page shared by several cards (Bilt, Amtrak) is read for the named card only, which is less reliable.
 - Archived copies are sometimes incomplete, so a benefit can look ended when the copy simply left it out, most often in the latest period. The History page shows today's details above the full benefits for comparison; the `notes` of each card say where the reader suspected this.
 - Everything is marked `reviewed: false` until a person checks it.
+
+## Keeping it current
+
+The weekly read spots changes in the numbers on each card's page and logs them in `data/changes.json` (README, "How the data stays current"), with an Internet Archive copy saved that day. To read them in, along with anything else the archive has picked up:
+
+1. `node tools/history.js` fetches the archive's newer copies, including the ones saved on change days.
+2. `node tools/benefit-history.js --inputs <folder> --new` writes an input only for cards with copies newer than their last recorded period. Each starts with that period as recorded, then what each newer copy added and removed.
+3. Read each input with the rules above. Answer with only the new periods, if any, and `"append": true`; an empty `periods` list means nothing changed, and the last period is extended to the newest copy.
+4. `node tools/benefit-history.js --from <folder>` merges them and marks the spotted changes they cover as read.

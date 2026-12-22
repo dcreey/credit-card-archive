@@ -6,6 +6,12 @@
 //   node tools/benefit-history.js --inputs <folder>   write <folder>/<id>.txt for each card: the first archived copy's
 //                                                      benefit text in full, then the sentences each later copy added
 //                                                      and removed. This is what gets read.
+//   node tools/benefit-history.js --inputs <folder> --new   only cards with archived copies newer than their last
+//                                                      recorded period: the last period as recorded, then what each
+//                                                      newer copy added and removed. The answer lists only new periods
+//                                                      and sets "append": true. Run node tools/history.js first to fetch
+//                                                      the newer copies, including those saved when the daily read
+//                                                      spotted a change (data/changes.json).
 //   node tools/benefit-history.js --from <folder>     merge <folder>/<id>.json (shape below) into data/benefits-history.json
 //
 // Reading turns each input into periods: a new period starts only when an ongoing benefit changes (rewording and
@@ -25,11 +31,16 @@ const caps = JSON.parse(fs.readFileSync(path.join(root, 'data', 'history-capture
 const history = JSON.parse(fs.readFileSync(path.join(root, 'data', 'history.json'), 'utf8')).cards;
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data', 'catalog.json'), 'utf8')).cards;
 const outFile = path.join(root, 'data', 'benefits-history.json');
+const changesFile = path.join(root, 'data', 'changes.json');
+const changes = fs.existsSync(changesFile) ? JSON.parse(fs.readFileSync(changesFile, 'utf8')) : null;
 const dateOf = (ts) => `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`;
 const copies = (id) => (caps[id] || []).filter((c) => c.readable).sort((a, b) => (a.ts < b.ts ? -1 : 1));
 // Lines that are page code rather than sentences (Citi embeds its whole card list as script data).
 const junk = (l) => /[{}\\]|":|\w+\s*:\s*\\?"|&#\d+;|\bvar\b|function\(/.test(l) || l.length > 500;
 
+const outNow = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, 'utf8')) : { cards: {} };
+const onlyNew = args.includes('--new');
+const textOf = (id, c) => benefitText(toText(fs.readFileSync(path.join(root, 'sources', 'wayback', id, `${c.ts}.html`), 'utf8'))).split('\n').filter((l) => !junk(l));
 if (opt('--inputs')) {
   const dir = opt('--inputs');
   fs.mkdirSync(dir, { recursive: true });
@@ -39,12 +50,25 @@ if (opt('--inputs')) {
     if (!k) continue; // a page shared by several cards (Bilt) is read for the named card only
     let prev = null;
     const parts = [];
-    for (const c of copies(id)) {
+    let list = copies(id);
+    if (onlyNew) {
+      // Start from the copy that ended the last recorded period; only newer copies are compared to it.
+      const rec = outNow.cards[id];
+      if (!rec) continue;
+      const last = rec.periods.at(-1);
+      const base = [...list].reverse().find((c) => dateOf(c.ts) <= last.to);
+      list = list.filter((c) => dateOf(c.ts) > last.to);
+      if (!base || !list.length || !fs.existsSync(path.join(root, 'sources', 'wayback', id, `${base.ts}.html`))) continue;
+      const { archive, ...facts } = last;
+      parts.push(`== Last recorded period (already in the history; answer with only the periods that come after it, and "append": true)\n${JSON.stringify(facts, null, 1)}`);
+      prev = new Set(textOf(id, base));
+    }
+    for (const c of list) {
       const file = path.join(root, 'sources', 'wayback', id, `${c.ts}.html`);
       if (!fs.existsSync(file)) continue;
       const lines = benefitText(toText(fs.readFileSync(file, 'utf8'))).split('\n').filter((l) => !junk(l));
       const set = new Set(lines);
-      if (!prev) parts.push(`== ${dateOf(c.ts)} (copy ${c.ts}) full text\n${lines.join('\n')}`);
+      if (!prev && !onlyNew) parts.push(`== ${dateOf(c.ts)} (copy ${c.ts}) full text\n${lines.join('\n')}`);
       else {
         const add = lines.filter((x) => !prev.has(x));
         const rem = [...prev].filter((x) => !set.has(x));
@@ -52,7 +76,7 @@ if (opt('--inputs')) {
       }
       prev = set;
     }
-    if (!parts.length) continue;
+    if (!parts.length || (onlyNew && parts.length < 2)) continue;
     fs.writeFileSync(path.join(dir, `${id}.txt`), `Card: ${k.issuer} ${k.name}\nid: ${id}\n\n${parts.join('\n\n')}\n`);
     n++;
   }
@@ -68,6 +92,15 @@ if (opt('--inputs')) {
     let r;
     try { r = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch { console.log(`  ${id}: not JSON; skipped`); continue; }
     const bad = [];
+    // An answer to a --new input lists only the periods after the recorded ones (possibly none).
+    if (r.append) {
+      const rec = out.cards[id];
+      if (!rec) bad.push('append to a card with no history');
+      else {
+        r.periods = [...rec.periods.map(({ to, archive, ...p }) => p), ...(r.periods || []).filter((p) => p.from > rec.periods.at(-1).to)];
+        r.notes = [rec.notes, r.notes].filter(Boolean).join(' ');
+      }
+    }
     if (!Array.isArray(r.periods) || !r.periods.length) bad.push('no periods');
     for (const p of r.periods || []) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(p.from)) bad.push(`from "${p.from}"`);
@@ -92,6 +125,8 @@ if (opt('--inputs')) {
         archive: `https://web.archive.org/web/${first.ts}/${url}`,
       };
     });
+    // Changes the daily read spotted on or before the last copy are now read into the history.
+    if (changes) for (const c of changes.changes) if (c.id === id && !c.read && c.seen <= periods.at(-1).to) c.read = true;
     out.cards[id] = { url: history[id] ? history[id].url : '', copies: list.length, periods, ...(r.notes ? { notes: r.notes } : {}), readBy: process.env.READ_BY || 'Claude (Claude Code session)', reviewed: false };
     ok++;
   }
@@ -99,6 +134,7 @@ if (opt('--inputs')) {
   out.updated = new Date().toISOString().slice(0, 10);
   out.cards = Object.fromEntries(Object.entries(out.cards).sort());
   fs.writeFileSync(outFile, JSON.stringify(out, null, 1) + '\n');
+  if (changes) fs.writeFileSync(changesFile, JSON.stringify(changes, null, 1) + '\n');
   console.log(`Merged ${ok} cards into data/benefits-history.json.`);
 } else {
   console.log('Usage: node tools/benefit-history.js --inputs <folder> | --from <folder>');
