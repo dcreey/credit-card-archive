@@ -1310,6 +1310,4024 @@
      "lastArchive": "https://web.archive.org/web/20261116172433/https://www.flytap.com/en-us/miles-and-go/tap-miles-and-go-american-express-credit-card"
     }
    ]
+  },
+  "bilt-bilt-obsidian": {
+   "url": "https://www.bilt.com/card",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20261001160625",
+   "copies": 4,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "to": "2026-10-01",
+     "fee": null,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260701203836/https://www.bilt.com/card",
+     "lastArchive": "https://web.archive.org/web/20261001160625/https://www.bilt.com/card"
+    }
+   ]
+  },
+  "bilt-bilt-palladium": {
+   "url": "https://www.bilt.com/card",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20261001160625",
+   "copies": 4,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "to": "2026-10-01",
+     "fee": null,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260701203836/https://www.bilt.com/card",
+     "lastArchive": "https://web.archive.org/web/20261001160625/https://www.bilt.com/card"
+    }
+   ]
+  },
+  "amex-business-american-express-business-platinum-amex": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014021646",
+   "copies": 36,
+   "unreadable": 3,
+   "versions": [
+    {
+     "from": "2018-01-17",
+     "to": "2019-01-01",
+     "fee": 450,
+     "copies": 5,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20180117171500/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex",
+     "lastArchive": "https://web.archive.org/web/20190101132156/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex"
+    },
+    {
+     "from": "2019-04-01",
+     "to": "2022-01-01",
+     "fee": 595,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20190401011515/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex",
+     "lastArchive": "https://web.archive.org/web/20220101180826/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex"
+    },
+    {
+     "from": "2022-04-01",
+     "to": "2025-07-07",
+     "fee": 695,
+     "copies": 14,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20220401231011/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex",
+     "lastArchive": "https://web.archive.org/web/20250707151349/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex"
+    },
+    {
+     "from": "2026-04-01",
+     "to": "2026-10-14",
+     "fee": 895,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260401041801/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex",
+     "lastArchive": "https://web.archive.org/web/20261014021646/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex"
+    }
+   ]
+  },
+  "amex-card-blue-cash-everyday": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009095138",
+   "copies": 36,
+   "unreadable": 30,
+   "versions": [
+    {
+     "from": "2018-10-17",
+     "to": "2020-07-02",
+     "fee": 95,
+     "copies": 4,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20181017075848/https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday",
+     "lastArchive": "https://web.archive.org/web/20200702101505/https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday"
+    },
+    {
+     "from": "2026-07-16",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260716225657/https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday",
+     "lastArchive": "https://web.archive.org/web/20261009095138/https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday"
+    }
+   ]
+  },
+  "amex-card-marriott-bonvoy-bevy": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105405",
+   "copies": 15,
+   "unreadable": 13,
+   "versions": [
+    {
+     "from": "2026-08-19",
+     "to": "2026-10-27",
+     "fee": 250,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260819214055/https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy",
+     "lastArchive": "https://web.archive.org/web/20261027105405/https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy"
+    }
+   ]
+  },
+  "amex-card-marriott-bonvoy-brilliant": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant",
+   "checked": "2026-12-22",
+   "lastCapture": "20261006120857",
+   "copies": 31,
+   "unreadable": 30,
+   "versions": [
+    {
+     "from": "2026-10-06",
+     "to": "2026-10-06",
+     "fee": 650,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261006120857/https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant",
+     "lastArchive": "https://web.archive.org/web/20261006120857/https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant"
+    }
+   ]
+  },
+  "amex-card-hilton-honors": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105404",
+   "copies": 32,
+   "unreadable": 29,
+   "versions": [
+    {
+     "from": "2020-07-02",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20200702101532/https://www.americanexpress.com/us/credit-cards/card/hilton-honors",
+     "lastArchive": "https://web.archive.org/web/20261027105404/https://www.americanexpress.com/us/credit-cards/card/hilton-honors"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-card-hilton-honors-surpass": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass",
+   "checked": "2026-12-22",
+   "lastCapture": "20261006120830",
+   "copies": 31,
+   "unreadable": 28,
+   "versions": [
+    {
+     "from": "2019-10-01",
+     "to": "2026-10-06",
+     "fee": 150,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20191001101119/https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass",
+     "lastArchive": "https://web.archive.org/web/20261006120830/https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-card-hilton-honors-aspire": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019175602",
+   "copies": 33,
+   "unreadable": 30,
+   "versions": [
+    {
+     "from": "2020-07-02",
+     "to": "2026-10-19",
+     "fee": 550,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20200702101528/https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire",
+     "lastArchive": "https://web.archive.org/web/20261019175602/https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-business-american-express-business-gold-card-amex": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014191734",
+   "copies": 36,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-01-17",
+     "to": "2018-10-01",
+     "fee": 175,
+     "copies": 4,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20180117171453/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex",
+     "lastArchive": "https://web.archive.org/web/20181001072133/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex"
+    },
+    {
+     "from": "2019-01-01",
+     "to": "2024-01-01",
+     "fee": 295,
+     "copies": 21,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20190101132158/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex",
+     "lastArchive": "https://web.archive.org/web/20240101202900/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex"
+    },
+    {
+     "from": "2024-04-01",
+     "to": "2026-10-14",
+     "fee": 375,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20240401190157/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex",
+     "lastArchive": "https://web.archive.org/web/20261014191734/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex"
+    }
+   ]
+  },
+  "amex-business-graphite-business-cash-unlimited-card": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019213554",
+   "copies": 4,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-03-25",
+     "to": "2026-10-19",
+     "fee": 295,
+     "copies": 4,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260325131210/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card",
+     "lastArchive": "https://web.archive.org/web/20261019213554/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card"
+    }
+   ]
+  },
+  "amex-blue-business-cash": {
+   "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019031645",
+   "copies": 30,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-07-19",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 30,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20190719003955/https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash",
+     "lastArchive": "https://web.archive.org/web/20261019031645/https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash"
+    }
+   ]
+  },
+  "amex-business-american-express-blue-business-plus-amex": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex",
+   "checked": "2026-12-22",
+   "lastCapture": "20261006232054",
+   "copies": 36,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-01-17",
+     "to": "2026-10-06",
+     "fee": 0,
+     "copies": 36,
+     "textChanges": 26,
+     "archive": "https://web.archive.org/web/20180117192723/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex",
+     "lastArchive": "https://web.archive.org/web/20261006232054/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex"
+    }
+   ]
+  },
+  "amex-business-american-express-business-green-card-amex": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex",
+   "checked": "2026-12-22",
+   "lastCapture": "20261010101222",
+   "copies": 36,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-01-17",
+     "to": "2026-10-10",
+     "fee": 95,
+     "copies": 36,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20180117171517/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex",
+     "lastArchive": "https://web.archive.org/web/20261010101222/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-business-amex-marriott-bonvoy-business": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015231107",
+   "copies": 32,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-02-14",
+     "to": "2026-10-15",
+     "fee": 125,
+     "copies": 32,
+     "textChanges": 23,
+     "archive": "https://web.archive.org/web/20190214052844/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261015231107/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-business-hilton-honors": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors",
+   "checked": "2026-12-22",
+   "lastCapture": "20261021160804",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-04-28",
+     "to": "2024-01-01",
+     "fee": 95,
+     "copies": 8,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20220428220358/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors",
+     "lastArchive": "https://web.archive.org/web/20240101204014/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors"
+    },
+    {
+     "from": "2024-04-01",
+     "to": "2026-10-21",
+     "fee": 195,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20240401191047/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors",
+     "lastArchive": "https://web.archive.org/web/20261021160804/https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors"
+    }
+   ]
+  },
+  "barclays-cards-wyndham-rewards-earner-business-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20251112195516",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-09-30",
+     "to": "2025-11-12",
+     "fee": 95,
+     "copies": 21,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20200930201238/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card",
+     "lastArchive": "https://web.archive.org/web/20251112195516/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card"
+    }
+   ]
+  },
+  "barclays-cards-athleta-encore-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/athleta-encore-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019201821",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-10-19",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261019201821/https://cards.barclaycardus.com/banking/cards/athleta-encore-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261019201821/https://cards.barclaycardus.com/banking/cards/athleta-encore-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-old-navy-encore-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022121407",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-03-04",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260304233752/https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261022121407/https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-banana-republic-encore-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022121258",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-10-22",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261022121258/https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261022121258/https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-carnival-rewards-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "barclays-cards-wyndham-rewards-earner-plus-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019190843",
+   "copies": 20,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-09-30",
+     "to": "2026-10-19",
+     "fee": 75,
+     "copies": 20,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20200930201237/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card",
+     "lastArchive": "https://web.archive.org/web/20261019190843/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "barclays-cards-gap-encore-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/gap-encore-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019210935",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-08-02",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260802022613/https://cards.barclaycardus.com/banking/cards/gap-encore-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261019210935/https://cards.barclaycardus.com/banking/cards/gap-encore-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-barnes-noble-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019195515",
+   "copies": 23,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-08-23",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 23,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20190823003127/https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261019195515/https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-upromise-world-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261020101039",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-07-20",
+     "to": "2026-10-20",
+     "fee": 0,
+     "copies": 26,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20190720200710/https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261020101039/https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-wyndham-rewards-earner-premier-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019184216",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-06-23",
+     "to": "2026-10-19",
+     "fee": 395,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260623202458/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card",
+     "lastArchive": "https://web.archive.org/web/20261019184216/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card"
+    }
+   ]
+  },
+  "barclays-cards-wyndham-rewards-earner-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105411",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-09-30",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20200930201236/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card",
+     "lastArchive": "https://web.archive.org/web/20261027105411/https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card"
+    }
+   ]
+  },
+  "barclays-cards-general-motors": {
+   "url": "https://cards.barclaycardus.com/banking/cards/general-motors",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022121345",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 5,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20250523123928/https://cards.barclaycardus.com/banking/cards/general-motors",
+     "lastArchive": "https://web.archive.org/web/20261022121345/https://cards.barclaycardus.com/banking/cards/general-motors"
+    }
+   ]
+  },
+  "barclays-cards-capital-vacations": {
+   "url": "https://cards.barclaycardus.com/banking/cards/capital-vacations",
+   "checked": "2026-12-22",
+   "lastCapture": "20260115112140",
+   "copies": 7,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-09-16",
+     "to": "2026-01-15",
+     "fee": 0,
+     "copies": 7,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20240916082308/https://cards.barclaycardus.com/banking/cards/capital-vacations",
+     "lastArchive": "https://web.archive.org/web/20260115112140/https://cards.barclaycardus.com/banking/cards/capital-vacations"
+    }
+   ]
+  },
+  "barclays-cards-rci-elite-rewards-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001003520",
+   "copies": 32,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-03-22",
+     "to": "2019-04-18",
+     "fee": 5,
+     "copies": 2,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20190322162034/https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard",
+     "lastArchive": "https://web.archive.org/web/20190418112153/https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard"
+    },
+    {
+     "from": "2019-07-05",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 30,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20190705215054/https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261001003520/https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-aarp-travel-rewards-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20251113042750",
+   "copies": 15,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-04-20",
+     "to": "2025-11-13",
+     "fee": 0,
+     "copies": 15,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20210420122640/https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard",
+     "lastArchive": "https://web.archive.org/web/20251113042750/https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-aarp-essential-rewards-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20250731171614",
+   "copies": 13,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-04-20",
+     "to": "2025-07-31",
+     "fee": 0,
+     "copies": 13,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20210420123205/https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard",
+     "lastArchive": "https://web.archive.org/web/20250731171614/https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-general-motors-business": {
+   "url": "https://cards.barclaycardus.com/banking/cards/general-motors-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019224601",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-08-17",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20250817152826/https://cards.barclaycardus.com/banking/cards/general-motors-business",
+     "lastArchive": "https://web.archive.org/web/20261019224601/https://cards.barclaycardus.com/banking/cards/general-motors-business"
+    }
+   ]
+  },
+  "becu-rewards-points": {
+   "url": "https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261109193703",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-11-09",
+     "to": "2026-11-09",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261109193703/https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261109193703/https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card"
+    }
+   ]
+  },
+  "becu-low-rate": {
+   "url": "https://www.becu.org/everyday-banking/credit-card/low-rate-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001162155",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-07",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20240507235728/https://www.becu.org/everyday-banking/credit-card/low-rate-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261001162155/https://www.becu.org/everyday-banking/credit-card/low-rate-credit-card"
+    }
+   ]
+  },
+  "becu-cash-back": {
+   "url": "https://www.becu.org/everyday-banking/credit-card/cash-back-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022133808",
+   "copies": 10,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-15",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 10,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20240515125106/https://www.becu.org/everyday-banking/credit-card/cash-back-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261022133808/https://www.becu.org/everyday-banking/credit-card/cash-back-credit-card"
+    }
+   ]
+  },
+  "becu-business-banking-low-rate": {
+   "url": "https://www.becu.org/business-banking/credit-card/low-rate-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261023130650",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-21",
+     "to": "2026-10-23",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20240521191809/https://www.becu.org/business-banking/credit-card/low-rate-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261023130650/https://www.becu.org/business-banking/credit-card/low-rate-credit-card"
+    }
+   ]
+  },
+  "becu-business-banking-cash-back": {
+   "url": "https://www.becu.org/business-banking/credit-card/cash-back-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001162034",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-21",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20240521194800/https://www.becu.org/business-banking/credit-card/cash-back-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261001162034/https://www.becu.org/business-banking/credit-card/cash-back-credit-card"
+    }
+   ]
+  },
+  "bmo-bmo-cash-back": {
+   "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-cash-back-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014154144",
+   "copies": 14,
+   "unreadable": 10,
+   "versions": [
+    {
+     "from": "2026-01-21",
+     "to": "2026-10-14",
+     "fee": 0,
+     "copies": 4,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260121013104/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-cash-back-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261014154144/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-cash-back-credit-card"
+    }
+   ]
+  },
+  "bmo-bmo-platinum": {
+   "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022125600",
+   "copies": 14,
+   "unreadable": 10,
+   "versions": [
+    {
+     "from": "2026-01-25",
+     "to": "2026-10-22",
+     "fee": null,
+     "copies": 4,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260125092636/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261022125600/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-credit-card"
+    }
+   ]
+  },
+  "bmo-bmo-platinum-rewards": {
+   "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-rewards-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261010094410",
+   "copies": 14,
+   "unreadable": 10,
+   "versions": [
+    {
+     "from": "2026-01-23",
+     "to": "2026-10-10",
+     "fee": null,
+     "copies": 4,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260123234827/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261010094410/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-rewards-credit-card"
+    }
+   ]
+  },
+  "bmo-bmo-premium-rewards": {
+   "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-premium-rewards-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022125600",
+   "copies": 14,
+   "unreadable": 10,
+   "versions": [
+    {
+     "from": "2026-03-17",
+     "to": "2026-10-22",
+     "fee": null,
+     "copies": 4,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260317085154/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-premium-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261022125600/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-premium-rewards-credit-card"
+    }
+   ]
+  },
+  "bmo-bmo-escape": {
+   "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-escape-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022125616",
+   "copies": 6,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-08-15",
+     "to": "2026-10-22",
+     "fee": null,
+     "copies": 6,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20250815172809/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-escape-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261022125616/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-escape-credit-card"
+    }
+   ]
+  },
+  "bmo-bmo-boost-secured": {
+   "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-boost-secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022125553",
+   "copies": 14,
+   "unreadable": 6,
+   "versions": [
+    {
+     "from": "2025-02-13",
+     "to": "2026-10-22",
+     "fee": null,
+     "copies": 8,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20250213133047/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-boost-secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261022125553/https://www.bmo.com/en-us/main/personal/credit-cards/bmo-boost-secured-credit-card"
+    }
+   ]
+  },
+  "bofa-products-unlimited-cash-back": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022005233",
+   "copies": 22,
+   "unreadable": 22,
+   "versions": []
+  },
+  "bofa-products-bankamericard": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261003111706",
+   "copies": 34,
+   "unreadable": 32,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2018-04-05",
+     "fee": null,
+     "copies": 2,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20180111005102/https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card",
+     "lastArchive": "https://web.archive.org/web/20180405073958/https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card"
+    }
+   ]
+  },
+  "bofa-products-travel-rewards": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022005145",
+   "copies": 35,
+   "unreadable": 29,
+   "versions": [
+    {
+     "from": "2018-05-24",
+     "to": "2019-10-06",
+     "fee": null,
+     "copies": 6,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20180524182049/https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20191006095859/https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card"
+    }
+   ]
+  },
+  "bofa-products-student-cash-back": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015072125",
+   "copies": 36,
+   "unreadable": 29,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2019-10-04",
+     "fee": 39,
+     "copies": 7,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20180111005104/https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card",
+     "lastArchive": "https://web.archive.org/web/20191004211843/https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card"
+    }
+   ]
+  },
+  "bofa-products-unlimited-cash-back-student": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-student-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015072125",
+   "copies": 22,
+   "unreadable": 21,
+   "versions": [
+    {
+     "from": "2026-05-09",
+     "to": "2026-05-09",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260509195559/https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-student-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260509195559/https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-student-credit-card"
+    }
+   ]
+  },
+  "bofa-products-student-rewards": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/student-rewards-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015072125",
+   "copies": 36,
+   "unreadable": 27,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2026-07-13",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20180111005107/https://www.bankofamerica.com/credit-cards/products/student-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260713025333/https://www.bankofamerica.com/credit-cards/products/student-rewards-credit-card"
+    }
+   ]
+  },
+  "bofa-products-cash-back-secured": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001003230",
+   "copies": 27,
+   "unreadable": 27,
+   "versions": []
+  },
+  "bofa-products-unlimited-cash-back-secured": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105409",
+   "copies": 22,
+   "unreadable": 21,
+   "versions": [
+    {
+     "from": "2026-05-09",
+     "to": "2026-05-09",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260509194822/https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260509194822/https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card"
+    }
+   ]
+  },
+  "bofa-products-secured": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015083356",
+   "copies": 34,
+   "unreadable": 27,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2019-10-07",
+     "fee": null,
+     "copies": 7,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20180111005111/https://www.bankofamerica.com/credit-cards/products/secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20191007051752/https://www.bankofamerica.com/credit-cards/products/secured-credit-card"
+    }
+   ]
+  },
+  "bofa-products-travel-rewards-secured": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20260814220013",
+   "copies": 12,
+   "unreadable": 10,
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "to": "2026-05-09",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260310215158/https://www.bankofamerica.com/credit-cards/products/travel-rewards-secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260509200202/https://www.bankofamerica.com/credit-cards/products/travel-rewards-secured-credit-card"
+    }
+   ]
+  },
+  "bofa-products-royal-one": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019194111",
+   "copies": 3,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2026-05-14",
+     "to": "2026-05-14",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260514043521/https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260514043521/https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card"
+    }
+   ]
+  },
+  "bofa-products-royal-one-plus": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/royal-one-plus-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022005233",
+   "copies": 3,
+   "unreadable": 3,
+   "versions": []
+  },
+  "bofa-products-susan-komen": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/susan-komen-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019173720",
+   "copies": 35,
+   "unreadable": 26,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2026-07-10",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20180111005027/https://www.bankofamerica.com/credit-cards/products/susan-komen-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260710204535/https://www.bankofamerica.com/credit-cards/products/susan-komen-credit-card"
+    }
+   ]
+  },
+  "bofa-products-norwegian-cruise-lines": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20260710202816",
+   "copies": 29,
+   "unreadable": 20,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2026-07-10",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20180111005056/https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260710202816/https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card"
+    }
+   ]
+  },
+  "bread-en-bread-financial-cashback-card": {
+   "url": "https://www.breadfinancial.com/en/bread-financial-cashback-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022132905",
+   "copies": 19,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2022-04-13",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 18,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20220413172526/https://www.breadfinancial.com/en/bread-financial-cashback-card.html",
+     "lastArchive": "https://web.archive.org/web/20261022132905/https://www.breadfinancial.com/en/bread-financial-cashback-card.html"
+    }
+   ]
+  },
+  "bread-en-bread-rewards": {
+   "url": "https://www.breadfinancial.com/en/bread-rewards-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022132928",
+   "copies": 14,
+   "unreadable": 3,
+   "versions": [
+    {
+     "from": "2023-07-29",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20230729235314/https://www.breadfinancial.com/en/bread-rewards-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261022132928/https://www.breadfinancial.com/en/bread-rewards-credit-card.html"
+    }
+   ]
+  },
+  "capitalone-venture-x-business": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001003714",
+   "copies": 16,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2023-06-18",
+     "to": "2026-10-01",
+     "fee": 395,
+     "copies": 15,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20230618215125/https://www.capitalone.com/small-business/credit-cards/venture-x-business",
+     "lastArchive": "https://web.archive.org/web/20261001003714/https://www.capitalone.com/small-business/credit-cards/venture-x-business"
+    }
+   ]
+  },
+  "capitalone-t-mobile": {
+   "url": "https://www.capitalone.com/credit-cards/t-mobile",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-11-04",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 5,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20251104164446/https://www.capitalone.com/credit-cards/t-mobile",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/t-mobile"
+    }
+   ]
+  },
+  "capitalone-spark-cash-plus": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001080805",
+   "copies": 21,
+   "unreadable": 8,
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "to": "2026-10-01",
+     "fee": 150,
+     "copies": 13,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20231004190938/https://www.capitalone.com/small-business/credit-cards/spark-cash-plus",
+     "lastArchive": "https://web.archive.org/web/20261001080805/https://www.capitalone.com/small-business/credit-cards/spark-cash-plus"
+    }
+   ]
+  },
+  "capitalone-spark-cash": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001080706",
+   "copies": 22,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2018-07-16",
+     "to": "2026-10-01",
+     "fee": 95,
+     "copies": 18,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20180716180130/https://www.capitalone.com/small-business/credit-cards/spark-cash",
+     "lastArchive": "https://web.archive.org/web/20261001080706/https://www.capitalone.com/small-business/credit-cards/spark-cash"
+    }
+   ],
+   "outliers": 1
+  },
+  "capitalone-spark-cash-select": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052738",
+   "copies": 34,
+   "unreadable": 14,
+   "versions": [
+    {
+     "from": "2018-07-16",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20180716180100/https://www.capitalone.com/small-business/credit-cards/spark-cash-select",
+     "lastArchive": "https://web.archive.org/web/20261009052738/https://www.capitalone.com/small-business/credit-cards/spark-cash-select"
+    }
+   ]
+  },
+  "capitalone-spark-classic": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-classic",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001081132",
+   "copies": 32,
+   "unreadable": 10,
+   "versions": [
+    {
+     "from": "2018-07-16",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 22,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20180716180137/https://www.capitalone.com/small-business/credit-cards/spark-classic",
+     "lastArchive": "https://web.archive.org/web/20261001081132/https://www.capitalone.com/small-business/credit-cards/spark-classic"
+    }
+   ]
+  },
+  "capitalone-venture-business": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/venture-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009143052",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "to": "2026-10-09",
+     "fee": 95,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260414112024/https://www.capitalone.com/small-business/credit-cards/venture-business",
+     "lastArchive": "https://web.archive.org/web/20261009143052/https://www.capitalone.com/small-business/credit-cards/venture-business"
+    }
+   ]
+  },
+  "capitalone-ventureone-business": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/ventureone-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001080801",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260430074614/https://www.capitalone.com/small-business/credit-cards/ventureone-business",
+     "lastArchive": "https://web.archive.org/web/20261001080801/https://www.capitalone.com/small-business/credit-cards/ventureone-business"
+    }
+   ]
+  },
+  "capitalone-club-business": {
+   "url": "https://www.capitalone.com/credit-cards/club-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052738",
+   "copies": 16,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2023-07-26",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 14,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20230726132938/https://www.capitalone.com/credit-cards/club-business",
+     "lastArchive": "https://web.archive.org/web/20261009052738/https://www.capitalone.com/credit-cards/club-business"
+    }
+   ]
+  },
+  "capitalone-platinum": {
+   "url": "https://www.capitalone.com/credit-cards/platinum",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001081132",
+   "copies": 34,
+   "unreadable": 13,
+   "versions": [
+    {
+     "from": "2018-01-24",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 19,
+     "archive": "https://web.archive.org/web/20180124201006/https://www.capitalone.com/credit-cards/platinum",
+     "lastArchive": "https://web.archive.org/web/20261001081132/https://www.capitalone.com/credit-cards/platinum"
+    }
+   ]
+  },
+  "capitalone-ventureone": {
+   "url": "https://www.capitalone.com/credit-cards/ventureone",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001081132",
+   "copies": 34,
+   "unreadable": 13,
+   "versions": [
+    {
+     "from": "2018-07-16",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20180716175951/https://www.capitalone.com/credit-cards/ventureone",
+     "lastArchive": "https://web.archive.org/web/20261001081132/https://www.capitalone.com/credit-cards/ventureone"
+    }
+   ]
+  },
+  "capitalone-ventureone-good-credit": {
+   "url": "https://www.capitalone.com/credit-cards/ventureone-good-credit",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 20,
+   "unreadable": 7,
+   "versions": [
+    {
+     "from": "2023-05-14",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 13,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20230514040916/https://www.capitalone.com/credit-cards/ventureone-good-credit",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/ventureone-good-credit"
+    }
+   ]
+  },
+  "capitalone-quicksilver-good-credit": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-good-credit",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 18,
+   "unreadable": 6,
+   "versions": [
+    {
+     "from": "2023-05-29",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 12,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20230529024008/https://www.capitalone.com/credit-cards/quicksilver-good-credit",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/quicksilver-good-credit"
+    }
+   ]
+  },
+  "capitalone-savor-good-credit": {
+   "url": "https://www.capitalone.com/credit-cards/savor-good-credit",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 8,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-11-07",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 8,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20241107225511/https://www.capitalone.com/credit-cards/savor-good-credit",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/savor-good-credit"
+    }
+   ]
+  },
+  "capitalone-savorone": {
+   "url": "https://www.capitalone.com/credit-cards/savorone",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 7,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-06-05",
+     "to": "2026-10-09",
+     "fee": 39,
+     "copies": 7,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20250605162937/https://www.capitalone.com/credit-cards/savorone",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/savorone"
+    }
+   ]
+  },
+  "capitalone-quicksilverone": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilverone",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001081132",
+   "copies": 33,
+   "unreadable": 12,
+   "versions": [
+    {
+     "from": "2018-04-22",
+     "to": "2026-10-01",
+     "fee": 39,
+     "copies": 21,
+     "textChanges": 19,
+     "archive": "https://web.archive.org/web/20180422123357/https://www.capitalone.com/credit-cards/quicksilverone",
+     "lastArchive": "https://web.archive.org/web/20261001081132/https://www.capitalone.com/credit-cards/quicksilverone"
+    }
+   ]
+  },
+  "capitalone-savor-student": {
+   "url": "https://www.capitalone.com/credit-cards/savor-student",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 9,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-11-30",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20241130202525/https://www.capitalone.com/credit-cards/savor-student",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/savor-student"
+    }
+   ]
+  },
+  "capitalone-quicksilver-student": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-student",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 21,
+   "unreadable": 8,
+   "versions": [
+    {
+     "from": "2023-07-31",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 13,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20230731044629/https://www.capitalone.com/credit-cards/quicksilver-student",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/quicksilver-student"
+    }
+   ]
+  },
+  "capitalone-quicksilver-secured": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-secured",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001081132",
+   "copies": 18,
+   "unreadable": 5,
+   "versions": [
+    {
+     "from": "2023-05-15",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 13,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20230515195126/https://www.capitalone.com/credit-cards/quicksilver-secured",
+     "lastArchive": "https://web.archive.org/web/20261001081132/https://www.capitalone.com/credit-cards/quicksilver-secured"
+    }
+   ]
+  },
+  "capitalone-platinum-secured": {
+   "url": "https://www.capitalone.com/credit-cards/platinum-secured",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001081132",
+   "copies": 22,
+   "unreadable": 7,
+   "versions": [
+    {
+     "from": "2022-07-01",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 15,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20220701130240/https://www.capitalone.com/credit-cards/platinum-secured",
+     "lastArchive": "https://web.archive.org/web/20261001081132/https://www.capitalone.com/credit-cards/platinum-secured"
+    }
+   ]
+  },
+  "capitalone-kohls": {
+   "url": "https://www.capitalone.com/credit-cards/kohls",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 9,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-10-02",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20241002054219/https://www.capitalone.com/credit-cards/kohls",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/kohls"
+    }
+   ]
+  },
+  "capitalone-rei": {
+   "url": "https://www.capitalone.com/credit-cards/rei",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-01-31",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20240131002838/https://www.capitalone.com/credit-cards/rei",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/rei"
+    }
+   ]
+  },
+  "capitalone-potterybarn": {
+   "url": "https://www.capitalone.com/credit-cards/potterybarn",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 11,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2023-07-26",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 10,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20230726095834/https://www.capitalone.com/credit-cards/potterybarn",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/potterybarn"
+    }
+   ]
+  },
+  "capitalone-williams-sonoma": {
+   "url": "https://www.capitalone.com/credit-cards/williams-sonoma",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 14,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2023-07-26",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 12,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20230726095845/https://www.capitalone.com/credit-cards/williams-sonoma",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/williams-sonoma"
+    }
+   ]
+  },
+  "capitalone-westelm": {
+   "url": "https://www.capitalone.com/credit-cards/westelm",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 13,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2023-07-26",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20230726095910/https://www.capitalone.com/credit-cards/westelm",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/westelm"
+    }
+   ]
+  },
+  "capitalone-thekeyrewards": {
+   "url": "https://www.capitalone.com/credit-cards/thekeyrewards",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 13,
+   "unreadable": 3,
+   "versions": [
+    {
+     "from": "2023-07-26",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 10,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20230726095937/https://www.capitalone.com/credit-cards/thekeyrewards",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/thekeyrewards"
+    }
+   ]
+  },
+  "capitalone-bass-pro-shops": {
+   "url": "https://www.capitalone.com/credit-cards/bass-pro-shops",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 17,
+   "unreadable": 3,
+   "versions": [
+    {
+     "from": "2019-06-05",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 14,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20190605011440/https://www.capitalone.com/credit-cards/bass-pro-shops",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/bass-pro-shops"
+    }
+   ]
+  },
+  "capitalone-bjs-wholesale-club": {
+   "url": "https://www.capitalone.com/credit-cards/bjs-wholesale-club",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009052714",
+   "copies": 15,
+   "unreadable": 8,
+   "versions": [
+    {
+     "from": "2024-04-01",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 7,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20240401101536/https://www.capitalone.com/credit-cards/bjs-wholesale-club",
+     "lastArchive": "https://web.archive.org/web/20261009052714/https://www.capitalone.com/credit-cards/bjs-wholesale-club"
+    }
+   ]
+  },
+  "chase-balance-transfer-slate": {
+   "url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105401",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 5,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20200114182439/https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+     "lastArchive": "https://web.archive.org/web/20261027105401/https://creditcards.chase.com/balance-transfer-credit-cards/slate"
+    }
+   ]
+  },
+  "chase-cash-back-doordash": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022120229",
+   "copies": 14,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-03-06",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 14,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20230306062945/https://creditcards.chase.com/cash-back-credit-cards/doordash",
+     "lastArchive": "https://web.archive.org/web/20261022120229/https://creditcards.chase.com/cash-back-credit-cards/doordash"
+    }
+   ]
+  },
+  "chase-cash-back-instacart": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105401",
+   "copies": 17,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-07-30",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 17,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20220730133259/https://creditcards.chase.com/cash-back-credit-cards/instacart",
+     "lastArchive": "https://web.archive.org/web/20261027105401/https://creditcards.chase.com/cash-back-credit-cards/instacart"
+    }
+   ]
+  },
+  "chase-freedom-rise": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009213645",
+   "copies": 15,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-06-19",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 15,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20230619125424/https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+     "lastArchive": "https://web.archive.org/web/20261009213645/https://creditcards.chase.com/cash-back-credit-cards/freedom/rise"
+    }
+   ]
+  },
+  "chase-marriott-bonvoy-boundless": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+   "checked": "2026-12-22",
+   "lastCapture": "20261018222224",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-18",
+     "fee": 95,
+     "copies": 26,
+     "textChanges": 24,
+     "archive": "https://web.archive.org/web/20200114200452/https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+     "lastArchive": "https://web.archive.org/web/20261018222224/https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
+    }
+   ]
+  },
+  "chase-marriott-bonvoy-bountiful": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105403",
+   "copies": 17,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "to": "2026-10-27",
+     "fee": 250,
+     "copies": 17,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20220923023824/https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+     "lastArchive": "https://web.archive.org/web/20261027105403/https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful"
+    }
+   ]
+  },
+  "chase-marriott-bonvoy-bold": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019173839",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 27,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20200114200450/https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+     "lastArchive": "https://web.archive.org/web/20261019173839/https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold"
+    }
+   ]
+  },
+  "chase-ihg-rewards-club-premier-select": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004022344",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-10-04",
+     "to": "2026-10-04",
+     "fee": 350,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261004022344/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+     "lastArchive": "https://web.archive.org/web/20261004022344/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
+    }
+   ]
+  },
+  "chase-ihg-rewards-club-premier": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011105034",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-25",
+     "to": "2020-07-06",
+     "fee": 89,
+     "copies": 3,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20200125033334/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+     "lastArchive": "https://web.archive.org/web/20200706023609/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+    },
+    {
+     "from": "2020-10-10",
+     "to": "2021-10-15",
+     "fee": 0,
+     "copies": 5,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20201010133322/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+     "lastArchive": "https://web.archive.org/web/20211015231211/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+    },
+    {
+     "from": "2022-05-02",
+     "to": "2026-10-11",
+     "fee": 99,
+     "copies": 17,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20220502052734/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+     "lastArchive": "https://web.archive.org/web/20261011105034/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+    }
+   ],
+   "outliers": 2
+  },
+  "chase-ihg-rewards-club-one-rewards": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004074554",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-10-04",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261004074554/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+     "lastArchive": "https://web.archive.org/web/20261004074554/https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards"
+    }
+   ]
+  },
+  "chase-travel-world-of-hyatt": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105403",
+   "copies": 32,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-09-28",
+     "to": "2026-10-27",
+     "fee": 95,
+     "copies": 32,
+     "textChanges": 29,
+     "archive": "https://web.archive.org/web/20180928154631/https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261027105403/https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+    }
+   ]
+  },
+  "chase-disney-inspire": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
+   "checked": "2026-12-22",
+   "lastCapture": "20261018222952",
+   "copies": 4,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-02-09",
+     "to": "2026-10-18",
+     "fee": 149,
+     "copies": 4,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260209103555/https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
+     "lastArchive": "https://web.archive.org/web/20261018222952/https://creditcards.chase.com/rewards-credit-cards/disney/inspire"
+    }
+   ]
+  },
+  "chase-disney-premier": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+   "checked": "2026-12-22",
+   "lastCapture": "20261018230818",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-18",
+     "fee": 49,
+     "copies": 27,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20200114200454/https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+     "lastArchive": "https://web.archive.org/web/20261018230818/https://creditcards.chase.com/rewards-credit-cards/disney/premier"
+    }
+   ]
+  },
+  "chase-disney-rewards": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105401",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 25,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20200114200456/https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
+     "lastArchive": "https://web.archive.org/web/20261027105401/https://creditcards.chase.com/rewards-credit-cards/disney/rewards"
+    }
+   ]
+  },
+  "chase-cash-back-amazon-prime-rewards": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004233939",
+   "copies": 17,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-07-13",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 17,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20220713180026/https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+     "lastArchive": "https://web.archive.org/web/20261004233939/https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards"
+    }
+   ]
+  },
+  "chase-cash-back-amazon-rewards": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015072131",
+   "copies": 29,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-04-28",
+     "to": "2026-10-15",
+     "fee": 0,
+     "copies": 29,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20190428065112/https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
+     "lastArchive": "https://web.archive.org/web/20261015072131/https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards"
+    }
+   ]
+  },
+  "chase-ink-unlimited": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015233646",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-15",
+     "fee": 0,
+     "copies": 27,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20200114200458/https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+     "lastArchive": "https://web.archive.org/web/20261015233646/https://creditcards.chase.com/business-credit-cards/ink/unlimited"
+    }
+   ]
+  },
+  "chase-ink-cash": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011183218",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 28,
+     "textChanges": 23,
+     "archive": "https://web.archive.org/web/20200114200500/https://creditcards.chase.com/business-credit-cards/ink/cash",
+     "lastArchive": "https://web.archive.org/web/20261011183218/https://creditcards.chase.com/business-credit-cards/ink/cash"
+    }
+   ]
+  },
+  "chase-ink-business-preferred": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022034317",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-22",
+     "fee": 95,
+     "copies": 28,
+     "textChanges": 24,
+     "archive": "https://web.archive.org/web/20200114200501/https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+     "lastArchive": "https://web.archive.org/web/20261022034317/https://creditcards.chase.com/business-credit-cards/ink/business-preferred"
+    }
+   ]
+  },
+  "chase-ink-premier": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013031615",
+   "copies": 17,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-10-07",
+     "to": "2026-10-13",
+     "fee": 195,
+     "copies": 17,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20221007200615/https://creditcards.chase.com/business-credit-cards/ink/premier",
+     "lastArchive": "https://web.archive.org/web/20261013031615/https://creditcards.chase.com/business-credit-cards/ink/premier"
+    }
+   ]
+  },
+  "chase-business-sapphire-reserve": {
+   "url": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013003811",
+   "copies": 7,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-06-26",
+     "to": "2026-10-13",
+     "fee": 795,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250626023412/https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+     "lastArchive": "https://web.archive.org/web/20261013003811/https://creditcards.chase.com/business-credit-cards/sapphire/reserve"
+    }
+   ]
+  },
+  "chase-world-of-hyatt-hyatt-business-card": {
+   "url": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261122183033",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-27",
+     "to": "2026-11-22",
+     "fee": 199,
+     "copies": 19,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20211027062923/https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+     "lastArchive": "https://web.archive.org/web/20261122183033/https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card"
+    }
+   ]
+  },
+  "citi-citi-diamond-preferred": {
+   "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074840",
+   "copies": 24,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2021-02-28",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20210228033508/https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011074840/https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card"
+    }
+   ]
+  },
+  "citi-citi-strata": {
+   "url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074837",
+   "copies": 6,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-07-29",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 6,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20250729190029/https://www.citi.com/credit-cards/citi-strata-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011074837/https://www.citi.com/credit-cards/citi-strata-credit-card"
+    }
+   ]
+  },
+  "citi-citi-simplicity": {
+   "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011014950",
+   "copies": 24,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2021-03-11",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 22,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20210311102155/https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011014950/https://www.citi.com/credit-cards/citi-simplicity-credit-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "citi-costco-anywhere-visa-card": {
+   "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011104320",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-07-31",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260731005755/https://www.citi.com/credit-cards/costco-anywhere-visa-card",
+     "lastArchive": "https://web.archive.org/web/20261011104320/https://www.citi.com/credit-cards/costco-anywhere-visa-card"
+    }
+   ]
+  },
+  "citi-citi-att-pointsplus": {
+   "url": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105409",
+   "copies": 17,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 15,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20221206074853/https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261027105409/https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "citi-costco-anywhere-visa-business-card": {
+   "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-business-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261107022710",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "to": "2026-11-07",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260804075004/https://www.citi.com/credit-cards/costco-anywhere-visa-business-card",
+     "lastArchive": "https://web.archive.org/web/20261107022710/https://www.citi.com/credit-cards/costco-anywhere-visa-business-card"
+    }
+   ]
+  },
+  "citi-citi-secured": {
+   "url": "https://www.citi.com/credit-cards/citi-secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013002357",
+   "copies": 23,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2021-03-14",
+     "to": "2026-10-13",
+     "fee": 0,
+     "copies": 22,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20210314104742/https://www.citi.com/credit-cards/citi-secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261013002357/https://www.citi.com/credit-cards/citi-secured-credit-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "citi-citi-macys": {
+   "url": "https://www.citi.com/credit-cards/citi-macys-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011103750",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-02-04",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20240204190647/https://www.citi.com/credit-cards/citi-macys-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011103750/https://www.citi.com/credit-cards/citi-macys-credit-card"
+    }
+   ]
+  },
+  "citi-citi-home-depot-consumer": {
+   "url": "https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013002357",
+   "copies": 13,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-12-19",
+     "to": "2026-10-13",
+     "fee": 0,
+     "copies": 13,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20231219115251/https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261013002357/https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card"
+    }
+   ]
+  },
+  "citi-citi-llbean": {
+   "url": "https://www.citi.com/credit-cards/citi-llbean-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011103746",
+   "copies": 9,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-16",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20240516212512/https://www.citi.com/credit-cards/citi-llbean-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011103746/https://www.citi.com/credit-cards/citi-llbean-credit-card"
+    }
+   ]
+  },
+  "citi-home-depot-pro-xtra": {
+   "url": "https://www.citi.com/credit-cards/home-depot-pro-xtra-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011103748",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-16",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20240516212530/https://www.citi.com/credit-cards/home-depot-pro-xtra-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011103748/https://www.citi.com/credit-cards/home-depot-pro-xtra-credit-card"
+    }
+   ]
+  },
+  "citizens-summit-reserve": {
+   "url": "https://www.citizensbank.com/credit-cards/summit-reserve.aspx",
+   "checked": "2026-12-22",
+   "lastCapture": "20261208165447",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-01-14",
+     "to": "2026-12-08",
+     "fee": 295,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260114112038/https://www.citizensbank.com/credit-cards/summit-reserve.aspx",
+     "lastArchive": "https://web.archive.org/web/20261208165447/https://www.citizensbank.com/credit-cards/summit-reserve.aspx"
+    }
+   ]
+  },
+  "citizens-summit": {
+   "url": "https://www.citizensbank.com/credit-cards/summit.aspx",
+   "checked": "2026-12-22",
+   "lastCapture": "20261208165502",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-01-14",
+     "to": "2026-12-08",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260114115238/https://www.citizensbank.com/credit-cards/summit.aspx",
+     "lastArchive": "https://web.archive.org/web/20261208165502/https://www.citizensbank.com/credit-cards/summit.aspx"
+    }
+   ]
+  },
+  "citizens-spring": {
+   "url": "https://www.citizensbank.com/credit-cards/spring.aspx",
+   "checked": "2026-12-22",
+   "lastCapture": "20261208165433",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-05-17",
+     "to": "2026-12-08",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260517054231/https://www.citizensbank.com/credit-cards/spring.aspx",
+     "lastArchive": "https://web.archive.org/web/20261208165433/https://www.citizensbank.com/credit-cards/spring.aspx"
+    }
+   ]
+  },
+  "citizens-amp": {
+   "url": "https://www.citizensbank.com/credit-cards/amp.aspx",
+   "checked": "2026-12-22",
+   "lastCapture": "20261208165418",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-01-13",
+     "to": "2026-12-08",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260113014001/https://www.citizensbank.com/credit-cards/amp.aspx",
+     "lastArchive": "https://web.archive.org/web/20261208165418/https://www.citizensbank.com/credit-cards/amp.aspx"
+    }
+   ]
+  },
+  "creditone-platinum-x5-visa": {
+   "url": "https://www.creditonebank.com/credit-cards/platinum-x5-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261021072019",
+   "copies": 18,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "to": "2026-10-21",
+     "fee": 95,
+     "copies": 18,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20220928193058/https://www.creditonebank.com/credit-cards/platinum-x5-visa",
+     "lastArchive": "https://web.archive.org/web/20261021072019/https://www.creditonebank.com/credit-cards/platinum-x5-visa"
+    }
+   ]
+  },
+  "creditone-omni-american-express": {
+   "url": "https://www.creditonebank.com/credit-cards/omni-american-express",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022131224",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-03-09",
+     "to": "2026-10-22",
+     "fee": null,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260309133735/https://www.creditonebank.com/credit-cards/omni-american-express",
+     "lastArchive": "https://web.archive.org/web/20261022131224/https://www.creditonebank.com/credit-cards/omni-american-express"
+    }
+   ]
+  },
+  "creditone-american-express-card": {
+   "url": "https://www.creditonebank.com/credit-cards/american-express-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022131027",
+   "copies": 18,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-09-24",
+     "to": "2026-10-22",
+     "fee": 39,
+     "copies": 18,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20220924224355/https://www.creditonebank.com/credit-cards/american-express-card",
+     "lastArchive": "https://web.archive.org/web/20261022131027/https://www.creditonebank.com/credit-cards/american-express-card"
+    }
+   ]
+  },
+  "creditone-platinum-visa-for-rebuilding-credit": {
+   "url": "https://www.creditonebank.com/credit-cards/platinum-visa-for-rebuilding-credit",
+   "checked": "2026-12-22",
+   "lastCapture": "20261031202851",
+   "copies": 17,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-09-24",
+     "to": "2026-10-31",
+     "fee": null,
+     "copies": 17,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20220924224355/https://www.creditonebank.com/credit-cards/platinum-visa-for-rebuilding-credit",
+     "lastArchive": "https://web.archive.org/web/20261031202851/https://www.creditonebank.com/credit-cards/platinum-visa-for-rebuilding-credit"
+    }
+   ]
+  },
+  "creditone-american-express-for-rebuilding-credit": {
+   "url": "https://www.creditonebank.com/credit-cards/american-express-for-rebuilding-credit",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022131151",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-05-09",
+     "to": "2026-10-22",
+     "fee": 75,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260509163058/https://www.creditonebank.com/credit-cards/american-express-for-rebuilding-credit",
+     "lastArchive": "https://web.archive.org/web/20261022131151/https://www.creditonebank.com/credit-cards/american-express-for-rebuilding-credit"
+    }
+   ]
+  },
+  "creditone-sunoco-rewards-plus-mastercard": {
+   "url": "https://www.creditonebank.com/credit-cards/sunoco-rewards-plus-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "creditone-wander-american-express": {
+   "url": "https://www.creditonebank.com/credit-cards/wander-american-express",
+   "checked": "2026-12-22",
+   "lastCapture": "20261124160333",
+   "copies": 9,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-07-06",
+     "to": "2026-11-24",
+     "fee": 95,
+     "copies": 9,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20240706002440/https://www.creditonebank.com/credit-cards/wander-american-express",
+     "lastArchive": "https://web.archive.org/web/20261124160333/https://www.creditonebank.com/credit-cards/wander-american-express"
+    }
+   ]
+  },
+  "creditone-platinum-no-fee": {
+   "url": "https://www.creditonebank.com/credit-cards/platinum-no-fee",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022131335",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-09-21",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20200921022655/https://www.creditonebank.com/credit-cards/platinum-no-fee",
+     "lastArchive": "https://web.archive.org/web/20261022131335/https://www.creditonebank.com/credit-cards/platinum-no-fee"
+    }
+   ]
+  },
+  "creditone-platinum-suite-visa": {
+   "url": "https://www.creditonebank.com/credit-cards/platinum-suite-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20260512220530",
+   "copies": 18,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2020-10-29",
+     "to": "2026-05-12",
+     "fee": 39,
+     "copies": 17,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20201029200445/https://www.creditonebank.com/credit-cards/platinum-suite-visa",
+     "lastArchive": "https://web.archive.org/web/20260512220530/https://www.creditonebank.com/credit-cards/platinum-suite-visa"
+    }
+   ]
+  },
+  "creditone-secured-card-visa": {
+   "url": "https://www.creditonebank.com/credit-cards/secured-card-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261124160217",
+   "copies": 15,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "to": "2026-11-24",
+     "fee": null,
+     "copies": 15,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20220928201806/https://www.creditonebank.com/credit-cards/secured-card-visa",
+     "lastArchive": "https://web.archive.org/web/20261124160217/https://www.creditonebank.com/credit-cards/secured-card-visa"
+    }
+   ]
+  },
+  "creditone-vegas-golden-knights-visa": {
+   "url": "https://www.creditonebank.com/credit-cards/vegas-golden-knights-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20260807223628",
+   "copies": 16,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "to": "2026-08-07",
+     "fee": null,
+     "copies": 16,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20220928200558/https://www.creditonebank.com/credit-cards/vegas-golden-knights-visa",
+     "lastArchive": "https://web.archive.org/web/20260807223628/https://www.creditonebank.com/credit-cards/vegas-golden-knights-visa"
+    }
+   ]
+  },
+  "discover-cash-back-it-card": {
+   "url": "https://www.discover.com/credit-cards/cash-back/it-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001004005",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-06-05",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260605051034/https://www.discover.com/credit-cards/cash-back/it-card",
+     "lastArchive": "https://web.archive.org/web/20261001004005/https://www.discover.com/credit-cards/cash-back/it-card"
+    }
+   ]
+  },
+  "discover-student-it-card": {
+   "url": "https://www.discover.com/credit-cards/student-credit-card/it-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001004005",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-06-05",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260605051034/https://www.discover.com/credit-cards/student-credit-card/it-card",
+     "lastArchive": "https://web.archive.org/web/20261001004005/https://www.discover.com/credit-cards/student-credit-card/it-card"
+    }
+   ]
+  },
+  "discover-student-chrome-card": {
+   "url": "https://www.discover.com/credit-cards/student-credit-card/chrome-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001004006",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-06-05",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260605051034/https://www.discover.com/credit-cards/student-credit-card/chrome-card",
+     "lastArchive": "https://web.archive.org/web/20261001004006/https://www.discover.com/credit-cards/student-credit-card/chrome-card"
+    }
+   ]
+  },
+  "discover-cash-back-chrome": {
+   "url": "https://www.discover.com/credit-cards/cash-back/chrome",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001004006",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-06-05",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260605051034/https://www.discover.com/credit-cards/cash-back/chrome",
+     "lastArchive": "https://web.archive.org/web/20261001004006/https://www.discover.com/credit-cards/cash-back/chrome"
+    }
+   ]
+  },
+  "discover-cash-back-nhl-card": {
+   "url": "https://www.discover.com/credit-cards/cash-back/nhl-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009073257",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-06-05",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260605051034/https://www.discover.com/credit-cards/cash-back/nhl-card",
+     "lastArchive": "https://web.archive.org/web/20261009073257/https://www.discover.com/credit-cards/cash-back/nhl-card"
+    }
+   ]
+  },
+  "fifththird-fifth-third-cash-back": {
+   "url": "https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/fifth-third-cash-back.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261110213325",
+   "copies": 23,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2021-02-26",
+     "to": "2026-11-10",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20210226104159/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/fifth-third-cash-back.html",
+     "lastArchive": "https://web.archive.org/web/20261110213325/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/fifth-third-cash-back.html"
+    }
+   ]
+  },
+  "fifththird-truly-simple": {
+   "url": "https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/truly-simple.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20230304143028",
+   "copies": 12,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2019-08-19",
+     "to": "2022-10-07",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20190819032344/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/truly-simple.html",
+     "lastArchive": "https://web.archive.org/web/20221007212445/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/truly-simple.html"
+    }
+   ]
+  },
+  "fifththird-fifth-third-preferred-cash-back": {
+   "url": "https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/fifth-third-preferred-cash-back.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261110213325",
+   "copies": 21,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2020-12-04",
+     "to": "2026-11-10",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20201204143452/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/fifth-third-preferred-cash-back.html",
+     "lastArchive": "https://web.archive.org/web/20261110213325/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/fifth-third-preferred-cash-back.html"
+    }
+   ]
+  },
+  "fifththird-secured-card": {
+   "url": "https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/secured-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261110213325",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-08-19",
+     "to": "2026-11-10",
+     "fee": 24,
+     "copies": 25,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20190819034842/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/secured-card.html",
+     "lastArchive": "https://web.archive.org/web/20261110213325/https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/secured-card.html"
+    }
+   ]
+  },
+  "fnbo-evergreen": {
+   "url": "https://www.fnbo.com/small-business/credit-cards/evergreen",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022130038",
+   "copies": 16,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-06-13",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 16,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20210613044031/https://www.fnbo.com/small-business/credit-cards/evergreen",
+     "lastArchive": "https://web.archive.org/web/20261022130038/https://www.fnbo.com/small-business/credit-cards/evergreen"
+    }
+   ]
+  },
+  "fnbo-secured-business-edition": {
+   "url": "https://www.fnbo.com/small-business/credit-cards/secured-business-edition",
+   "checked": "2026-12-22",
+   "lastCapture": "20261029151637",
+   "copies": 17,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-07-06",
+     "to": "2026-10-29",
+     "fee": 39,
+     "copies": 17,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20220706073136/https://www.fnbo.com/small-business/credit-cards/secured-business-edition",
+     "lastArchive": "https://web.archive.org/web/20261029151637/https://www.fnbo.com/small-business/credit-cards/secured-business-edition"
+    }
+   ]
+  },
+  "golden1-member-cash-rewards-plus": {
+   "url": "https://www.golden1.com/credit-cards/member-cash-rewards-plus",
+   "checked": "2026-12-22",
+   "lastCapture": "20261002034831",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-11-20",
+     "to": "2026-10-02",
+     "fee": null,
+     "copies": 5,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20251120215846/https://www.golden1.com/credit-cards/member-cash-rewards-plus",
+     "lastArchive": "https://web.archive.org/web/20261002034831/https://www.golden1.com/credit-cards/member-cash-rewards-plus"
+    }
+   ]
+  },
+  "golden1-member-rate-advantage": {
+   "url": "https://www.golden1.com/credit-cards/member-rate-advantage",
+   "checked": "2026-12-22",
+   "lastCapture": "20261002034831",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-11-21",
+     "to": "2026-10-02",
+     "fee": null,
+     "copies": 5,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20251121115031/https://www.golden1.com/credit-cards/member-rate-advantage",
+     "lastArchive": "https://web.archive.org/web/20261002034831/https://www.golden1.com/credit-cards/member-rate-advantage"
+    }
+   ]
+  },
+  "golden1-member-first": {
+   "url": "https://www.golden1.com/credit-cards/member-first",
+   "checked": "2026-12-22",
+   "lastCapture": "20261002034831",
+   "copies": 5,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2025-11-21",
+     "to": "2026-10-02",
+     "fee": null,
+     "copies": 4,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20251121025807/https://www.golden1.com/credit-cards/member-first",
+     "lastArchive": "https://web.archive.org/web/20261002034831/https://www.golden1.com/credit-cards/member-first"
+    }
+   ]
+  },
+  "huntington-cash-back-card": {
+   "url": "https://www.huntington.com/Personal/credit-card/cash-back-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261017021818",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-03-17",
+     "to": "2026-10-17",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20220317023208/https://www.huntington.com/Personal/credit-card/cash-back-card",
+     "lastArchive": "https://web.archive.org/web/20261017021818/https://www.huntington.com/Personal/credit-card/cash-back-card"
+    }
+   ]
+  },
+  "huntington-voice-rewards": {
+   "url": "https://www.huntington.com/Personal/credit-card/voice-rewards-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261017021818",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-03-17",
+     "to": "2026-10-17",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20220317023224/https://www.huntington.com/Personal/credit-card/voice-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261017021818/https://www.huntington.com/Personal/credit-card/voice-rewards-credit-card"
+    }
+   ]
+  },
+  "huntington-secured": {
+   "url": "https://www.huntington.com/Personal/credit-card/secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261017021818",
+   "copies": 12,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-01-28",
+     "to": "2026-10-17",
+     "fee": 0,
+     "copies": 12,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20240128045232/https://www.huntington.com/Personal/credit-card/secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261017021818/https://www.huntington.com/Personal/credit-card/secured-credit-card"
+    }
+   ]
+  },
+  "huntington-voice-low-rate": {
+   "url": "https://www.huntington.com/Personal/credit-card/voice-low-rate-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261017021818",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-03-17",
+     "to": "2026-10-17",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20220317023231/https://www.huntington.com/Personal/credit-card/voice-low-rate-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261017021818/https://www.huntington.com/Personal/credit-card/voice-low-rate-credit-card"
+    }
+   ]
+  },
+  "huntington-osu": {
+   "url": "https://www.huntington.com/Personal/credit-card/osu-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20260809170109",
+   "copies": 18,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-03-17",
+     "to": "2026-08-09",
+     "fee": 0,
+     "copies": 18,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20220317023247/https://www.huntington.com/Personal/credit-card/osu-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260809170109/https://www.huntington.com/Personal/credit-card/osu-credit-card"
+    }
+   ]
+  },
+  "keybank-key-secured": {
+   "url": "https://www.key.com/personal/credit-cards/key-secured-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20260512040927",
+   "copies": 12,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2022-06-25",
+     "to": "2026-05-12",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20220625191608/https://www.key.com/personal/credit-cards/key-secured-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20260512040927/https://www.key.com/personal/credit-cards/key-secured-credit-card.html"
+    }
+   ]
+  },
+  "keybank-keybank-latitude-mastercard": {
+   "url": "https://www.key.com/personal/credit-cards/keybank-latitude-mastercard.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20260809005251",
+   "copies": 12,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2022-06-25",
+     "to": "2026-08-09",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20220625191907/https://www.key.com/personal/credit-cards/keybank-latitude-mastercard.html",
+     "lastArchive": "https://web.archive.org/web/20260809005251/https://www.key.com/personal/credit-cards/keybank-latitude-mastercard.html"
+    }
+   ]
+  },
+  "keybank-key-cashback": {
+   "url": "https://www.key.com/personal/credit-cards/key-cashback-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20260529041545",
+   "copies": 9,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2022-06-25",
+     "to": "2026-05-29",
+     "fee": 0,
+     "copies": 8,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20220625193903/https://www.key.com/personal/credit-cards/key-cashback-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20260529041545/https://www.key.com/personal/credit-cards/key-cashback-credit-card.html"
+    }
+   ]
+  },
+  "mtb-signature-card": {
+   "url": "https://www3.mtb.com/personal/credit-cards/signature-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261104151835",
+   "copies": 5,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "to": "2026-07-21",
+     "fee": 0,
+     "copies": 4,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20250910233614/https://www3.mtb.com/personal/credit-cards/signature-card",
+     "lastArchive": "https://web.archive.org/web/20260721222334/https://www3.mtb.com/personal/credit-cards/signature-card"
+    }
+   ]
+  },
+  "mtb-card-with-rewards": {
+   "url": "https://www3.mtb.com/personal/credit-cards/card-with-rewards",
+   "checked": "2026-12-22",
+   "lastCapture": "20261104151842",
+   "copies": 5,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2026-11-04",
+     "to": "2026-11-04",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261104151842/https://www3.mtb.com/personal/credit-cards/card-with-rewards",
+     "lastArchive": "https://web.archive.org/web/20261104151842/https://www3.mtb.com/personal/credit-cards/card-with-rewards"
+    }
+   ]
+  },
+  "mtb-visa": {
+   "url": "https://www3.mtb.com/personal/credit-cards/visa-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261028034511",
+   "copies": 7,
+   "unreadable": 7,
+   "versions": []
+  },
+  "mtb-secured-card": {
+   "url": "https://www3.mtb.com/personal/credit-cards/secured-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019070453",
+   "copies": 6,
+   "unreadable": 6,
+   "versions": []
+  },
+  "navyfederal-cash-rewards": {
+   "url": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261104160842",
+   "copies": 24,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-01-25",
+     "to": "2026-11-04",
+     "fee": 0,
+     "copies": 24,
+     "textChanges": 23,
+     "archive": "https://web.archive.org/web/20210125052214/https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
+     "lastArchive": "https://web.archive.org/web/20261104160842/https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html"
+    }
+   ]
+  },
+  "navyfederal-cash-rewards-secured": {
+   "url": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards-secured.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261023114638",
+   "copies": 8,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-02-01",
+     "to": "2026-10-23",
+     "fee": 0,
+     "copies": 8,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20250201195646/https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards-secured.html",
+     "lastArchive": "https://web.archive.org/web/20261023114638/https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards-secured.html"
+    }
+   ]
+  },
+  "navyfederal-more-rewards": {
+   "url": "https://www.navyfederal.org/loans-cards/credit-cards/more-rewards.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261018212003",
+   "copies": 23,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-01-24",
+     "to": "2026-10-18",
+     "fee": 0,
+     "copies": 23,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20210124095510/https://www.navyfederal.org/loans-cards/credit-cards/more-rewards.html",
+     "lastArchive": "https://web.archive.org/web/20261018212003/https://www.navyfederal.org/loans-cards/credit-cards/more-rewards.html"
+    }
+   ]
+  },
+  "navyfederal-flagship-premier-visa-signature": {
+   "url": "https://www.navyfederal.org/loans-cards/credit-cards/flagship-premier-visa-signature.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015074349",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-09-10",
+     "to": "2026-10-15",
+     "fee": 95,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260910150007/https://www.navyfederal.org/loans-cards/credit-cards/flagship-premier-visa-signature.html",
+     "lastArchive": "https://web.archive.org/web/20261015074349/https://www.navyfederal.org/loans-cards/credit-cards/flagship-premier-visa-signature.html"
+    }
+   ]
+  },
+  "navyfederal-go-rewards": {
+   "url": "https://www.navyfederal.org/loans-cards/credit-cards/go-rewards.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171758",
+   "copies": 24,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-01-24",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 24,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20210124095349/https://www.navyfederal.org/loans-cards/credit-cards/go-rewards.html",
+     "lastArchive": "https://web.archive.org/web/20261009171758/https://www.navyfederal.org/loans-cards/credit-cards/go-rewards.html"
+    }
+   ]
+  },
+  "navyfederal-platinum": {
+   "url": "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261110213331",
+   "copies": 24,
+   "unreadable": 7,
+   "versions": [
+    {
+     "from": "2021-01-17",
+     "to": "2026-01-29",
+     "fee": 0,
+     "copies": 17,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20210117192906/https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
+     "lastArchive": "https://web.archive.org/web/20260129085150/https://www.navyfederal.org/loans-cards/credit-cards/platinum.html"
+    }
+   ]
+  },
+  "penfed-power-cash-rewards-visa": {
+   "url": "https://www.penfed.org/credit-cards/power-cash-rewards-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019032437",
+   "copies": 22,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-05-13",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 22,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20210513155455/https://www.penfed.org/credit-cards/power-cash-rewards-visa",
+     "lastArchive": "https://web.archive.org/web/20261019032437/https://www.penfed.org/credit-cards/power-cash-rewards-visa"
+    }
+   ]
+  },
+  "penfed-defender-rewards-visa": {
+   "url": "https://www.penfed.org/credit-cards/defender-rewards-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261008113108",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-10-08",
+     "to": "2026-10-08",
+     "fee": 0,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261008113108/https://www.penfed.org/credit-cards/defender-rewards-visa",
+     "lastArchive": "https://web.archive.org/web/20261008113108/https://www.penfed.org/credit-cards/defender-rewards-visa"
+    }
+   ]
+  },
+  "penfed-gold-visa": {
+   "url": "https://www.penfed.org/credit-cards/gold-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261005093818",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-05-13",
+     "to": "2026-10-05",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20210513151600/https://www.penfed.org/credit-cards/gold-visa",
+     "lastArchive": "https://web.archive.org/web/20261005093818/https://www.penfed.org/credit-cards/gold-visa"
+    }
+   ]
+  },
+  "penfed-platinum-rewards-visa": {
+   "url": "https://www.penfed.org/credit-cards/platinum-rewards-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004034451",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-04-11",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20210411011101/https://www.penfed.org/credit-cards/platinum-rewards-visa",
+     "lastArchive": "https://web.archive.org/web/20261004034451/https://www.penfed.org/credit-cards/platinum-rewards-visa"
+    }
+   ]
+  },
+  "penfed-pathfinder-rewards-visa": {
+   "url": "https://www.penfed.org/credit-cards/pathfinder-rewards-visa",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004034449",
+   "copies": 22,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-05-04",
+     "to": "2026-10-04",
+     "fee": 95,
+     "copies": 22,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20210504141724/https://www.penfed.org/credit-cards/pathfinder-rewards-visa",
+     "lastArchive": "https://web.archive.org/web/20261004034449/https://www.penfed.org/credit-cards/pathfinder-rewards-visa"
+    }
+   ]
+  },
+  "pnc-pnc-cash-rewards-visa": {
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261110213333",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-07-13",
+     "to": "2026-11-10",
+     "fee": 0,
+     "copies": 27,
+     "textChanges": 25,
+     "archive": "https://web.archive.org/web/20190713174811/https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261110213333/https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html"
+    }
+   ]
+  },
+  "pnc-pnc-cash-unlimited-visa": {
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004050625",
+   "copies": 12,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-11-28",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 12,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20231128235617/https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261004050625/https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited-visa-credit-card.html"
+    }
+   ]
+  },
+  "pnc-pnc-secured": {
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-secured-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20260412162128",
+   "copies": 4,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-09-25",
+     "to": "2026-04-12",
+     "fee": 0,
+     "copies": 4,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20250925053431/https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-secured-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20260412162128/https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-secured-credit-card.html"
+    }
+   ]
+  },
+  "regions-prestige": {
+   "url": "https://www.regions.com/personal-banking/credit-cards/prestige-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014083833",
+   "copies": 26,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2019-08-24",
+     "to": "2026-10-14",
+     "fee": 0,
+     "copies": 24,
+     "textChanges": 19,
+     "archive": "https://web.archive.org/web/20190824092458/https://www.regions.com/personal-banking/credit-cards/prestige-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261014083833/https://www.regions.com/personal-banking/credit-cards/prestige-credit-card"
+    }
+   ]
+  },
+  "regions-cash-rewards": {
+   "url": "https://www.regions.com/personal-banking/credit-cards/cash-rewards-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014083833",
+   "copies": 19,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2022-01-18",
+     "to": "2026-10-14",
+     "fee": 0,
+     "copies": 17,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20220118231540/https://www.regions.com/personal-banking/credit-cards/cash-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261014083833/https://www.regions.com/personal-banking/credit-cards/cash-rewards-credit-card"
+    }
+   ]
+  },
+  "regions-life": {
+   "url": "https://www.regions.com/personal-banking/credit-cards/life-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014083832",
+   "copies": 26,
+   "unreadable": 6,
+   "versions": [
+    {
+     "from": "2019-08-24",
+     "to": "2026-10-14",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20190824085236/https://www.regions.com/personal-banking/credit-cards/life-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261014083832/https://www.regions.com/personal-banking/credit-cards/life-credit-card"
+    }
+   ]
+  },
+  "regions-explore": {
+   "url": "https://www.regions.com/personal-banking/credit-cards/explore-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261014083832",
+   "copies": 19,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2022-01-18",
+     "to": "2026-10-14",
+     "fee": 29,
+     "copies": 17,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20220118224737/https://www.regions.com/personal-banking/credit-cards/explore-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261014083832/https://www.regions.com/personal-banking/credit-cards/explore-credit-card"
+    }
+   ]
+  },
+  "synchronymc-home-synchrony-home": {
+   "url": "https://www.synchrony.com/financing/home/synchrony-home-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20260716014235",
+   "copies": 3,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-02-07",
+     "to": "2026-07-16",
+     "fee": 0,
+     "copies": 3,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260207010538/https://www.synchrony.com/financing/home/synchrony-home-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260716014235/https://www.synchrony.com/financing/home/synchrony-home-credit-card"
+    }
+   ]
+  },
+  "synchronymc-car-care-cardholder": {
+   "url": "https://www.synchrony.com/financing/car-care/cardholder",
+   "checked": "2026-12-22",
+   "lastCapture": "20261105133241",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-10-21",
+     "to": "2026-11-05",
+     "fee": 0,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20231021132641/https://www.synchrony.com/financing/car-care/cardholder",
+     "lastArchive": "https://web.archive.org/web/20261105133241/https://www.synchrony.com/financing/car-care/cardholder"
+    }
+   ]
+  },
+  "synchronymc-luxury-cardholder": {
+   "url": "https://www.synchrony.com/financing/luxury/cardholder",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019175429",
+   "copies": 8,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-10-21",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 8,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20231021132607/https://www.synchrony.com/financing/luxury/cardholder",
+     "lastArchive": "https://web.archive.org/web/20261019175429/https://www.synchrony.com/financing/luxury/cardholder"
+    }
+   ]
+  },
+  "td-cash-card": {
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/cash-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004170851",
+   "copies": 32,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-10-13",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 32,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20181013201101/https://www.td.com/us/en/personal-banking/credit-cards/cash-card",
+     "lastArchive": "https://web.archive.org/web/20261004170851/https://www.td.com/us/en/personal-banking/credit-cards/cash-card"
+    }
+   ]
+  },
+  "td-double-up": {
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/double-up",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022123729",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-03-23",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20210323011321/https://www.td.com/us/en/personal-banking/credit-cards/double-up",
+     "lastArchive": "https://web.archive.org/web/20261022123729/https://www.td.com/us/en/personal-banking/credit-cards/double-up"
+    }
+   ]
+  },
+  "td-secured": {
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/secured-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261102175107",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-12-13",
+     "to": "2026-11-02",
+     "fee": 29,
+     "copies": 26,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20181213223901/https://www.td.com/us/en/personal-banking/credit-cards/secured-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261102175107/https://www.td.com/us/en/personal-banking/credit-cards/secured-credit-card"
+    }
+   ]
+  },
+  "td-business-solutions": {
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/business-solutions-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019073116",
+   "copies": 29,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-11-02",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 29,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20181102004847/https://www.td.com/us/en/personal-banking/credit-cards/business-solutions-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261019073116/https://www.td.com/us/en/personal-banking/credit-cards/business-solutions-credit-card"
+    }
+   ]
+  },
+  "td-first-class-card": {
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/first-class-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013124618",
+   "copies": 31,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-11-02",
+     "to": "2026-10-13",
+     "fee": 89,
+     "copies": 31,
+     "textChanges": 11,
+     "archive": "https://web.archive.org/web/20181102004854/https://www.td.com/us/en/personal-banking/credit-cards/first-class-card",
+     "lastArchive": "https://web.archive.org/web/20261013124618/https://www.td.com/us/en/personal-banking/credit-cards/first-class-card"
+    }
+   ]
+  },
+  "truist-enjoy-cash": {
+   "url": "https://www.truist.com/credit-cards/enjoy-cash",
+   "checked": "2026-12-22",
+   "lastCapture": "20260708022622",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2026-07-08",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20211012145639/https://www.truist.com/credit-cards/enjoy-cash",
+     "lastArchive": "https://web.archive.org/web/20260708022622/https://www.truist.com/credit-cards/enjoy-cash"
+    }
+   ]
+  },
+  "truist-enjoy-travel": {
+   "url": "https://www.truist.com/credit-cards/enjoy-travel",
+   "checked": "2026-12-22",
+   "lastCapture": "20260708022548",
+   "copies": 20,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2026-07-08",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20211012145640/https://www.truist.com/credit-cards/enjoy-travel",
+     "lastArchive": "https://web.archive.org/web/20260708022548/https://www.truist.com/credit-cards/enjoy-travel"
+    }
+   ]
+  },
+  "truist-future": {
+   "url": "https://www.truist.com/credit-cards/future",
+   "checked": "2026-12-22",
+   "lastCapture": "20260618134030",
+   "copies": 19,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2026-06-18",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20211012145642/https://www.truist.com/credit-cards/future",
+     "lastArchive": "https://web.archive.org/web/20260618134030/https://www.truist.com/credit-cards/future"
+    }
+   ]
+  },
+  "truist-enjoy-beyond": {
+   "url": "https://www.truist.com/credit-cards/enjoy-beyond",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022124525",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2024-07-15",
+     "fee": 195,
+     "copies": 12,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20211012145643/https://www.truist.com/credit-cards/enjoy-beyond",
+     "lastArchive": "https://web.archive.org/web/20240715143312/https://www.truist.com/credit-cards/enjoy-beyond"
+    },
+    {
+     "from": "2024-10-05",
+     "to": "2026-10-22",
+     "fee": 95,
+     "copies": 9,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20241005164512/https://www.truist.com/credit-cards/enjoy-beyond",
+     "lastArchive": "https://web.archive.org/web/20261022124525/https://www.truist.com/credit-cards/enjoy-beyond"
+    }
+   ]
+  },
+  "truist-enjoy-cash-secured": {
+   "url": "https://www.truist.com/credit-cards/enjoy-cash-secured",
+   "checked": "2026-12-22",
+   "lastCapture": "20261012124615",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2024-07-15",
+     "fee": 19,
+     "copies": 12,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20211012145645/https://www.truist.com/credit-cards/enjoy-cash-secured",
+     "lastArchive": "https://web.archive.org/web/20240715143313/https://www.truist.com/credit-cards/enjoy-cash-secured"
+    },
+    {
+     "from": "2024-11-11",
+     "to": "2026-10-12",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20241111192001/https://www.truist.com/credit-cards/enjoy-cash-secured",
+     "lastArchive": "https://web.archive.org/web/20261012124615/https://www.truist.com/credit-cards/enjoy-cash-secured"
+    }
+   ]
+  },
+  "usbank-shield-visa": {
+   "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171758",
+   "copies": 8,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-03-17",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 8,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20250317214117/https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261009171758/https://www.usbank.com/credit-cards/shield-visa-credit-card.html"
+    }
+   ]
+  },
+  "usbank-bank-smartly-visa-signature": {
+   "url": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261003055730",
+   "copies": 10,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "to": "2026-10-03",
+     "fee": 0,
+     "copies": 10,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20240903205050/https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261003055730/https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html"
+    }
+   ]
+  },
+  "usbank-altitude-go-visa-signature": {
+   "url": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171758",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-06-13",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 27,
+     "textChanges": 21,
+     "archive": "https://web.archive.org/web/20200613051315/https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261009171758/https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html"
+    }
+   ]
+  },
+  "usbank-altitude-go-secured-visa": {
+   "url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261024000252",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2026-10-24",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 15,
+     "archive": "https://web.archive.org/web/20211012170543/https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261024000252/https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html"
+    }
+   ]
+  },
+  "usbank-cash-plus-secured-visa": {
+   "url": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261024000252",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-10-12",
+     "to": "2026-10-24",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20211012170539/https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261024000252/https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html"
+    }
+   ]
+  },
+  "usbank-secured-visa": {
+   "url": "https://www.usbank.com/credit-cards/secured-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105412",
+   "copies": 30,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-05-02",
+     "to": "2024-07-18",
+     "fee": 29,
+     "copies": 21,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20190502021130/https://www.usbank.com/credit-cards/secured-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20240718042021/https://www.usbank.com/credit-cards/secured-visa-credit-card.html"
+    },
+    {
+     "from": "2024-10-02",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20241002163856/https://www.usbank.com/credit-cards/secured-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261027105412/https://www.usbank.com/credit-cards/secured-visa-credit-card.html"
+    }
+   ]
+  },
+  "usbank-business-business-essentials-plus": {
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-essentials-plus-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261110190532",
+   "copies": 1,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-11-10",
+     "to": "2026-11-10",
+     "fee": 295,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20261110190532/https://www.usbank.com/business-banking/business-credit-cards/business-essentials-plus-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261110190532/https://www.usbank.com/business-banking/business-credit-cards/business-essentials-plus-credit-card.html"
+    }
+   ]
+  },
+  "usbank-business-business-shield": {
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-shield-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171758",
+   "copies": 4,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-02-05",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 4,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20260205013857/https://www.usbank.com/business-banking/business-credit-cards/business-shield-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261009171758/https://www.usbank.com/business-banking/business-credit-cards/business-shield-credit-card.html"
+    }
+   ]
+  },
+  "usbank-business-business-essentials": {
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-essentials-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261015215052",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-09-29",
+     "to": "2026-10-15",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260929164729/https://www.usbank.com/business-banking/business-credit-cards/business-essentials-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261015215052/https://www.usbank.com/business-banking/business-credit-cards/business-essentials-credit-card.html"
+    }
+   ]
+  },
+  "usbank-business-business-triple-cash-back": {
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171758",
+   "copies": 16,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2023-02-26",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 16,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20230226221740/https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261009171758/https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html"
+    }
+   ]
+  },
+  "usbank-business-business-altitude-connect": {
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171757",
+   "copies": 8,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-02-19",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 8,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20250219080834/https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261009171757/https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html"
+    }
+   ]
+  },
+  "wellsfargo-reflect-visa": {
+   "url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "wellsfargo-business-signify-business-cash": {
+   "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "wellsfargo-autograph-journey-visa": {
+   "url": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "wellsfargo-one-key": {
+   "url": "https://creditcards.wellsfargo.com/one-key-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "partner-apple-card": {
+   "url": "https://www.apple.com/apple-card/",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001000647",
+   "copies": 32,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2020-01-03",
+     "to": "2026-10-01",
+     "fee": null,
+     "copies": 28,
+     "textChanges": 26,
+     "archive": "https://web.archive.org/web/20200103191359/https://www.apple.com/apple-card/",
+     "lastArchive": "https://web.archive.org/web/20261001000647/https://www.apple.com/apple-card/"
+    }
+   ]
+  },
+  "partner-fidelity-rewards-visa-signature-card": {
+   "url": "https://www.fidelity.com/cash-management/visa-signature-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20230404221325",
+   "copies": 20,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2018-03-26",
+     "to": "2023-04-04",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20180326192754/https://www.fidelity.com/cash-management/visa-signature-card",
+     "lastArchive": "https://web.archive.org/web/20230404221325/https://www.fidelity.com/cash-management/visa-signature-card"
+    }
+   ]
+  },
+  "partner-paypal-cashback-mastercard": {
+   "url": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001005432",
+   "copies": 19,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2022-06-12",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 15,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20220612005551/https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261001005432/https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard"
+    }
+   ]
+  },
+  "partner-venmo-credit-card": {
+   "url": "https://venmo.com/about/creditcard/",
+   "checked": "2026-12-22",
+   "lastCapture": "20261001021235",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-10-05",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 25,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20201005170426/https://venmo.com/about/creditcard/",
+     "lastArchive": "https://web.archive.org/web/20261001021235/https://venmo.com/about/creditcard/"
+    }
+   ]
+  },
+  "partner-verizon-visa-card": {
+   "url": "https://www.verizon.com/solutions-and-services/verizon-visa-card/",
+   "checked": "2026-12-22",
+   "lastCapture": "20250106210655",
+   "copies": 20,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2020-06-25",
+     "to": "2025-01-06",
+     "fee": 0,
+     "copies": 19,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20200625012440/https://www.verizon.com/solutions-and-services/verizon-visa-card/",
+     "lastArchive": "https://web.archive.org/web/20250106210655/https://www.verizon.com/solutions-and-services/verizon-visa-card/"
+    }
+   ]
+  },
+  "partner-target-circle-card": {
+   "url": "https://www.target.com/circlecard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004225134",
+   "copies": 12,
+   "unreadable": 2,
+   "versions": [
+    {
+     "from": "2024-07-01",
+     "to": "2026-10-04",
+     "fee": null,
+     "copies": 10,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20240701141454/https://www.target.com/circlecard",
+     "lastArchive": "https://web.archive.org/web/20261004225134/https://www.target.com/circlecard"
+    }
+   ]
+  },
+  "partner-gemini-credit-card": {
+   "url": "https://www.gemini.com/credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004145143",
+   "copies": 21,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2021-09-20",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20210920135320/https://www.gemini.com/credit-card",
+     "lastArchive": "https://web.archive.org/web/20261004145143/https://www.gemini.com/credit-card"
+    }
+   ]
+  },
+  "partner-state-farm-premier-cash-rewards-visa-signature": {
+   "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261028162706",
+   "copies": 20,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-04-21",
+     "to": "2026-10-28",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20210421014350/https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261028162706/https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html"
+    }
+   ]
+  },
+  "partner-state-farm-good-neighbor-visa": {
+   "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261028162706",
+   "copies": 20,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-04-21",
+     "to": "2026-10-28",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20210421014359/https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261028162706/https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html"
+    }
+   ]
+  },
+  "partner-discover-it-secured-credit-card": {
+   "url": "https://www.discover.com/credit-cards/secured-credit-card/",
+   "checked": "2026-12-22",
+   "lastCapture": "20261003001402",
+   "copies": 10,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-07-19",
+     "to": "2026-10-03",
+     "fee": 0,
+     "copies": 10,
+     "textChanges": 9,
+     "archive": "https://web.archive.org/web/20240719140549/https://www.discover.com/credit-cards/secured-credit-card/",
+     "lastArchive": "https://web.archive.org/web/20261003001402/https://www.discover.com/credit-cards/secured-credit-card/"
+    }
+   ]
+  },
+  "partner-onepay-cashrewards-card": {
+   "url": "https://www.onepay.com/credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261022194054",
+   "copies": 6,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2026-07-16",
+     "to": "2026-10-22",
+     "fee": null,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260716082640/https://www.onepay.com/credit-card",
+     "lastArchive": "https://web.archive.org/web/20261022194054/https://www.onepay.com/credit-card"
+    }
+   ]
+  },
+  "partner-robinhood-gold-card": {
+   "url": "https://robinhood.com/creditcard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261002072347",
+   "copies": 12,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-03-27",
+     "to": "2026-10-02",
+     "fee": 0,
+     "copies": 12,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20240327010326/https://robinhood.com/creditcard",
+     "lastArchive": "https://web.archive.org/web/20261002072347/https://robinhood.com/creditcard"
+    }
+   ]
+  },
+  "partner-amtrak-guest-rewards-preferred-mastercard": {
+   "url": "https://www.amtrak.com/guestrewards/apply",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20261013093040",
+   "copies": 15,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-10-30",
+     "to": "2026-10-13",
+     "fee": null,
+     "copies": 15,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20221030010142/https://www.amtrak.com/guestrewards/apply",
+     "lastArchive": "https://web.archive.org/web/20261013093040/https://www.amtrak.com/guestrewards/apply"
+    }
+   ]
+  },
+  "partner-amtrak-guest-rewards-mastercard": {
+   "url": "https://www.amtrak.com/guestrewards/apply",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20261013093040",
+   "copies": 15,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-10-30",
+     "to": "2026-10-13",
+     "fee": null,
+     "copies": 15,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20221030010142/https://www.amtrak.com/guestrewards/apply",
+     "lastArchive": "https://web.archive.org/web/20261013093040/https://www.amtrak.com/guestrewards/apply"
+    }
+   ]
   }
  },
  "about": "Each card page's history from the Internet Archive. versions: runs of archived copies (about one a quarter) that stated the same annual fee, with the dates of the first and last copy, the fee (null if none was found), how many times the benefit wording changed within the run (textChanges: rewording, new dates and welcome offers count too), and links to the first and last archived copy. unreadable: copies that held no terms, usually pages built by scripts. outliers: lone copies whose fee matched neither neighbour (usually another card's fee on the page); their fee is ignored.",

@@ -62,7 +62,18 @@ async function wayback(url, attempt = 0) {
 
 // The annual fee a page states. "$0 intro annual fee for the first year, then $95" is $95; "$795 annual fee;
 // $195 for each authorized user" is $795. Menu links like "No Annual Fee Opens ... page" don't count.
-function feeOf(text) {
+// Words that name the issuer's other cards and not this one ("flagship" on a Navy Federal cashRewards page).
+// Used only right after "annual fee for": generic words ("priority", "unlimited") are common in page text.
+function otherWords(k) {
+  const own = new Set(nameWords(k.name));
+  const out = new Set();
+  for (const o of catalog) if (o.issuer === k.issuer && o.id !== k.id) for (const w of nameWords(o.name)) if (!own.has(w) && w.length > 3) out.add(w);
+  return { own: [...own], others: [...out] };
+}
+
+function feeOf(text, k) {
+  const names = k ? otherWords(k) : { own: [], others: [] };
+  const has = (s, words) => words.some((w) => new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, '\\function feeOf(text) {')}\\b`, 'i').test(s));
   const t = text.replace(/\s+/g, ' ');
   const then = t.match(/annual fee[^.$]{0,60}first year,? then \$(\d[\d,]*)/i) || t.match(/\$0 (?:intro(?:ductory)? )?annual fee[^.]{0,60}then \$(\d[\d,]*)/i);
   if (then) return +then[1].replace(/,/g, '');
@@ -73,6 +84,9 @@ function feeOf(text) {
   for (const m of t.matchAll(/\$(\d[\d,]*) annual fee|annual fee(?: is| of|:)? \$(\d[\d,]*)|annual fee for [^.$]{0,60}? is \$(\d[\d,]*)/gi)) {
     const around = t.slice(Math.max(0, m.index - 40), m.index) + m[0];
     if (/authorized|additional|employee|companion/i.test(around)) continue;
+    // "$49 annual fee for Visa Signature® Flagship Rewards": a fee said to be for another card.
+    const after = t.slice(m.index + m[0].length, m.index + m[0].length + 60);
+    if (/^\s*for\b/i.test(after) && has(after, names.others) && !has(after, names.own)) continue;
     first = { at: m.index, fee: +(m[1] || m[2] || m[3]).replace(/,/g, '') };
     break;
   }
@@ -93,7 +107,7 @@ function feeOf(text) {
       // Re-read the fee from copies cached on this machine (sources/wayback), so a better fee reader applies to old copies.
       if (!card.sharedPage) for (const c of caps[id]) {
         const file = path.join(root, 'sources', 'wayback', id, `${c.ts}.html`);
-        if (c.readable && fs.existsSync(file)) c.fee = feeOf(toText(fs.readFileSync(file, 'utf8')));
+        if (c.readable && fs.existsSync(file)) c.fee = feeOf(toText(fs.readFileSync(file, 'utf8')), catalog.find((x) => x.id === id));
       }
       const { versions, outliers } = buildVersions(caps[id], card.url);
       delete card.outliers;
@@ -153,7 +167,7 @@ function feeOf(text) {
       const benefits = benefitText(text);
       // Copies of pages that build their content with scripts often hold no terms; they can't be compared.
       const readable = named && benefits.length >= 80;
-      captures.push({ ts, readable, hash: readable ? hash(benefits) : null, fee: readable && perUrl[url] === 1 ? feeOf(text) : null });
+      captures.push({ ts, readable, hash: readable ? hash(benefits) : null, fee: readable && perUrl[url] === 1 ? feeOf(text, k) : null });
     }
     const { versions, outliers } = buildVersions(captures, url);
     out.cards[k.id] = {

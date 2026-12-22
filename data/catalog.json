@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "method": "Cards linked from each issuer's own 'all cards' pages today, rendered in headless Chrome. 'listed' means the issuer lists it now; 'not listed' means it was listed on an earlier run and has since disappeared.",
   "cards": [
     {
@@ -10,7 +10,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -21,7 +21,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -32,7 +32,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -43,8 +43,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bilt-bilt-palladium",
@@ -54,8 +54,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-platinum",
@@ -65,7 +65,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -76,8 +76,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-gold-card",
@@ -87,7 +87,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -98,7 +98,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -109,8 +109,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-delta-skymiles-gold-american-express-card",
@@ -120,7 +120,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -131,7 +131,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -142,8 +142,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-marriott-bonvoy-brilliant",
@@ -153,8 +153,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-hilton-honors",
@@ -164,8 +164,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-hilton-honors-surpass",
@@ -175,8 +175,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-delta-skymiles-reserve-american-express-card",
@@ -186,7 +186,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -197,8 +197,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-card-delta-skymiles-blue-american-express-card",
@@ -208,7 +208,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -219,8 +219,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-business-graphite-business-cash-unlimited-card",
@@ -230,8 +230,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-blue-business-cash",
@@ -241,8 +241,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-business-american-express-blue-business-plus-amex",
@@ -252,8 +252,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-delta-skymiles-reserve",
@@ -263,7 +263,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -274,8 +274,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-delta-skymiles-platinum",
@@ -285,7 +285,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -296,7 +296,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -307,8 +307,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "amex-business-hilton-honors",
@@ -318,8 +318,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-wyndham-rewards-earner-business-card",
@@ -329,8 +329,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-athleta-encore-mastercard",
@@ -340,8 +340,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-old-navy-encore-mastercard",
@@ -351,8 +351,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-jetblue-business-card",
@@ -362,7 +362,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -373,8 +373,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-carnival-rewards-mastercard",
@@ -384,8 +384,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-jetblue-plus-card",
@@ -395,7 +395,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -406,7 +406,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -417,7 +417,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -428,8 +428,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-lufthansa-miles-more-world-elite-mastercard",
@@ -439,7 +439,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -450,8 +450,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-emirates-skywards-premium-world-elite-mastercard",
@@ -461,7 +461,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -472,7 +472,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -483,8 +483,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-upromise-world-mastercard",
@@ -494,8 +494,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-frontier-airlines-world-mastercard",
@@ -505,7 +505,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -516,8 +516,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-wyndham-rewards-earner-card",
@@ -527,8 +527,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-general-motors",
@@ -538,8 +538,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-jetblue-card",
@@ -549,7 +549,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -560,8 +560,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-rci-elite-rewards-mastercard",
@@ -571,8 +571,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-aarp-travel-rewards-mastercard",
@@ -582,8 +582,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-aarp-essential-rewards-mastercard",
@@ -593,8 +593,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "barclays-cards-general-motors-business",
@@ -604,8 +604,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "becu-rewards-points",
@@ -615,8 +615,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "becu-low-rate",
@@ -626,8 +626,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "becu-cash-back",
@@ -637,8 +637,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "becu-business-banking-low-rate",
@@ -648,8 +648,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "becu-business-banking-cash-back",
@@ -659,8 +659,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bmo-bmo-cash-back",
@@ -670,8 +670,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bmo-bmo-platinum",
@@ -681,8 +681,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bmo-bmo-platinum-rewards",
@@ -692,8 +692,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bmo-bmo-premium-rewards",
@@ -703,8 +703,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bmo-bmo-escape",
@@ -714,8 +714,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bmo-bmo-boost-secured",
@@ -725,8 +725,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-cash-back",
@@ -736,7 +736,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -747,8 +747,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-bankamericard",
@@ -758,8 +758,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-travel-rewards",
@@ -769,8 +769,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-premium-rewards",
@@ -780,7 +780,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -791,7 +791,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -802,8 +802,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-unlimited-cash-back-student",
@@ -813,8 +813,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-low-interest-student",
@@ -824,7 +824,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -835,8 +835,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-cash-back-secured",
@@ -846,8 +846,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-unlimited-cash-back-secured",
@@ -857,8 +857,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-secured",
@@ -868,8 +868,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-travel-rewards-secured",
@@ -879,8 +879,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-alaska-airlines",
@@ -890,7 +890,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -901,7 +901,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -912,8 +912,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-royal-one-plus",
@@ -923,8 +923,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-susan-komen",
@@ -934,8 +934,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bofa-products-allegiant",
@@ -945,7 +945,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -956,7 +956,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -967,8 +967,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bread-en-bread-financial-cashback-card",
@@ -978,8 +978,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "bread-en-bread-rewards",
@@ -989,8 +989,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-venture-x-business",
@@ -1000,8 +1000,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-t-mobile",
@@ -1011,8 +1011,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-spark-cash-plus",
@@ -1022,8 +1022,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-spark-cash",
@@ -1033,8 +1033,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-spark-cash-select",
@@ -1044,8 +1044,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-spark-classic",
@@ -1055,8 +1055,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-venture-business",
@@ -1066,8 +1066,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-ventureone-business",
@@ -1077,8 +1077,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-club-business",
@@ -1088,8 +1088,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-platinum",
@@ -1099,8 +1099,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-venture-x",
@@ -1110,7 +1110,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1121,7 +1121,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1132,8 +1132,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-quicksilver",
@@ -1143,7 +1143,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1154,7 +1154,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1165,8 +1165,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-quicksilver-good-credit",
@@ -1176,8 +1176,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-savor-good-credit",
@@ -1187,8 +1187,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-savorone",
@@ -1198,8 +1198,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-quicksilverone",
@@ -1209,8 +1209,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-savor-student",
@@ -1220,8 +1220,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-quicksilver-student",
@@ -1231,8 +1231,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-quicksilver-secured",
@@ -1242,8 +1242,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-platinum-secured",
@@ -1253,8 +1253,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-kohls",
@@ -1264,8 +1264,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-rei",
@@ -1275,8 +1275,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-potterybarn",
@@ -1286,8 +1286,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-williams-sonoma",
@@ -1297,8 +1297,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-westelm",
@@ -1308,8 +1308,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-thekeyrewards",
@@ -1319,8 +1319,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-cabelas",
@@ -1330,7 +1330,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -1341,8 +1341,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "capitalone-bjs-wholesale-club",
@@ -1352,19 +1352,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
-    },
-    {
-      "id": "capitalone-discover-it-cash-back",
-      "issuer": "Capital One",
-      "name": "Discover it Cash Back",
-      "url": "https://www.capitalone.com/credit-cards/discover-it-cash-back",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "cardless-customers-latam-airlines",
@@ -1374,7 +1363,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -1386,8 +1375,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-aircanada-aeroplan",
@@ -1397,7 +1386,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1408,8 +1397,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-cash-back-instacart",
@@ -1419,8 +1408,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-sapphire-preferred",
@@ -1430,7 +1419,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1441,7 +1430,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1452,7 +1441,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1463,7 +1452,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1474,8 +1463,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-united-united-explorer",
@@ -1485,7 +1474,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1496,7 +1485,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1507,7 +1496,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1518,7 +1507,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1529,7 +1518,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1540,7 +1529,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1551,7 +1540,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1562,8 +1551,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-marriott-bonvoy-bountiful",
@@ -1573,8 +1562,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-marriott-bonvoy-bold",
@@ -1584,8 +1573,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-ihg-rewards-club-premier-select",
@@ -1595,8 +1584,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-ihg-rewards-club-premier",
@@ -1606,8 +1595,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-ihg-rewards-club-one-rewards",
@@ -1617,8 +1606,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-travel-world-of-hyatt",
@@ -1628,8 +1617,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-disney-inspire",
@@ -1639,8 +1628,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-disney-premier",
@@ -1650,8 +1639,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-disney-rewards",
@@ -1661,8 +1650,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-cash-back-amazon-prime-rewards",
@@ -1672,8 +1661,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-cash-back-amazon-rewards",
@@ -1683,8 +1672,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-avios-british-airways",
@@ -1694,7 +1683,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1705,7 +1694,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1716,7 +1705,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1727,8 +1716,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-ink-cash",
@@ -1738,8 +1727,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-ink-business-preferred",
@@ -1749,8 +1738,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-ink-premier",
@@ -1760,8 +1749,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-business-sapphire-reserve",
@@ -1771,8 +1760,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "chase-united-united-business-card",
@@ -1782,7 +1771,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1793,7 +1782,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1804,7 +1793,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1815,7 +1804,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1826,8 +1815,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-aadvantage-executive-world-legend-mastercard",
@@ -1837,7 +1826,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1848,7 +1837,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1859,7 +1848,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1870,7 +1859,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1881,8 +1870,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-strata-elite",
@@ -1892,7 +1881,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1903,7 +1892,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1914,8 +1903,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-simplicity",
@@ -1925,8 +1914,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-strata-premier",
@@ -1936,7 +1925,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1947,8 +1936,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-aadvantage-mile-up",
@@ -1958,7 +1947,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -1969,8 +1958,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-costco-anywhere-visa-business-card",
@@ -1980,8 +1969,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-secured",
@@ -1991,8 +1980,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-macys",
@@ -2002,8 +1991,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-home-depot-consumer",
@@ -2013,8 +2002,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-citi-llbean",
@@ -2024,8 +2013,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-home-depot-pro-xtra",
@@ -2035,8 +2024,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citi-exxon-mobil",
@@ -2046,7 +2035,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -2057,8 +2046,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citizens-summit",
@@ -2068,8 +2057,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citizens-spring",
@@ -2079,8 +2068,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "citizens-amp",
@@ -2090,8 +2079,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-platinum-x5-visa",
@@ -2101,8 +2090,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-omni-american-express",
@@ -2112,8 +2101,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-american-express-card",
@@ -2123,8 +2112,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-platinum-visa-for-rebuilding-credit",
@@ -2134,8 +2123,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-american-express-for-rebuilding-credit",
@@ -2145,8 +2134,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-sunoco-rewards-plus-mastercard",
@@ -2156,8 +2145,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-wander-american-express",
@@ -2167,8 +2156,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-platinum-no-fee",
@@ -2178,8 +2167,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-platinum-suite-visa",
@@ -2189,8 +2178,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-secured-card-visa",
@@ -2200,8 +2189,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "creditone-vegas-golden-knights-visa",
@@ -2211,8 +2200,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "discover-cash-back-it-card",
@@ -2222,8 +2211,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "discover-student-it-card",
@@ -2233,8 +2222,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "discover-student-chrome-card",
@@ -2244,8 +2233,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "discover-cash-back-chrome",
@@ -2255,8 +2244,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "discover-cash-back-nhl-card",
@@ -2266,8 +2255,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "fifththird-fifth-third-cash-back",
@@ -2277,8 +2266,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "fifththird-truly-simple",
@@ -2288,8 +2277,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "fifththird-fifth-third-preferred-cash-back",
@@ -2299,8 +2288,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "fifththird-secured-card",
@@ -2310,8 +2299,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "fnbo-evergreen",
@@ -2321,8 +2310,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "fnbo-secured-business-edition",
@@ -2332,8 +2321,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "golden1-member-cash-rewards-plus",
@@ -2343,8 +2332,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "golden1-member-rate-advantage",
@@ -2354,8 +2343,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "golden1-member-first",
@@ -2365,8 +2354,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "huntington-cash-back-card",
@@ -2376,8 +2365,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "huntington-voice-rewards",
@@ -2387,8 +2376,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "huntington-secured",
@@ -2398,8 +2387,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "huntington-voice-low-rate",
@@ -2409,8 +2398,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "huntington-osu",
@@ -2420,8 +2409,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "imprint-partners-shell",
@@ -2431,7 +2420,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2443,7 +2432,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2455,7 +2444,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2467,7 +2456,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2479,7 +2468,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2491,7 +2480,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2503,7 +2492,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2515,7 +2504,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2527,7 +2516,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2539,7 +2528,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2551,7 +2540,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2563,7 +2552,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2575,7 +2564,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2587,7 +2576,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2599,7 +2588,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "program": true
     },
@@ -2611,8 +2600,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "keybank-keybank-latitude-mastercard",
@@ -2622,8 +2611,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "keybank-key-cashback",
@@ -2633,8 +2622,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "mtb-signature-card",
@@ -2644,8 +2633,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "mtb-card-with-rewards",
@@ -2655,8 +2644,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "mtb-visa",
@@ -2666,8 +2655,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "mtb-secured-card",
@@ -2677,8 +2666,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "navyfederal-cash-rewards",
@@ -2688,8 +2677,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "navyfederal-cash-rewards-secured",
@@ -2699,8 +2688,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "navyfederal-more-rewards",
@@ -2710,8 +2699,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "navyfederal-flagship-premier-visa-signature",
@@ -2721,8 +2710,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "navyfederal-go-rewards",
@@ -2732,8 +2721,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "navyfederal-platinum",
@@ -2743,8 +2732,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "penfed-power-cash-rewards-visa",
@@ -2754,8 +2743,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "penfed-defender-rewards-visa",
@@ -2765,8 +2754,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "penfed-gold-visa",
@@ -2776,8 +2765,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "penfed-platinum-rewards-visa",
@@ -2787,8 +2776,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "penfed-pathfinder-rewards-visa",
@@ -2798,8 +2787,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "pnc-pnc-cash-rewards-visa",
@@ -2809,8 +2798,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "pnc-pnc-cash-unlimited-visa",
@@ -2820,8 +2809,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "pnc-pnc-spend-wise-visa",
@@ -2831,7 +2820,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -2842,8 +2831,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "regions-prestige",
@@ -2853,8 +2842,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "regions-cash-rewards",
@@ -2864,8 +2853,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "regions-life",
@@ -2875,8 +2864,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "regions-explore",
@@ -2886,8 +2875,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "regions-premium",
@@ -2897,7 +2886,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -2908,7 +2897,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -2919,7 +2908,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false,
       "storeOnly": true
     },
@@ -2931,8 +2920,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false,
+      "lastSeen": "2026-12-22",
+      "details": true,
       "storeOnly": true
     },
     {
@@ -2943,8 +2932,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false,
+      "lastSeen": "2026-12-22",
+      "details": true,
       "storeOnly": true
     },
     {
@@ -2955,8 +2944,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false,
+      "lastSeen": "2026-12-22",
+      "details": true,
       "storeOnly": true
     },
     {
@@ -2967,8 +2956,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "td-double-up",
@@ -2978,8 +2967,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "td-flex-pay",
@@ -2989,7 +2978,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -3000,8 +2989,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "td-business-solutions",
@@ -3011,8 +3000,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "td-first-class-card",
@@ -3022,8 +3011,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "truist-enjoy-cash",
@@ -3033,8 +3022,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "truist-enjoy-travel",
@@ -3044,8 +3033,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "truist-future",
@@ -3055,8 +3044,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "truist-enjoy-beyond",
@@ -3066,8 +3055,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "truist-enjoy-cash-secured",
@@ -3077,8 +3066,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-shield-visa",
@@ -3088,8 +3077,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-cash-plus-visa-signature",
@@ -3099,7 +3088,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3110,8 +3099,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-altitude-connect-visa-signature",
@@ -3121,7 +3110,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3132,8 +3121,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-altitude-go-secured-visa",
@@ -3143,8 +3132,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-cash-plus-secured-visa",
@@ -3154,8 +3143,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-secured-visa",
@@ -3165,8 +3154,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-business-business-essentials-plus",
@@ -3176,8 +3165,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-business-business-shield",
@@ -3187,8 +3176,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-business-business-essentials",
@@ -3198,8 +3187,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-business-business-triple-cash-back",
@@ -3209,8 +3198,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "usbank-business-business-altitude-connect",
@@ -3220,8 +3209,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "wellsfargo-active-cash",
@@ -3231,7 +3220,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3242,8 +3231,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "wellsfargo-autograph-visa",
@@ -3253,7 +3242,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3264,8 +3253,8 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "wellsfargo-autograph-journey-visa",
@@ -3275,8 +3264,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "wellsfargo-one-key",
@@ -3286,8 +3275,8 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-apple-card",
@@ -3298,7 +3287,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -3310,8 +3299,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-paypal-cashback-mastercard",
@@ -3322,8 +3311,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-venmo-credit-card",
@@ -3334,7 +3323,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -3346,7 +3335,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -3358,7 +3347,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -3370,8 +3359,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false,
+      "lastSeen": "2026-12-22",
+      "details": true,
       "storeOnly": true
     },
     {
@@ -3383,8 +3372,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-state-farm-premier-cash-rewards-visa-signature",
@@ -3395,8 +3384,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-state-farm-good-neighbor-visa",
@@ -3407,8 +3396,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-discover-it-secured-credit-card",
@@ -3419,7 +3408,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": false
     },
     {
@@ -3431,8 +3420,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-qatar-airways-privilege-club-visa-infinite-99",
@@ -3443,7 +3432,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3455,7 +3444,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3467,7 +3456,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3479,7 +3468,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3491,7 +3480,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": true
     },
     {
@@ -3503,8 +3492,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-amtrak-guest-rewards-preferred-mastercard",
@@ -3515,8 +3504,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "partner-amtrak-guest-rewards-mastercard",
@@ -3527,8 +3516,8 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "details": false
+      "lastSeen": "2026-12-22",
+      "details": true
     },
     {
       "id": "closed-citi-custom-cash-card",
