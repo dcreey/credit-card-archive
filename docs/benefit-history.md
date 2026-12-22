@@ -36,5 +36,5 @@ Output per card:
 - Dates are those of the archived copies: a change happened between the last copy of one period and the first copy of the next, often a quarter apart.
 - Pages built by scripts (American Express before 2026) hold no terms in their archived copies, so those cards' history starts late or is missing.
 - A page shared by several cards (Bilt, Amtrak) is read for the named card only, which is less reliable.
-- Archived copies are sometimes incomplete, so a benefit can look ended when the copy simply left it out, most often in the latest period. The History page shows today's details above the timeline for comparison; the `notes` of each card say where the reader suspected this.
+- Archived copies are sometimes incomplete, so a benefit can look ended when the copy simply left it out, most often in the latest period. The History page shows today's details above the full benefits for comparison; the `notes` of each card say where the reader suspected this.
 - Everything is marked `reviewed: false` until a person checks it.
