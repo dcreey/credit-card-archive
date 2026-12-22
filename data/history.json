@@ -63,8 +63,1255 @@
      "lastArchive": "https://web.archive.org/web/20261001160625/https://www.bilt.com/card"
     }
    ]
+  },
+  "amex-card-gold-card": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261006120705",
+   "copies": 33,
+   "unreadable": 30,
+   "versions": [
+    {
+     "from": "2019-07-01",
+     "to": "2026-10-06",
+     "fee": 325,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20190701061058/https://www.americanexpress.com/us/credit-cards/card/gold-card",
+     "lastArchive": "https://web.archive.org/web/20261006120705/https://www.americanexpress.com/us/credit-cards/card/gold-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-card-blue-cash-preferred": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred",
+   "checked": "2026-12-21",
+   "lastCapture": "20261024055551",
+   "copies": 35,
+   "unreadable": 31,
+   "versions": [
+    {
+     "from": "2018-10-09",
+     "to": "2026-10-24",
+     "fee": 95,
+     "copies": 4,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20181009101724/https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred",
+     "lastArchive": "https://web.archive.org/web/20261024055551/https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred"
+    }
+   ]
+  },
+  "amex-card-delta-skymiles-gold-american-express-card": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261002065148",
+   "copies": 28,
+   "unreadable": 25,
+   "versions": [
+    {
+     "from": "2020-07-02",
+     "to": "2026-10-02",
+     "fee": 150,
+     "copies": 3,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20200702101549/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card",
+     "lastArchive": "https://web.archive.org/web/20261002065148/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card"
+    }
+   ],
+   "outliers": 1
+  },
+  "amex-card-delta-skymiles-platinum-american-express-card": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105403",
+   "copies": 27,
+   "unreadable": 25,
+   "versions": [
+    {
+     "from": "2026-07-20",
+     "to": "2026-10-27",
+     "fee": 350,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260720101414/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card",
+     "lastArchive": "https://web.archive.org/web/20261027105403/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card"
+    }
+   ]
+  },
+  "amex-card-delta-skymiles-reserve-american-express-card": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261006120533",
+   "copies": 27,
+   "unreadable": 25,
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "to": "2026-10-06",
+     "fee": 650,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260701000616/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card",
+     "lastArchive": "https://web.archive.org/web/20261006120533/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card"
+    }
+   ]
+  },
+  "amex-card-delta-skymiles-blue-american-express-card": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105403",
+   "copies": 24,
+   "unreadable": 22,
+   "versions": [
+    {
+     "from": "2026-07-20",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 2,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260720095220/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card",
+     "lastArchive": "https://web.archive.org/web/20261027105403/https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card"
+    }
+   ]
+  },
+  "amex-delta-skymiles-reserve": {
+   "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve",
+   "checked": "2026-12-21",
+   "lastCapture": "20261015231113",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-30",
+     "to": "2024-01-01",
+     "fee": 550,
+     "copies": 17,
+     "textChanges": 14,
+     "archive": "https://web.archive.org/web/20200130081448/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve",
+     "lastArchive": "https://web.archive.org/web/20240101202925/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve"
+    },
+    {
+     "from": "2024-04-01",
+     "to": "2026-10-15",
+     "fee": 650,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20240401190230/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve",
+     "lastArchive": "https://web.archive.org/web/20261015231113/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve"
+    }
+   ]
+  },
+  "amex-delta-skymiles-platinum": {
+   "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum",
+   "checked": "2026-12-21",
+   "lastCapture": "20261015231113",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-30",
+     "to": "2024-01-01",
+     "fee": 250,
+     "copies": 17,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20200130081441/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum",
+     "lastArchive": "https://web.archive.org/web/20240101202934/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum"
+    },
+    {
+     "from": "2024-04-01",
+     "to": "2026-10-15",
+     "fee": 350,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20240401190244/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum",
+     "lastArchive": "https://web.archive.org/web/20261015231113/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum"
+    }
+   ]
+  },
+  "amex-delta-skymiles-gold": {
+   "url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold",
+   "checked": "2026-12-21",
+   "lastCapture": "20261019070559",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-30",
+     "to": "2024-01-01",
+     "fee": 99,
+     "copies": 17,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20200130081431/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold",
+     "lastArchive": "https://web.archive.org/web/20240101202942/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold"
+    },
+    {
+     "from": "2024-04-01",
+     "to": "2026-10-19",
+     "fee": 150,
+     "copies": 11,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20240401190251/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold",
+     "lastArchive": "https://web.archive.org/web/20261019070559/https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold"
+    }
+   ],
+   "outliers": 1
+  },
+  "barclays-cards-jetblue-business-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261207165823",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-08-23",
+     "to": "2026-12-07",
+     "fee": 99,
+     "copies": 26,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20190823000545/https://cards.barclaycardus.com/banking/cards/jetblue-business-card",
+     "lastArchive": "https://web.archive.org/web/20261207165823/https://cards.barclaycardus.com/banking/cards/jetblue-business-card"
+    }
+   ]
+  },
+  "barclays-cards-jetblue-plus-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261020100856",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-08-23",
+     "to": "2026-10-20",
+     "fee": 99,
+     "copies": 26,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20190823010436/https://cards.barclaycardus.com/banking/cards/jetblue-plus-card",
+     "lastArchive": "https://web.archive.org/web/20261020100856/https://cards.barclaycardus.com/banking/cards/jetblue-plus-card"
+    }
+   ]
+  },
+  "barclays-cards-emirates-skywards-rewards-world-elite-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard",
+   "checked": "2026-12-21",
+   "lastCapture": "20261019193001",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-02-27",
+     "to": "2026-10-19",
+     "fee": 99,
+     "copies": 21,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20210227175652/https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261019193001/https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-jetblue-premier-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261020100922",
+   "copies": 6,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-01-29",
+     "to": "2026-10-20",
+     "fee": 499,
+     "copies": 6,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20250129202313/https://cards.barclaycardus.com/banking/cards/jetblue-premier-card",
+     "lastArchive": "https://web.archive.org/web/20261020100922/https://cards.barclaycardus.com/banking/cards/jetblue-premier-card"
+    }
+   ]
+  },
+  "barclays-cards-lufthansa-miles-more-world-elite-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard",
+   "checked": "2026-12-21",
+   "lastCapture": "20261019214509",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-05-20",
+     "to": "2026-10-19",
+     "fee": 89,
+     "copies": 26,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20190520044322/https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261019214509/https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-emirates-skywards-premium-world-elite-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard",
+   "checked": "2026-12-21",
+   "lastCapture": "20260818055259",
+   "copies": 21,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-02-27",
+     "to": "2026-08-18",
+     "fee": 499,
+     "copies": 21,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20210227185623/https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard",
+     "lastArchive": "https://web.archive.org/web/20260818055259/https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-breeze-airways": {
+   "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways",
+   "checked": "2026-12-21",
+   "lastCapture": "20261004145143",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-03-31",
+     "to": "2026-10-04",
+     "fee": 89,
+     "copies": 11,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20240331160819/https://cards.barclaycardus.com/banking/cards/breeze-airways",
+     "lastArchive": "https://web.archive.org/web/20261004145143/https://cards.barclaycardus.com/banking/cards/breeze-airways"
+    }
+   ]
+  },
+  "barclays-cards-frontier-airlines-world-mastercard": {
+   "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105411",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-04-11",
+     "to": "2021-10-01",
+     "fee": 79,
+     "copies": 9,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20190411170149/https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard",
+     "lastArchive": "https://web.archive.org/web/20211001221845/https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard"
+    },
+    {
+     "from": "2022-01-06",
+     "to": "2024-04-02",
+     "fee": 89,
+     "copies": 9,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20220106225417/https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard",
+     "lastArchive": "https://web.archive.org/web/20240402163648/https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard"
+    },
+    {
+     "from": "2024-09-16",
+     "to": "2026-10-27",
+     "fee": 99,
+     "copies": 8,
+     "textChanges": 7,
+     "archive": "https://web.archive.org/web/20240916080818/https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261027105411/https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard"
+    }
+   ]
+  },
+  "barclays-cards-jetblue-card": {
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261019185350",
+   "copies": 30,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-05-02",
+     "to": "2026-10-19",
+     "fee": 0,
+     "copies": 30,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20190502062910/https://cards.barclaycardus.com/banking/cards/jetblue-card",
+     "lastArchive": "https://web.archive.org/web/20261019185350/https://cards.barclaycardus.com/banking/cards/jetblue-card"
+    }
+   ]
+  },
+  "bofa-products-cash-back": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261004034446",
+   "copies": 36,
+   "unreadable": 29,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2019-10-05",
+     "fee": null,
+     "copies": 7,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20180111005022/https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card",
+     "lastArchive": "https://web.archive.org/web/20191005233200/https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card"
+    }
+   ]
+  },
+  "bofa-products-premium-rewards": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105409",
+   "copies": 36,
+   "unreadable": 28,
+   "versions": [
+    {
+     "from": "2018-01-11",
+     "to": "2026-07-13",
+     "fee": 95,
+     "copies": 8,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20180111005025/https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260713035613/https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card"
+    }
+   ]
+  },
+  "bofa-products-premium-rewards-elite": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105409",
+   "copies": 20,
+   "unreadable": 20,
+   "versions": []
+  },
+  "bofa-products-alaska-airlines": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261022030514",
+   "copies": 35,
+   "unreadable": 34,
+   "versions": [
+    {
+     "from": "2026-07-10",
+     "to": "2026-07-10",
+     "fee": 95,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260710200147/https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260710200147/https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card"
+    }
+   ]
+  },
+  "bofa-products-alaska-airlines-infinite": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261022005233",
+   "copies": 5,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2026-04-13",
+     "to": "2026-04-13",
+     "fee": 395,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260413202813/https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260413202813/https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card"
+    }
+   ]
+  },
+  "bofa-products-allegiant": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105410",
+   "copies": 12,
+   "unreadable": 11,
+   "versions": [
+    {
+     "from": "2026-05-18",
+     "to": "2026-05-18",
+     "fee": 59,
+     "copies": 1,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260518024420/https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card",
+     "lastArchive": "https://web.archive.org/web/20260518024420/https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card"
+    }
+   ]
+  },
+  "bofa-products-air-france": {
+   "url": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card",
+   "checked": "2026-12-21",
+   "lastCapture": "20261006121219",
+   "copies": 24,
+   "unreadable": 20,
+   "versions": [
+    {
+     "from": "2018-10-18",
+     "to": "2019-10-07",
+     "fee": null,
+     "copies": 4,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20181018083544/https://www.bankofamerica.com/credit-cards/products/air-france-credit-card",
+     "lastArchive": "https://web.archive.org/web/20191007051739/https://www.bankofamerica.com/credit-cards/products/air-france-credit-card"
+    }
+   ]
+  },
+  "capitalone-venture-x": {
+   "url": "https://www.capitalone.com/credit-cards/venture-x",
+   "checked": "2026-12-21",
+   "lastCapture": "20261003082005",
+   "copies": 21,
+   "unreadable": 7,
+   "versions": [
+    {
+     "from": "2023-07-06",
+     "to": "2026-10-03",
+     "fee": 395,
+     "copies": 14,
+     "textChanges": 13,
+     "archive": "https://web.archive.org/web/20230706023158/https://www.capitalone.com/credit-cards/venture-x",
+     "lastArchive": "https://web.archive.org/web/20261003082005/https://www.capitalone.com/credit-cards/venture-x"
+    }
+   ]
+  },
+  "capitalone-venture": {
+   "url": "https://www.capitalone.com/credit-cards/venture",
+   "checked": "2026-12-21",
+   "lastCapture": "20261002000616",
+   "copies": 36,
+   "unreadable": 13,
+   "versions": [
+    {
+     "from": "2018-01-09",
+     "to": "2026-10-02",
+     "fee": 95,
+     "copies": 23,
+     "textChanges": 21,
+     "archive": "https://web.archive.org/web/20180109042509/https://www.capitalone.com/credit-cards/venture",
+     "lastArchive": "https://web.archive.org/web/20261002000616/https://www.capitalone.com/credit-cards/venture"
+    }
+   ]
+  },
+  "capitalone-quicksilver": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver",
+   "checked": "2026-12-21",
+   "lastCapture": "20261001080746",
+   "copies": 35,
+   "unreadable": 12,
+   "versions": [
+    {
+     "from": "2018-02-25",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 23,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20180225190656/https://www.capitalone.com/credit-cards/quicksilver",
+     "lastArchive": "https://web.archive.org/web/20261001080746/https://www.capitalone.com/credit-cards/quicksilver"
+    }
+   ]
+  },
+  "capitalone-savor": {
+   "url": "https://www.capitalone.com/credit-cards/savor",
+   "checked": "2026-12-21",
+   "lastCapture": "20261001080814",
+   "copies": 9,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-11-02",
+     "to": "2026-10-01",
+     "fee": 0,
+     "copies": 9,
+     "textChanges": 8,
+     "archive": "https://web.archive.org/web/20241102104309/https://www.capitalone.com/credit-cards/savor",
+     "lastArchive": "https://web.archive.org/web/20261001080814/https://www.capitalone.com/credit-cards/savor"
+    }
+   ]
+  },
+  "chase-aircanada-aeroplan": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+   "checked": "2026-12-21",
+   "lastCapture": "20261011095125",
+   "copies": 18,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-01-02",
+     "to": "2026-10-11",
+     "fee": 95,
+     "copies": 18,
+     "textChanges": 15,
+     "archive": "https://web.archive.org/web/20220102191222/https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+     "lastArchive": "https://web.archive.org/web/20261011095125/https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan"
+    }
+   ],
+   "outliers": 1
+  },
+  "chase-sapphire-preferred": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+   "checked": "2026-12-21",
+   "lastCapture": "20261011064019",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-11",
+     "fee": 95,
+     "copies": 28,
+     "textChanges": 25,
+     "archive": "https://web.archive.org/web/20200114200440/https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+     "lastArchive": "https://web.archive.org/web/20261011064019/https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
+    }
+   ]
+  },
+  "chase-freedom-unlimited": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+   "checked": "2026-12-21",
+   "lastCapture": "20261015072125",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2026-10-15",
+     "fee": 0,
+     "copies": 28,
+     "textChanges": 23,
+     "archive": "https://web.archive.org/web/20200114200430/https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+     "lastArchive": "https://web.archive.org/web/20261015072125/https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"
+    }
+   ]
+  },
+  "chase-freedom-flex": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+   "checked": "2026-12-21",
+   "lastCapture": "20261004034447",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-09-28",
+     "to": "2026-10-04",
+     "fee": 0,
+     "copies": 26,
+     "textChanges": 25,
+     "archive": "https://web.archive.org/web/20200928181413/https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+     "lastArchive": "https://web.archive.org/web/20261004034447/https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
+    }
+   ]
+  },
+  "chase-united-united-explorer": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105402",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2025-01-25",
+     "fee": 95,
+     "copies": 21,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20200114200449/https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+     "lastArchive": "https://web.archive.org/web/20250125213752/https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
+    },
+    {
+     "from": "2025-04-01",
+     "to": "2026-10-27",
+     "fee": 150,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250401003219/https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+     "lastArchive": "https://web.archive.org/web/20261027105402/https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
+    }
+   ],
+   "outliers": 1
+  },
+  "chase-united-united-quest": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+   "checked": "2026-12-21",
+   "lastCapture": "20261027105402",
+   "copies": 23,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-04-08",
+     "to": "2025-01-17",
+     "fee": 250,
+     "copies": 16,
+     "textChanges": 15,
+     "archive": "https://web.archive.org/web/20210408235932/https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+     "lastArchive": "https://web.archive.org/web/20250117084549/https://creditcards.chase.com/travel-credit-cards/united/united-quest"
+    },
+    {
+     "from": "2025-04-07",
+     "to": "2026-10-27",
+     "fee": 350,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250407093031/https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+     "lastArchive": "https://web.archive.org/web/20261027105402/https://creditcards.chase.com/travel-credit-cards/united/united-quest"
+    }
+   ]
+  },
+  "chase-united-united-gateway": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+   "checked": "2026-12-21",
+   "lastCapture": "20261022013832",
+   "copies": 24,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-10-27",
+     "to": "2026-10-22",
+     "fee": 0,
+     "copies": 24,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20201027100703/https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+     "lastArchive": "https://web.archive.org/web/20261022013832/https://creditcards.chase.com/travel-credit-cards/united/united-gateway"
+    }
+   ]
+  },
+  "chase-united-club-infinite": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105402",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-09-20",
+     "to": "2025-01-30",
+     "fee": 525,
+     "copies": 19,
+     "textChanges": 18,
+     "archive": "https://web.archive.org/web/20200920152502/https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+     "lastArchive": "https://web.archive.org/web/20250130054739/https://creditcards.chase.com/travel-credit-cards/united/club-infinite"
+    },
+    {
+     "from": "2025-04-01",
+     "to": "2026-10-27",
+     "fee": 695,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250401183041/https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+     "lastArchive": "https://web.archive.org/web/20261027105402/https://creditcards.chase.com/travel-credit-cards/united/club-infinite"
+    }
+   ]
+  },
+  "chase-southwest-plus": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105402",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2025-07-14",
+     "fee": 69,
+     "copies": 20,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20200114200445/https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+     "lastArchive": "https://web.archive.org/web/20250714025855/https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+    },
+    {
+     "from": "2025-12-06",
+     "to": "2026-10-27",
+     "fee": 99,
+     "copies": 5,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20251206123046/https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+     "lastArchive": "https://web.archive.org/web/20261027105402/https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+    }
+   ]
+  },
+  "chase-southwest-priority": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019111430",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2025-04-25",
+     "fee": 149,
+     "copies": 21,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20200114200443/https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+     "lastArchive": "https://web.archive.org/web/20250425023359/https://creditcards.chase.com/travel-credit-cards/southwest/priority"
+    },
+    {
+     "from": "2025-08-12",
+     "to": "2026-10-19",
+     "fee": 229,
+     "copies": 6,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20250812170737/https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+     "lastArchive": "https://web.archive.org/web/20261019111430/https://creditcards.chase.com/travel-credit-cards/southwest/priority"
+    }
+   ]
+  },
+  "chase-southwest-premier": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+   "checked": "2026-12-22",
+   "lastCapture": "20261004234048",
+   "copies": 27,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2025-07-10",
+     "fee": 99,
+     "copies": 22,
+     "textChanges": 20,
+     "archive": "https://web.archive.org/web/20200114200448/https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+     "lastArchive": "https://web.archive.org/web/20250710020429/https://creditcards.chase.com/travel-credit-cards/southwest/premier"
+    },
+    {
+     "from": "2025-10-01",
+     "to": "2026-10-04",
+     "fee": 149,
+     "copies": 5,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20251001024157/https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+     "lastArchive": "https://web.archive.org/web/20261004234048/https://creditcards.chase.com/travel-credit-cards/southwest/premier"
+    }
+   ]
+  },
+  "chase-avios-british-airways": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105403",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-03-25",
+     "to": "2026-10-27",
+     "fee": 95,
+     "copies": 26,
+     "textChanges": 22,
+     "archive": "https://web.archive.org/web/20200325055754/https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+     "lastArchive": "https://web.archive.org/web/20261027105403/https://creditcards.chase.com/travel-credit-cards/avios/british-airways"
+    }
+   ]
+  },
+  "chase-avios-aer-lingus": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011060052",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-02-22",
+     "to": "2026-10-11",
+     "fee": 95,
+     "copies": 25,
+     "textChanges": 17,
+     "archive": "https://web.archive.org/web/20200222203821/https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+     "lastArchive": "https://web.archive.org/web/20261011060052/https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus"
+    }
+   ]
+  },
+  "chase-avios-iberia": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+   "checked": "2026-12-22",
+   "lastCapture": "20261018221505",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-02-22",
+     "to": "2026-10-18",
+     "fee": 95,
+     "copies": 25,
+     "textChanges": 19,
+     "archive": "https://web.archive.org/web/20200222203822/https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+     "lastArchive": "https://web.archive.org/web/20261018221505/https://creditcards.chase.com/travel-credit-cards/avios/iberia"
+    }
+   ]
+  },
+  "chase-united-united-business-card": {
+   "url": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013190305",
+   "copies": 26,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-04-03",
+     "to": "2025-01-06",
+     "fee": 99,
+     "copies": 19,
+     "textChanges": 15,
+     "archive": "https://web.archive.org/web/20200403015929/https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+     "lastArchive": "https://web.archive.org/web/20250106174135/https://creditcards.chase.com/business-credit-cards/united/united-business-card"
+    },
+    {
+     "from": "2025-04-23",
+     "to": "2026-10-13",
+     "fee": 150,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250423230600/https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+     "lastArchive": "https://web.archive.org/web/20261013190305/https://creditcards.chase.com/business-credit-cards/united/united-business-card"
+    }
+   ]
+  },
+  "chase-united-united-club-business": {
+   "url": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261019033907",
+   "copies": 18,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2022-05-16",
+     "to": "2025-03-15",
+     "fee": 450,
+     "copies": 11,
+     "textChanges": 10,
+     "archive": "https://web.archive.org/web/20220516160513/https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+     "lastArchive": "https://web.archive.org/web/20250315052936/https://creditcards.chase.com/business-credit-cards/united/united-club-business"
+    },
+    {
+     "from": "2025-04-19",
+     "to": "2026-10-19",
+     "fee": 695,
+     "copies": 7,
+     "textChanges": 6,
+     "archive": "https://web.archive.org/web/20250419141030/https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+     "lastArchive": "https://web.archive.org/web/20261019033907/https://creditcards.chase.com/business-credit-cards/united/united-club-business"
+    }
+   ]
+  },
+  "chase-southwest-performance-business": {
+   "url": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261122183315",
+   "copies": 28,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-01-14",
+     "to": "2025-04-25",
+     "fee": 199,
+     "copies": 22,
+     "textChanges": 19,
+     "archive": "https://web.archive.org/web/20200114195857/https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+     "lastArchive": "https://web.archive.org/web/20250425074504/https://creditcards.chase.com/business-credit-cards/southwest/performance-business"
+    },
+    {
+     "from": "2025-08-15",
+     "to": "2026-11-22",
+     "fee": 299,
+     "copies": 6,
+     "textChanges": 4,
+     "archive": "https://web.archive.org/web/20250815215025/https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+     "lastArchive": "https://web.archive.org/web/20261122183315/https://creditcards.chase.com/business-credit-cards/southwest/performance-business"
+    }
+   ]
+  },
+  "chase-southwest-premier-business": {
+   "url": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013114415",
+   "copies": 25,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2020-08-10",
+     "to": "2025-07-10",
+     "fee": 99,
+     "copies": 20,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20200810013720/https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+     "lastArchive": "https://web.archive.org/web/20250710020429/https://creditcards.chase.com/business-credit-cards/southwest/premier-business"
+    },
+    {
+     "from": "2025-11-11",
+     "to": "2026-10-13",
+     "fee": 149,
+     "copies": 5,
+     "textChanges": 3,
+     "archive": "https://web.archive.org/web/20251111214444/https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+     "lastArchive": "https://web.archive.org/web/20261013114415/https://creditcards.chase.com/business-credit-cards/southwest/premier-business"
+    }
+   ]
+  },
+  "citi-citi-aadvantage-executive-world-legend-mastercard": {
+   "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074838",
+   "copies": 2,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-09-02",
+     "to": "2026-10-11",
+     "fee": null,
+     "copies": 2,
+     "textChanges": 0,
+     "archive": "https://web.archive.org/web/20260902022026/https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261011074838/https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard"
+    }
+   ]
+  },
+  "citi-citi-aadvantage-platinum-select-world-elite-mastercard": {
+   "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074837",
+   "copies": 4,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2026-01-26",
+     "to": "2026-10-11",
+     "fee": null,
+     "copies": 4,
+     "textChanges": 1,
+     "archive": "https://web.archive.org/web/20260126004124/https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261011074837/https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"
+    }
+   ]
+  },
+  "citi-citi-aadvantage-business": {
+   "url": "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074838",
+   "copies": 7,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-06-25",
+     "to": "2026-10-11",
+     "fee": null,
+     "copies": 7,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20250625090230/https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011074838/https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card"
+    }
+   ]
+  },
+  "citi-citi-aadvantage-globe-mastercard": {
+   "url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+   "checked": "2026-12-22",
+   "lastCapture": "20261012174105",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-10-21",
+     "to": "2026-10-12",
+     "fee": null,
+     "copies": 5,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20251021084616/https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+     "lastArchive": "https://web.archive.org/web/20261012174105/https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard"
+    }
+   ]
+  },
+  "citi-citi-strata-elite": {
+   "url": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261013002356",
+   "copies": 6,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-07-29",
+     "to": "2026-10-13",
+     "fee": null,
+     "copies": 6,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20250729131737/https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261013002356/https://www.citi.com/credit-cards/citi-strata-elite-credit-card"
+    }
+   ]
+  },
+  "citi-citi-double-cash": {
+   "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009190411",
+   "copies": 24,
+   "unreadable": 4,
+   "versions": [
+    {
+     "from": "2021-02-27",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 20,
+     "textChanges": 16,
+     "archive": "https://web.archive.org/web/20210227141455/https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261009190411/https://www.citi.com/credit-cards/citi-double-cash-credit-card"
+    }
+   ]
+  },
+  "citi-citi-strata-premier": {
+   "url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074837",
+   "copies": 11,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2024-05-13",
+     "to": "2026-10-11",
+     "fee": 95,
+     "copies": 11,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20240513040603/https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011074837/https://www.citi.com/credit-cards/citi-strata-premier-credit-card"
+    }
+   ]
+  },
+  "citi-aadvantage-mile-up": {
+   "url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261011074840",
+   "copies": 22,
+   "unreadable": 1,
+   "versions": [
+    {
+     "from": "2021-04-15",
+     "to": "2026-10-11",
+     "fee": 0,
+     "copies": 21,
+     "textChanges": 12,
+     "archive": "https://web.archive.org/web/20210415045800/https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261011074840/https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card"
+    }
+   ],
+   "outliers": 2
+  },
+  "usbank-cash-plus-visa-signature": {
+   "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261009171758",
+   "copies": 32,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2019-03-29",
+     "to": "2026-10-09",
+     "fee": 0,
+     "copies": 32,
+     "textChanges": 26,
+     "archive": "https://web.archive.org/web/20190329072843/https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261009171758/https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+    }
+   ]
+  },
+  "usbank-altitude-connect-visa-signature": {
+   "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+   "checked": "2026-12-22",
+   "lastCapture": "20261027105412",
+   "copies": 23,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2021-05-10",
+     "to": "2026-10-27",
+     "fee": 0,
+     "copies": 23,
+     "textChanges": 19,
+     "archive": "https://web.archive.org/web/20210510115928/https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+     "lastArchive": "https://web.archive.org/web/20261027105412/https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+    }
+   ]
+  },
+  "wellsfargo-active-cash": {
+   "url": "https://creditcards.wellsfargo.com/active-cash-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "wellsfargo-autograph-visa": {
+   "url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": null,
+   "copies": 0,
+   "unreadable": 0,
+   "versions": []
+  },
+  "partner-qatar-airways-privilege-club-visa-infinite-99": {
+   "url": "https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20260814130451",
+   "copies": 6,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-06-04",
+     "to": "2026-08-14",
+     "fee": null,
+     "copies": 6,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20250604003041/https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html",
+     "lastArchive": "https://web.archive.org/web/20260814130451/https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html"
+    }
+   ]
+  },
+  "partner-qatar-airways-privilege-club-visa-infinite-499": {
+   "url": "https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20260814130451",
+   "copies": 6,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-06-04",
+     "to": "2026-08-14",
+     "fee": null,
+     "copies": 6,
+     "textChanges": 5,
+     "archive": "https://web.archive.org/web/20250604003041/https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html",
+     "lastArchive": "https://web.archive.org/web/20260814130451/https://www.qatarairways.com/en/Privilege-Club/our-partners/qatar-airways-privilege-club-credit-cards.html"
+    }
+   ]
+  },
+  "partner-avianca-lifemiles-american-express-card": {
+   "url": "https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20260711085122",
+   "copies": 3,
+   "unreadable": 3,
+   "versions": []
+  },
+  "partner-avianca-lifemiles-american-express-elite-card": {
+   "url": "https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard",
+   "checked": "2026-12-22",
+   "sharedPage": true,
+   "lastCapture": "20260711085122",
+   "copies": 3,
+   "unreadable": 3,
+   "versions": []
+  },
+  "partner-tap-miles-go-american-express-card": {
+   "url": "https://www.flytap.com/en-us/miles-and-go/tap-miles-and-go-american-express-credit-card",
+   "checked": "2026-12-22",
+   "lastCapture": "20261116172433",
+   "copies": 5,
+   "unreadable": 0,
+   "versions": [
+    {
+     "from": "2025-10-08",
+     "to": "2026-11-16",
+     "fee": null,
+     "copies": 5,
+     "textChanges": 2,
+     "archive": "https://web.archive.org/web/20251008225037/https://www.flytap.com/en-us/miles-and-go/tap-miles-and-go-american-express-credit-card",
+     "lastArchive": "https://web.archive.org/web/20261116172433/https://www.flytap.com/en-us/miles-and-go/tap-miles-and-go-american-express-credit-card"
+    }
+   ]
   }
  },
- "about": "Each card page's history from the Internet Archive. versions: runs of archived copies (about one a quarter) that stated the same annual fee, with the dates of the first and last copy, the fee (null if none was found), how many times the benefit wording changed within the run (textChanges: rewording, new dates and welcome offers count too), and links to the first and last archived copy. unreadable: copies that held no terms, usually pages built by scripts.",
- "updated": "2026-12-21"
+ "about": "Each card page's history from the Internet Archive. versions: runs of archived copies (about one a quarter) that stated the same annual fee, with the dates of the first and last copy, the fee (null if none was found), how many times the benefit wording changed within the run (textChanges: rewording, new dates and welcome offers count too), and links to the first and last archived copy. unreadable: copies that held no terms, usually pages built by scripts. outliers: lone copies whose fee matched neither neighbour (usually another card's fee on the page); their fee is ignored.",
+ "updated": "2026-12-22"
 }

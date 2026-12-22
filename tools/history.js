@@ -1,6 +1,7 @@
 // Builds each card's history from the Internet Archive (Wayback Machine): when its benefit text changed,
 // and the annual fee its page stated in each version.
-// Usage: node tools/history.js [--only id,id] [--limit N] [--since YYYY] [--per quarter|month]
+// Usage: node tools/history.js [--only id,id] [--limit N] [--since YYYY] [--per quarter|month] [--rebuild]
+//   --rebuild  regroup the copies already saved in data/history-captures.json, without fetching anything
 // About 10 seconds per archived copy (archive.org is slow and asks for a gentle pace): a card back to 2018 at one
 // copy a quarter takes 5 minutes, all cards about a day. It can be stopped and re-run: fetched copies are kept.
 //
@@ -65,19 +66,43 @@ function feeOf(text) {
   const t = text.replace(/\s+/g, ' ');
   const then = t.match(/annual fee[^.$]{0,60}first year,? then \$(\d[\d,]*)/i) || t.match(/\$0 (?:intro(?:ductory)? )?annual fee[^.]{0,60}then \$(\d[\d,]*)/i);
   if (then) return +then[1].replace(/,/g, '');
-  const fees = [];
+  // The first fee the page states is the card's own; later ones are usually other cards (a cross-sell, a
+  // comparison table, or the issuer's whole card list embedded in the page).
+  let first = null;
   // "$795 annual fee", "annual fee: $95", "The annual fee for the Platinum Card® is $895".
   for (const m of t.matchAll(/\$(\d[\d,]*) annual fee|annual fee(?: is| of|:)? \$(\d[\d,]*)|annual fee for [^.$]{0,60}? is \$(\d[\d,]*)/gi)) {
     const around = t.slice(Math.max(0, m.index - 40), m.index) + m[0];
     if (/authorized|additional|employee|companion/i.test(around)) continue;
-    fees.push(+(m[1] || m[2] || m[3]).replace(/,/g, ''));
+    first = { at: m.index, fee: +(m[1] || m[2] || m[3]).replace(/,/g, '') };
+    break;
   }
-  if (fees.length) return Math.max(...fees);
-  const noFee = [...t.matchAll(/no annual fee(.{0,30})/gi)].filter((m) => !/^\s*(\(\d+\)\s*)?(opens|category|page|credit cards|0% intro|for (companion|authorized|additional|employee))/i.test(m[1]));
-  return noFee.length ? 0 : null;
+  if (first) return first.fee;
+  // No fee in dollars: "No annual fee" or "Annual Fee – None" means $0, unless it's a menu label
+  // ("Credit Cards with No Annual Fee", "No Annual Fee Cards (19)") or about another card.
+  const noFee = [...t.matchAll(/no annual fee(.{0,30})|annual fee\s*[–—-]\s*none/gi)].find((m) => m[1] === undefined || (
+    !/with\s*$/i.test(t.slice(Math.max(0, m.index - 6), m.index)) &&
+    !/^\s*[A-Z][\w ]{0,20}[®™℠]/.test(m[1]) && // a cross-sell: "No annual fee AAdvantage® MileUp® card"
+    !/^\s*\*?\s*(\(\d+\)\s*)?(opens|category|page|cards|(business )?credit cards|low intro|0% intro|[}\/"]|for (companion|authorized|additional|employee))/i.test(m[1])));
+  return noFee ? 0 : null;
 }
 
 (async () => {
+  if (args.includes('--rebuild')) {
+    for (const [id, card] of Object.entries(out.cards)) {
+      if (!caps[id]) continue;
+      // Re-read the fee from copies cached on this machine (sources/wayback), so a better fee reader applies to old copies.
+      if (!card.sharedPage) for (const c of caps[id]) {
+        const file = path.join(root, 'sources', 'wayback', id, `${c.ts}.html`);
+        if (c.readable && fs.existsSync(file)) c.fee = feeOf(toText(fs.readFileSync(file, 'utf8')));
+      }
+      const { versions, outliers } = buildVersions(caps[id], card.url);
+      delete card.outliers;
+      out.cards[id] = { ...card, ...(outliers ? { outliers } : {}), versions };
+    }
+    save();
+    console.log(`Regrouped ${Object.keys(out.cards).length} cards.`);
+    return;
+  }
   let todo = catalog.filter((k) => k.status === 'listed' && !k.program && !/^http:\/\/127/.test(k.url));
   if (only) todo = todo.filter((k) => only.includes(k.id));
   todo = todo.slice(0, limit);
@@ -130,23 +155,12 @@ function feeOf(text) {
       const readable = named && benefits.length >= 80;
       captures.push({ ts, readable, hash: readable ? hash(benefits) : null, fee: readable && perUrl[url] === 1 ? feeOf(text) : null });
     }
-    // Versions: runs of readable copies with the same annual fee. Wording changes inside a run are counted
-    // (textChanges), not split out: pages reword, re-date and swap welcome offers every few months.
-    const versions = [];
-    let lastHash = null;
-    for (const c of captures.filter((c) => c.readable).sort((a, b) => (a.ts < b.ts ? -1 : 1))) {
-      const v = versions[versions.length - 1];
-      const date = `${c.ts.slice(0, 4)}-${c.ts.slice(4, 6)}-${c.ts.slice(6, 8)}`;
-      const archive = `https://web.archive.org/web/${c.ts}/${url}`;
-      // A copy where no fee was found continues the run it's in.
-      if (v && (c.fee == null || c.fee === v.fee)) { v.to = date; v.copies++; if (c.hash !== lastHash) v.textChanges++; v.lastArchive = archive; }
-      else versions.push({ from: date, to: date, fee: c.fee, copies: 1, textChanges: 0, archive, lastArchive: archive });
-      lastHash = c.hash;
-    }
+    const { versions, outliers } = buildVersions(captures, url);
     out.cards[k.id] = {
       url, checked: new Date().toISOString().slice(0, 10), ...(perUrl[url] > 1 ? { sharedPage: true } : {}),
       lastCapture: captures.length ? captures.map((c) => c.ts).sort().pop() : prev.lastCapture || null,
       copies: captures.length, unreadable: captures.filter((c) => !c.readable).length,
+      ...(outliers ? { outliers } : {}),
       versions,
     };
     caps[k.id] = captures;
@@ -157,8 +171,41 @@ function feeOf(text) {
   save();
 })();
 
+// Versions: runs of readable copies with the same annual fee. Wording changes inside a run are counted
+// (textChanges), not split out: pages reword, re-date and swap welcome offers every few months.
+// A lone copy whose fee differs from the copies on both sides (or from its one neighbour, at either end) is
+// usually another card's fee on the page (a cross-sell, a comparison); its fee is ignored and counted in
+// outliers. So a real change shows once two copies in a row agree.
+function buildVersions(captures, url) {
+  const list = captures.filter((c) => c.readable).sort((a, b) => (a.ts < b.ts ? -1 : 1));
+  const feeAt = list.map((c) => c.fee);
+  const withFee = feeAt.map((f, i) => (f == null ? -1 : i)).filter((i) => i >= 0);
+  let outliers = 0;
+  withFee.forEach((i, j) => {
+    const before = j > 0 ? list[withFee[j - 1]].fee : null;
+    const after = j < withFee.length - 1 ? list[withFee[j + 1]].fee : null;
+    const lone = (before == null || before !== list[i].fee) && (after == null || after !== list[i].fee) && (before != null || after != null);
+    if (lone) { feeAt[i] = null; outliers++; }
+  });
+  const versions = [];
+  let lastHash = null;
+  list.forEach((c, i) => {
+    const fee = feeAt[i];
+    const v = versions[versions.length - 1];
+    const date = `${c.ts.slice(0, 4)}-${c.ts.slice(4, 6)}-${c.ts.slice(6, 8)}`;
+    const archive = `https://web.archive.org/web/${c.ts}/${url}`;
+    // A copy where no fee was found continues the run it's in.
+    if (v && (fee == null || v.fee == null || fee === v.fee)) {
+      if (v.fee == null) v.fee = fee;
+      v.to = date; v.copies++; if (c.hash !== lastHash) v.textChanges++; v.lastArchive = archive;
+    } else versions.push({ from: date, to: date, fee, copies: 1, textChanges: 0, archive, lastArchive: archive });
+    lastHash = c.hash;
+  });
+  return { versions, outliers };
+}
+
 function save() {
-  out.about = "Each card page's history from the Internet Archive. versions: runs of archived copies (about one a quarter) that stated the same annual fee, with the dates of the first and last copy, the fee (null if none was found), how many times the benefit wording changed within the run (textChanges: rewording, new dates and welcome offers count too), and links to the first and last archived copy. unreadable: copies that held no terms, usually pages built by scripts.";
+  out.about = "Each card page's history from the Internet Archive. versions: runs of archived copies (about one a quarter) that stated the same annual fee, with the dates of the first and last copy, the fee (null if none was found), how many times the benefit wording changed within the run (textChanges: rewording, new dates and welcome offers count too), and links to the first and last archived copy. unreadable: copies that held no terms, usually pages built by scripts. outliers: lone copies whose fee matched neither neighbour (usually another card's fee on the page); their fee is ignored.";
   out.updated = new Date().toISOString().slice(0, 10);
   fs.writeFileSync(outFile, JSON.stringify(out, null, 1) + '\n');
   fs.writeFileSync(capFile, JSON.stringify(caps) + '\n');
