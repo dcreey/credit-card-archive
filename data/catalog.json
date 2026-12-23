@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "method": "Cards linked from each issuer's own 'all cards' pages today, rendered in headless Chrome. 'listed' means the issuer lists it now; 'not listed' means it was listed on an earlier run and has since disappeared.",
   "cards": [
     {
@@ -10,7 +10,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -21,7 +21,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -32,7 +32,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -43,7 +43,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -54,7 +54,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -65,7 +65,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -76,7 +76,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -87,7 +87,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -98,7 +98,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -109,7 +109,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -120,7 +120,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -131,7 +131,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -142,7 +142,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -153,7 +153,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -164,7 +164,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -175,7 +175,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -186,7 +186,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -197,7 +197,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -208,7 +208,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -219,7 +219,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -230,7 +230,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -241,7 +241,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -252,7 +252,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -263,7 +263,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -274,7 +274,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -285,7 +285,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -296,7 +296,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -307,84 +307,40 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
-      "id": "amex-business-hilton-honors",
+      "id": "amex-business-american-express-blue-business-amex",
       "issuer": "American Express",
-      "name": "Hilton Honors Business Card",
-      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors",
+      "name": "American Express Blue Business Credit Card",
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-credit-card-amex",
       "business": true,
       "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "details": false
     },
     {
-      "id": "barclays-cards-wyndham-rewards-earner-business-card",
-      "issuer": "Barclays",
-      "name": "Wyndham Rewards Earner® Business Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card",
+      "id": "amex-business-hilton-honors-american-express-business-amex",
+      "issuer": "American Express",
+      "name": "Hilton Honors American Express Business Credit Card",
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors-american-express-business-credit-card-amex",
       "business": true,
       "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "details": false
     },
     {
-      "id": "barclays-cards-athleta-encore-mastercard",
+      "id": "barclays-cards-lufthansa-miles-more-world-elite-mastercard",
       "issuer": "Barclays",
-      "name": "Athleta Encore Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/athleta-encore-mastercard",
+      "name": "Miles & More® World Elite Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-old-navy-encore-mastercard",
-      "issuer": "Barclays",
-      "name": "Old Navy Encore Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-jetblue-business-card",
-      "issuer": "Barclays",
-      "name": "JetBlue Business Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-banana-republic-encore-mastercard",
-      "issuer": "Barclays",
-      "name": "Banana Republic Encore Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-carnival-rewards-mastercard",
-      "issuer": "Barclays",
-      "name": "Carnival Rewards Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -395,62 +351,18 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
-      "id": "barclays-cards-emirates-skywards-rewards-world-elite-mastercard",
+      "id": "barclays-cards-old-navy-encore-mastercard",
       "issuer": "Barclays",
-      "name": "Emirates Skywards Rewards World Elite Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard",
+      "name": "Old Navy Encore Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-jetblue-premier-card",
-      "issuer": "Barclays",
-      "name": "JetBlue Premier Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-wyndham-rewards-earner-plus-card",
-      "issuer": "Barclays",
-      "name": "Wyndham Rewards Earner® Plus Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-lufthansa-miles-more-world-elite-mastercard",
-      "issuer": "Barclays",
-      "name": "Miles & More® World Elite Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-gap-encore-mastercard",
-      "issuer": "Barclays",
-      "name": "Gap Encore Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/gap-encore-mastercard",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -461,18 +373,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-breeze-airways",
-      "issuer": "Barclays",
-      "name": "Breeze Easy® Visa® Credit Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -483,29 +384,40 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
-      "id": "barclays-cards-upromise-world-mastercard",
+      "id": "barclays-cards-emirates-skywards-rewards-world-elite-mastercard",
       "issuer": "Barclays",
-      "name": "Upromise® World Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard",
+      "name": "Emirates Skywards Rewards World Elite Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
-      "id": "barclays-cards-frontier-airlines-world-mastercard",
+      "id": "barclays-cards-wyndham-rewards-earner-plus-card",
       "issuer": "Barclays",
-      "name": "Frontier Airlines World Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard",
+      "name": "Wyndham Rewards Earner® Plus Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-jetblue-premier-card",
+      "issuer": "Barclays",
+      "name": "JetBlue Premier Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -516,40 +428,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-wyndham-rewards-earner-card",
-      "issuer": "Barclays",
-      "name": "Wyndham Rewards Earner® Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-general-motors",
-      "issuer": "Barclays",
-      "name": "GM Rewards Mastercard®",
-      "url": "https://cards.barclaycardus.com/banking/cards/general-motors",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "barclays-cards-jetblue-card",
-      "issuer": "Barclays",
-      "name": "JetBlue Card",
-      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-card",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -560,7 +439,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -571,7 +450,139 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-upromise-world-mastercard",
+      "issuer": "Barclays",
+      "name": "Upromise® World Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-athleta-encore-mastercard",
+      "issuer": "Barclays",
+      "name": "Athleta Encore Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/athleta-encore-mastercard",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-general-motors",
+      "issuer": "Barclays",
+      "name": "GM Rewards Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/general-motors",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-gap-encore-mastercard",
+      "issuer": "Barclays",
+      "name": "Gap Encore Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/gap-encore-mastercard",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-carnival-rewards-mastercard",
+      "issuer": "Barclays",
+      "name": "Carnival Rewards Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-frontier-airlines-world-mastercard",
+      "issuer": "Barclays",
+      "name": "Frontier Airlines World Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-banana-republic-encore-mastercard",
+      "issuer": "Barclays",
+      "name": "Banana Republic Encore Mastercard®",
+      "url": "https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-wyndham-rewards-earner-business-card",
+      "issuer": "Barclays",
+      "name": "Wyndham Rewards Earner® Business Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-wyndham-rewards-earner-card",
+      "issuer": "Barclays",
+      "name": "Wyndham Rewards Earner® Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-breeze-airways",
+      "issuer": "Barclays",
+      "name": "Breeze Easy® Visa® Credit Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-jetblue-card",
+      "issuer": "Barclays",
+      "name": "JetBlue Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-card",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "barclays-cards-jetblue-business-card",
+      "issuer": "Barclays",
+      "name": "JetBlue Business Card",
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -582,7 +593,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -593,7 +604,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -604,7 +615,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -615,7 +626,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -626,7 +637,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -637,7 +648,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -648,7 +659,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -659,7 +670,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -670,7 +681,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -681,7 +692,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -692,7 +703,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -703,7 +714,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -714,7 +725,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -725,7 +736,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -736,7 +747,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -747,7 +758,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -758,7 +769,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -769,7 +780,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -780,7 +791,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -791,7 +802,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -802,7 +813,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -813,7 +824,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -824,7 +835,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -835,7 +846,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -846,7 +857,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -857,7 +868,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -868,7 +879,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -879,7 +890,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -890,7 +901,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -901,7 +912,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -912,7 +923,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -923,7 +934,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -934,7 +945,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -945,7 +956,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -956,7 +967,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -967,7 +978,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -978,7 +989,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -989,7 +1000,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1000,95 +1011,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-t-mobile",
-      "issuer": "Capital One",
-      "name": "T-Mobile Visa",
-      "url": "https://www.capitalone.com/credit-cards/t-mobile",
-      "business": false,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-spark-cash-plus",
-      "issuer": "Capital One",
-      "name": "Spark 2% Cash Plus Card",
-      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-spark-cash",
-      "issuer": "Capital One",
-      "name": "Spark 2% Cash Credit Card",
-      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-spark-cash-select",
-      "issuer": "Capital One",
-      "name": "Spark 1.5% Cash Select Credit Card",
-      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-spark-classic",
-      "issuer": "Capital One",
-      "name": "Spark 1% Classic Credit Card",
-      "url": "https://www.capitalone.com/small-business/credit-cards/spark-classic",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-venture-business",
-      "issuer": "Capital One",
-      "name": "Venture Business Credit Card",
-      "url": "https://www.capitalone.com/small-business/credit-cards/venture-business",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-ventureone-business",
-      "issuer": "Capital One",
-      "name": "VentureOne Business Credit Card",
-      "url": "https://www.capitalone.com/small-business/credit-cards/ventureone-business",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "details": true
-    },
-    {
-      "id": "capitalone-club-business",
-      "issuer": "Capital One",
-      "name": "Club Business Card",
-      "url": "https://www.capitalone.com/credit-cards/club-business",
-      "business": true,
-      "status": "listed",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1099,29 +1022,29 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
       "id": "capitalone-venture-x",
       "issuer": "Capital One",
-      "name": "Venture X",
+      "name": "Venture X Rewards",
       "url": "https://www.capitalone.com/credit-cards/venture-x",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
       "id": "capitalone-venture",
       "issuer": "Capital One",
-      "name": "Venture",
+      "name": "Venture Rewards",
       "url": "https://www.capitalone.com/credit-cards/venture",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1132,29 +1055,29 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
       "id": "capitalone-quicksilver",
       "issuer": "Capital One",
-      "name": "Quicksilver",
+      "name": "Quicksilver Rewards",
       "url": "https://www.capitalone.com/credit-cards/quicksilver",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
       "id": "capitalone-savor",
       "issuer": "Capital One",
-      "name": "Savor",
+      "name": "Savor Rewards",
       "url": "https://www.capitalone.com/credit-cards/savor",
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1165,7 +1088,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1176,7 +1099,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1187,7 +1110,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1198,7 +1121,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1209,7 +1132,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1220,7 +1143,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1231,7 +1154,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1242,7 +1165,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1253,7 +1176,18 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-t-mobile",
+      "issuer": "Capital One",
+      "name": "T-Mobile Visa",
+      "url": "https://www.capitalone.com/credit-cards/t-mobile",
+      "business": false,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1264,7 +1198,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1275,7 +1209,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1286,7 +1220,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1297,7 +1231,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1308,7 +1242,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1319,7 +1253,73 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-spark-cash-plus",
+      "issuer": "Capital One",
+      "name": "Spark 2% Cash Plus Card",
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-spark-cash",
+      "issuer": "Capital One",
+      "name": "Spark 2% Cash Credit Card",
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-spark-cash-select",
+      "issuer": "Capital One",
+      "name": "Spark 1.5% Cash Select",
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-spark-classic",
+      "issuer": "Capital One",
+      "name": "Spark 1% Classic Credit Card",
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-classic",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-venture-business",
+      "issuer": "Capital One",
+      "name": "Venture Business Credit Card",
+      "url": "https://www.capitalone.com/small-business/credit-cards/venture-business",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-ventureone-business",
+      "issuer": "Capital One",
+      "name": "VentureOne Business Credit Card",
+      "url": "https://www.capitalone.com/small-business/credit-cards/ventureone-business",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1330,7 +1330,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -1341,7 +1341,18 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "details": true
+    },
+    {
+      "id": "capitalone-club-business",
+      "issuer": "Capital One",
+      "name": "Club Business Card",
+      "url": "https://www.capitalone.com/credit-cards/club-business",
+      "business": true,
+      "status": "listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1352,7 +1363,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1363,7 +1374,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -1375,7 +1386,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1386,7 +1397,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1397,7 +1408,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1408,7 +1419,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1419,7 +1430,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1430,7 +1441,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1441,7 +1452,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1452,7 +1463,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1463,7 +1474,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1474,7 +1485,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1485,7 +1496,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1496,7 +1507,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1507,7 +1518,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1518,7 +1529,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1529,7 +1540,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1540,7 +1551,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1551,7 +1562,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1562,7 +1573,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1573,7 +1584,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1584,7 +1595,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1595,7 +1606,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1606,7 +1617,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1617,7 +1628,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1628,7 +1639,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1639,7 +1650,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1650,7 +1661,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1661,7 +1672,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1672,7 +1683,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1683,7 +1694,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1694,7 +1705,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1705,7 +1716,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1716,7 +1727,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1727,7 +1738,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1738,7 +1749,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1749,7 +1760,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1760,7 +1771,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1771,7 +1782,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1782,7 +1793,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1793,7 +1804,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1804,7 +1815,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1815,7 +1826,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1826,7 +1837,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1837,7 +1848,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1848,7 +1859,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1859,7 +1870,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1870,7 +1881,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1881,7 +1892,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1892,7 +1903,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1903,7 +1914,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1914,7 +1925,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1925,7 +1936,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1936,7 +1947,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1947,7 +1958,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1958,7 +1969,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1969,7 +1980,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1980,7 +1991,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -1991,7 +2002,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2002,7 +2013,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2013,7 +2024,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2024,7 +2035,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2035,7 +2046,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -2046,7 +2057,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2057,7 +2068,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2068,7 +2079,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2079,7 +2090,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2090,7 +2101,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2101,7 +2112,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2112,7 +2123,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2123,7 +2134,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2134,7 +2145,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2145,7 +2156,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2156,7 +2167,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2167,7 +2178,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2178,7 +2189,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2189,7 +2200,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2200,7 +2211,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2211,7 +2222,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2222,7 +2233,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2233,7 +2244,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2244,7 +2255,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2255,7 +2266,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2266,7 +2277,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2277,7 +2288,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2288,7 +2299,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2299,7 +2310,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2310,7 +2321,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2321,7 +2332,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2332,7 +2343,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2343,7 +2354,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2354,7 +2365,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2365,7 +2376,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2376,7 +2387,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2387,7 +2398,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2398,7 +2409,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2409,7 +2420,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2420,7 +2431,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2432,7 +2443,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2444,7 +2455,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2456,7 +2467,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2468,7 +2479,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2480,7 +2491,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2492,7 +2503,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2504,7 +2515,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2516,7 +2527,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2528,7 +2539,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2540,7 +2551,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2552,7 +2563,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2564,7 +2575,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2576,7 +2587,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2588,7 +2599,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "program": true
     },
@@ -2600,7 +2611,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2611,7 +2622,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2622,7 +2633,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2633,7 +2644,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2644,7 +2655,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2655,7 +2666,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2666,7 +2677,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2677,7 +2688,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2688,7 +2699,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2699,7 +2710,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2710,7 +2721,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2721,7 +2732,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2732,7 +2743,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2743,7 +2754,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2754,7 +2765,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2765,7 +2776,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2776,7 +2787,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2787,7 +2798,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2798,7 +2809,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2809,7 +2820,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2820,7 +2831,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -2831,7 +2842,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2842,7 +2853,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2853,7 +2864,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2864,7 +2875,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2875,7 +2886,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2886,7 +2897,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -2897,7 +2908,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -2908,7 +2919,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false,
       "storeOnly": true
     },
@@ -2920,7 +2931,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true,
       "storeOnly": true
     },
@@ -2932,7 +2943,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true,
       "storeOnly": true
     },
@@ -2944,7 +2955,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true,
       "storeOnly": true
     },
@@ -2956,7 +2967,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2967,7 +2978,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -2978,7 +2989,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -2989,7 +3000,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3000,7 +3011,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3011,7 +3022,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3022,7 +3033,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3033,7 +3044,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3044,7 +3055,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3055,7 +3066,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3066,7 +3077,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3077,7 +3088,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3088,7 +3099,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3099,7 +3110,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3110,7 +3121,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3121,7 +3132,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3132,7 +3143,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3143,7 +3154,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3154,7 +3165,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3165,7 +3176,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3176,7 +3187,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3187,7 +3198,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3198,7 +3209,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3209,7 +3220,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3220,7 +3231,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3231,7 +3242,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3242,7 +3253,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3253,7 +3264,7 @@
       "business": true,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3264,7 +3275,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3275,7 +3286,7 @@
       "business": false,
       "status": "listed",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3287,7 +3298,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -3299,7 +3310,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3311,7 +3322,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3323,7 +3334,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -3335,7 +3346,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -3347,7 +3358,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -3359,7 +3370,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true,
       "storeOnly": true
     },
@@ -3372,7 +3383,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3384,7 +3395,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3396,7 +3407,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3408,7 +3419,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": false
     },
     {
@@ -3420,7 +3431,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3432,7 +3443,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3444,7 +3455,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3456,7 +3467,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3468,7 +3479,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3480,7 +3491,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3492,7 +3503,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3504,7 +3515,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3516,7 +3527,7 @@
       "status": "listed",
       "source": "card's own page",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "details": true
     },
     {
@@ -3562,6 +3573,17 @@
       "closed": "2025-10",
       "note": "Closed to new applicants in October 2025; cardholders moved to Citi AAdvantage cards in 2026. No longer on Barclays' card list.",
       "details": false
+    },
+    {
+      "id": "amex-business-hilton-honors",
+      "issuer": "American Express",
+      "name": "Hilton Honors Business Card",
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors",
+      "business": true,
+      "status": "not listed",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "details": true
     }
   ]
 }
