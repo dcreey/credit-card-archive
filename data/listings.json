@@ -1,0 +1,366 @@
+{
+ "about": "Each issuer's all-cards page, as read by tools/discover.js. failed: the page returned far fewer cards than last time, so the previous list was kept.",
+ "issuers": {
+  "fifththird": {
+   "checked": "2026-12-22T23:24:31.547Z",
+   "status": "ok",
+   "found": 14,
+   "previous": 14,
+   "pages": [
+    "https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards.html"
+   ],
+   "note": ""
+  },
+  "huntington": {
+   "checked": "2026-12-22T23:24:35.660Z",
+   "status": "ok",
+   "found": 7,
+   "previous": 7,
+   "pages": [
+    "https://www.huntington.com/Personal/credit-cards"
+   ],
+   "note": ""
+  },
+  "keybank": {
+   "checked": "2026-12-22T23:24:39.163Z",
+   "status": "ok",
+   "found": 8,
+   "previous": 8,
+   "pages": [
+    "https://www.key.com/personal/credit-cards/compare-credit-cards.html"
+   ],
+   "note": ""
+  },
+  "regions": {
+   "checked": "2026-12-22T23:24:39.865Z",
+   "status": "failed",
+   "found": 0,
+   "previous": 18,
+   "pages": [
+    "https://www.regions.com/personal-banking/credit-cards"
+   ],
+   "note": "found 0 card links, down from 18; kept the previous list"
+  },
+  "mtb": {
+   "checked": "2026-12-22T23:24:44.215Z",
+   "status": "ok",
+   "found": 11,
+   "previous": 11,
+   "pages": [
+    "https://www3.mtb.com/personal/credit-cards"
+   ],
+   "note": ""
+  },
+  "bmo": {
+   "checked": "2026-12-22T23:24:47.289Z",
+   "status": "ok",
+   "found": 57,
+   "previous": 57,
+   "pages": [
+    "https://www.bmo.com/en-us/main/personal/credit-cards/"
+   ],
+   "note": ""
+  },
+  "santander": {
+   "checked": "2026-12-22T23:24:50.364Z",
+   "status": "ok",
+   "found": 3,
+   "previous": 3,
+   "pages": [
+    "https://www.santanderbank.com/personal/credit-cards"
+   ],
+   "note": ""
+  },
+  "fnbo": {
+   "checked": "2026-12-22T23:24:53.664Z",
+   "status": "ok",
+   "found": 6,
+   "previous": 6,
+   "pages": [
+    "https://www.fnbo.com/credit-cards/"
+   ],
+   "note": ""
+  },
+  "firsttech": {
+   "checked": "2026-12-22T23:24:56.372Z",
+   "status": "ok",
+   "found": 2,
+   "previous": 2,
+   "pages": [
+    "https://www.firsttechfed.com/credit-cards"
+   ],
+   "note": ""
+  },
+  "becu": {
+   "checked": "2026-12-22T23:25:00.779Z",
+   "status": "ok",
+   "found": 15,
+   "previous": 15,
+   "pages": [
+    "https://www.becu.org/everyday-banking/credit-cards"
+   ],
+   "note": ""
+  },
+  "schoolsfirst": {
+   "checked": "2026-12-22T23:25:02.300Z",
+   "status": "ok",
+   "found": 6,
+   "previous": 6,
+   "pages": [
+    "https://www.schoolsfirstfcu.org/credit-cards"
+   ],
+   "note": ""
+  },
+  "golden1": {
+   "checked": "2026-12-22T23:25:05.397Z",
+   "status": "ok",
+   "found": 21,
+   "previous": 21,
+   "pages": [
+    "https://www.golden1.com/credit-cards"
+   ],
+   "note": ""
+  },
+  "bread": {
+   "checked": "2026-12-22T23:25:07.056Z",
+   "status": "ok",
+   "found": 3,
+   "previous": 3,
+   "pages": [
+    "https://www.breadfinancial.com/en/consumers/products/credit-cards.html"
+   ],
+   "note": ""
+  },
+  "synchronymc": {
+   "checked": "2026-12-22T23:25:10.594Z",
+   "status": "ok",
+   "found": 5,
+   "previous": 5,
+   "pages": [
+    "https://www.synchrony.com/financing/synchrony-mastercards"
+   ],
+   "note": ""
+  },
+  "imprint": {
+   "checked": "2026-12-22T23:25:12.060Z",
+   "status": "ok",
+   "found": 15,
+   "previous": 15,
+   "pages": [
+    "https://imprint.co/partners"
+   ],
+   "note": ""
+  },
+  "alliant": {
+   "checked": "2026-12-22T23:25:13.394Z",
+   "status": "ok",
+   "found": 0,
+   "previous": 0,
+   "pages": [
+    "https://www.alliantcreditunion.org/bank/credit-cards"
+   ],
+   "note": ""
+  },
+  "chase": {
+   "checked": "2026-12-22T23:25:18.985Z",
+   "status": "ok",
+   "found": 52,
+   "previous": 52,
+   "pages": [
+    "https://creditcards.chase.com/all-credit-cards",
+    "https://creditcards.chase.com/business-credit-cards"
+   ],
+   "note": ""
+  },
+  "amex": {
+   "checked": "2026-12-22T23:28:04.706Z",
+   "status": "ok",
+   "found": 34,
+   "previous": 24,
+   "pages": [
+    "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/",
+    "https://www.americanexpress.com/us/credit-cards/",
+    "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+   ],
+   "note": ""
+  },
+  "citi": {
+   "checked": "2026-12-22T23:28:34.812Z",
+   "status": "ok",
+   "found": 23,
+   "previous": 23,
+   "pages": [
+    "https://www.citi.com/credit-cards/compare/view-all-credit-cards"
+   ],
+   "note": ""
+  },
+  "capitalone": {
+   "checked": "2026-12-22T23:28:55.731Z",
+   "status": "ok",
+   "found": 49,
+   "previous": 49,
+   "pages": [
+    "https://www.capitalone.com/credit-cards/compare/",
+    "https://www.capitalone.com/credit-cards/cash-back/",
+    "https://www.capitalone.com/credit-cards/travel-and-miles/",
+    "https://www.capitalone.com/credit-cards/fair-and-building/",
+    "https://www.capitalone.com/credit-cards/students/",
+    "https://www.capitalone.com/small-business/credit-cards/"
+   ],
+   "note": ""
+  },
+  "bofa": {
+   "checked": "2026-12-22T23:28:59.792Z",
+   "status": "ok",
+   "found": 22,
+   "previous": 22,
+   "pages": [
+    "https://www.bankofamerica.com/credit-cards/"
+   ],
+   "note": ""
+  },
+  "wellsfargo": {
+   "checked": "2026-12-22T23:29:03.578Z",
+   "status": "ok",
+   "found": 8,
+   "previous": 8,
+   "pages": [
+    "https://creditcards.wellsfargo.com/"
+   ],
+   "note": ""
+  },
+  "usbank": {
+   "checked": "2026-12-22T23:29:14.659Z",
+   "status": "ok",
+   "found": 22,
+   "previous": 22,
+   "pages": [
+    "https://www.usbank.com/credit-cards.html",
+    "https://www.usbank.com/credit-cards/co-branded-credit-cards.html",
+    "https://www.usbank.com/business-banking/business-credit-cards.html"
+   ],
+   "note": ""
+  },
+  "discover": {
+   "checked": "2026-12-22T23:29:20.504Z",
+   "status": "ok",
+   "found": 19,
+   "previous": 19,
+   "pages": [
+    "https://www.discover.com/credit-cards/",
+    "https://www.discover.com/credit-cards/secured-credit-card/"
+   ],
+   "note": ""
+  },
+  "barclays": {
+   "checked": "2026-12-22T23:29:22.834Z",
+   "status": "ok",
+   "found": 26,
+   "previous": 26,
+   "pages": [
+    "https://cards.barclaycardus.com/banking/cards/"
+   ],
+   "note": ""
+  },
+  "pnc": {
+   "checked": "2026-12-22T23:29:28.561Z",
+   "status": "ok",
+   "found": 7,
+   "previous": 7,
+   "pages": [
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards.html"
+   ],
+   "note": ""
+  },
+  "truist": {
+   "checked": "2026-12-22T23:29:30.631Z",
+   "status": "ok",
+   "found": 6,
+   "previous": 6,
+   "pages": [
+    "https://www.truist.com/credit-cards"
+   ],
+   "note": ""
+  },
+  "td": {
+   "checked": "2026-12-22T23:29:34.631Z",
+   "status": "ok",
+   "found": 20,
+   "previous": 20,
+   "pages": [
+    "https://www.td.com/us/en/personal-banking/credit-cards"
+   ],
+   "note": ""
+  },
+  "navyfederal": {
+   "checked": "2026-12-22T23:29:37.466Z",
+   "status": "ok",
+   "found": 11,
+   "previous": 11,
+   "pages": [
+    "https://www.navyfederal.org/loans-cards/credit-cards.html"
+   ],
+   "note": ""
+  },
+  "usaa": {
+   "checked": "2026-12-22T23:29:40.609Z",
+   "status": "ok",
+   "found": 0,
+   "previous": 0,
+   "pages": [
+    "https://www.usaa.com/banking/credit-cards/"
+   ],
+   "note": ""
+  },
+  "penfed": {
+   "checked": "2026-12-22T23:29:46.354Z",
+   "status": "ok",
+   "found": 9,
+   "previous": 9,
+   "pages": [
+    "https://www.penfed.org/credit-cards"
+   ],
+   "note": ""
+  },
+  "citizens": {
+   "checked": "2026-12-22T23:29:49.673Z",
+   "status": "ok",
+   "found": 5,
+   "previous": 5,
+   "pages": [
+    "https://www.citizensbank.com/credit-cards/overview.aspx"
+   ],
+   "note": ""
+  },
+  "creditone": {
+   "checked": "2026-12-22T23:29:52.303Z",
+   "status": "ok",
+   "found": 12,
+   "previous": 12,
+   "pages": [
+    "https://www.creditonebank.com/credit-cards"
+   ],
+   "note": ""
+  },
+  "cardless": {
+   "checked": "2026-12-22T23:29:54.310Z",
+   "status": "ok",
+   "found": 6,
+   "previous": 6,
+   "pages": [
+    "https://www.cardless.com/"
+   ],
+   "note": ""
+  },
+  "synchrony": {
+   "checked": "2026-12-22T23:29:57.811Z",
+   "status": "ok",
+   "found": 107,
+   "previous": 105,
+   "pages": [
+    "https://www.synchrony.com/credit-cards"
+   ],
+   "note": ""
+  }
+ }
+}

@@ -775,5 +775,15 @@
       "Service of legal documents"
     ],
     "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/sitesearch",
+    "texts": [],
+    "from": "https://www.synchrony.com/credit-cards"
+  },
+  {
+    "url": "https://www.synchrony.com/akam/13/3e9c0be6",
+    "texts": [],
+    "from": "https://www.synchrony.com/credit-cards"
   }
 ]

@@ -1,9 +1,24 @@
 [
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
+    "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
     "texts": [
-      "Wyndham Rewards Earner ® Business Card Earn up to 45,000 bonus points $149 Annual fee",
-      "Wyndham Rewards Earner ® Business Card",
+      "Emirates Skywards Premium World Elite Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard/",
+    "texts": [
+      "AARP ® Travel Rewards Mastercard ® from Barclays",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard/",
+    "texts": [
+      "RCI ® Elite Rewards ® World Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
@@ -17,73 +32,9 @@
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard/",
-    "texts": [
-      "Old Navy Encore Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/",
-    "texts": [
-      "JetBlue Business Card",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard/",
-    "texts": [
-      "Banana Republic Encore Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/",
-    "texts": [
-      "Carnival Rewards Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
-    "texts": [
-      "JetBlue Plus Card",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
-    "texts": [
-      "Emirates Skywards Rewards World Elite Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
-    "texts": [
-      "JetBlue Premier Card",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
     "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
     "texts": [
       "Wyndham Rewards Earner ® Plus Card",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/",
-    "texts": [
-      "Miles & More ® World Elite Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
@@ -97,49 +48,17 @@
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
+    "url": "https://cards.barclaycardus.com/banking/cards/old-navy-encore-mastercard/",
     "texts": [
-      "Emirates Skywards Premium World Elite Mastercard ®",
+      "Old Navy Encore Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
+    "url": "https://cards.barclaycardus.com/banking/cards/capital-vacations/",
     "texts": [
-      "Breeze Easy ® Visa ® Credit Card",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard/",
-    "texts": [
-      "Barnes & Noble Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard/",
-    "texts": [
-      "Upromise ® World Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
-    "texts": [
-      "Frontier Airlines World Mastercard ®",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card/",
-    "texts": [
-      "Wyndham Rewards Earner ® Premier Card",
+      "Capital Vacations ® World Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
@@ -154,9 +73,33 @@
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/general-motors/",
+    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
     "texts": [
-      "GM Rewards Mastercard ®",
+      "JetBlue Plus Card",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
+    "texts": [
+      "Breeze Easy ® Visa ® Credit Card",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/general-motors-business/",
+    "texts": [
+      "GM Business Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
+    "texts": [
+      "Emirates Skywards Rewards World Elite Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
@@ -171,25 +114,90 @@
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/capital-vacations/",
+    "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
     "texts": [
-      "Capital Vacations ® World Mastercard ®",
+      "Frontier Airlines World Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard/",
+    "url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/",
     "texts": [
-      "RCI ® Elite Rewards ® World Mastercard ®",
+      "Miles & More ® World Elite Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
   },
   {
-    "url": "https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard/",
+    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
     "texts": [
-      "AARP ® Travel Rewards Mastercard ® from Barclays",
+      "JetBlue Premier Card",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard/",
+    "texts": [
+      "Upromise ® World Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/banana-republic-encore-mastercard/",
+    "texts": [
+      "Banana Republic Encore Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card/",
+    "texts": [
+      "Wyndham Rewards Earner ® Premier Card",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
+    "texts": [
+      "Wyndham Rewards Earner ® Business Card Earn up to 45,000 bonus points $149 Annual fee",
+      "Wyndham Rewards Earner ® Business Card",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/general-motors/",
+    "texts": [
+      "GM Rewards Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/",
+    "texts": [
+      "Carnival Rewards Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard/",
+    "texts": [
+      "Barnes & Noble Mastercard ®",
+      "Learn more"
+    ],
+    "from": "https://cards.barclaycardus.com/banking/cards/"
+  },
+  {
+    "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/",
+    "texts": [
+      "JetBlue Business Card",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
@@ -198,14 +206,6 @@
     "url": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard/",
     "texts": [
       "AARP ® Essential Rewards Mastercard ® from Barclays",
-      "Learn more"
-    ],
-    "from": "https://cards.barclaycardus.com/banking/cards/"
-  },
-  {
-    "url": "https://cards.barclaycardus.com/banking/cards/general-motors-business/",
-    "texts": [
-      "GM Business Mastercard ®",
       "Learn more"
     ],
     "from": "https://cards.barclaycardus.com/banking/cards/"
