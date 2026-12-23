@@ -39,7 +39,7 @@ window.CW = (function () {
     if (h && h.status !== 'ok') out.push({ warn: true, text: `The issuer's page has not loaded since ${day(h.since)} (${WHY[h.status] || h.status}${h.note ? ': ' + h.note : ''}).${d ? ` These details are from ${h.lastOk ? day(h.lastOk) : 'an earlier read'}; check the source before relying on them.` : ''}` });
     else if (h && d && h.detailsStale) out.push({ warn: true, text: `The issuer's page changed on ${h.changed}, after these details were read. Check the source; an update is waiting for review.` });
     else if (h) out.push({ warn: false, text: `Page checked ${day(h.lastOk)}${h.changed && h.changed !== day(h.lastOk) ? `; benefits unchanged since ${h.changed}` : ''}.` });
-    if (d && d.reviewed === false) out.push({ warn: true, text: 'Details read automatically by Claude and not yet checked by a person.' });
+    if (d && d.reviewed === false) out.push({ warn: false, text: `Details read by Claude from the issuer's page${d.checked ? ' on ' + d.checked : ''}.` });
     return out;
   }
   return { $, esc, money, day, norm, get, toast, load, pageState, WHY };

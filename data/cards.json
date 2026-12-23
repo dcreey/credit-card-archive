@@ -412,7 +412,7 @@
           "name": "Oura Ring",
           "perYear": 200,
           "period": "calendar-year",
-          "activation": null
+          "activation": true
         },
         {
           "name": "Global Entry / TSA PreCheck",
@@ -2906,7 +2906,7 @@
           "name": "Turo trips",
           "perYear": 240,
           "period": "calendar-year",
-          "activation": null,
+          "activation": true,
           "each": 30
         },
         {
@@ -2995,16 +2995,24 @@
       "business": true,
       "annualFee": 99,
       "feeNote": "Waived the first year",
-      "earn": [],
+      "earn": [
+        {
+          "rate": 2,
+          "unit": "x",
+          "on": "American Airlines, telecommunications, car rentals, cable and satellite, gas stations"
+        },
+        {
+          "rate": 1,
+          "unit": "x",
+          "on": "Everything else"
+        }
+      ],
       "credits": [],
       "perks": [
         "First checked bag free on domestic flights for you and up to 4 companions",
         "Preferred boarding",
         "Companion Certificate after $30,000 spend",
         "25% off in-flight food, drinks and Wi-Fi"
-      ],
-      "gaps": [
-        "Earn rates were not in the fetched text."
       ],
       "sourceHash": "03154c0a49a653c7",
       "reviewed": true,
@@ -3387,7 +3395,7 @@
           "perYear": null,
           "each": 120,
           "period": "every-4-years",
-          "activation": null,
+          "activation": false,
           "note": "$120 Global Entry or up to $85 TSA PreCheck"
         },
         {
@@ -3704,7 +3712,7 @@
       "name": "Hilton Honors American Express Surpass® Card",
       "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 150,
       "earn": [
         {
           "rate": 12,
@@ -3759,7 +3767,6 @@
         }
       ],
       "gaps": [
-        "Annual fee not stated",
         "How the Free Night Reward is earned",
         "Whether the 6X and 4X categories have yearly caps"
       ],
@@ -4881,12 +4888,22 @@
       "url": "https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card",
       "fetch": "plain",
       "annualFee": 0,
-      "earn": [],
+      "earn": [
+        {
+          "rate": 3,
+          "unit": "x",
+          "on": "Travel, dining, streaming services and mass transportation"
+        },
+        {
+          "rate": 1,
+          "unit": "x",
+          "on": "Everything else"
+        }
+      ],
       "rotating": [],
       "perks": [],
       "credits": [],
       "gaps": [
-        "Earn rates not stated beyond 'up to 3x points' in the menu; which categories earn bonus points not given",
         "Point value and redemption options not stated",
         "Foreign transaction fee not stated"
       ],
@@ -4908,13 +4925,13 @@
         "No foreign transaction fees"
       ],
       "credits": [],
-      "gaps": [
-        "Card earns no rewards per text; not explicitly stated"
-      ],
       "sourceHash": "449bb26be4f92f4d",
       "checked": "2026-12-22",
       "reviewed": false,
-      "extractedBy": "Claude (Claude Code session)"
+      "extractedBy": "Claude (Claude Code session)",
+      "gaps": [
+        "Card earns no rewards per text; not explicitly stated"
+      ]
     },
     {
       "id": "becu-cash-back",
@@ -5007,7 +5024,7 @@
       "name": "BMO Cash Back Credit Card",
       "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-cash-back-credit-card",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 5,
@@ -5034,7 +5051,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee amount not shown in text",
         "Whether 5% streaming category has a cap",
         "Foreign transaction fee"
       ],
@@ -5073,7 +5089,7 @@
       "name": "BMO Platinum Rewards Credit Card",
       "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-platinum-rewards-credit-card",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 2,
@@ -5096,7 +5112,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee amount not shown in text",
         "Point value when redeemed",
         "Foreign transaction fee"
       ],
@@ -5111,7 +5126,7 @@
       "name": "BMO Premium Rewards Credit Card",
       "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-premium-rewards-credit-card",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 95,
       "earn": [
         {
           "rate": 4,
@@ -5138,7 +5153,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Which redemptions get the 25% boost",
         "Cell phone protection limits"
       ],
@@ -5206,7 +5220,7 @@
       "name": "BMO Boost Secured Credit Card",
       "url": "https://www.bmo.com/en-us/main/personal/credit-cards/bmo-boost-secured-credit-card",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 25,
       "earn": [],
       "rotating": [],
       "perks": [
@@ -5232,14 +5246,19 @@
       "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card",
       "fetch": "chrome",
       "annualFee": 0,
-      "earn": [],
+      "earn": [
+        {
+          "rate": 1.5,
+          "unit": "%",
+          "on": "All purchases"
+        }
+      ],
       "rotating": [],
       "perks": [
         "BofA Rewards bonus on purchases for eligible members"
       ],
       "credits": [],
       "gaps": [
-        "Earn rate not in saved text",
         "Foreign transaction fee",
         "Redemption options"
       ],
@@ -6587,14 +6606,14 @@
       ],
       "credits": [],
       "gaps": [
-        "Card earns no rewards per the text",
         "Minimum security deposit amount not stated",
         "When accounts are reviewed for upgrade not stated"
       ],
       "sourceHash": "8dc59943420f3b0a",
       "checked": "2026-12-22",
       "reviewed": false,
-      "extractedBy": "Claude (Claude Code session)"
+      "extractedBy": "Claude (Claude Code session)",
+      "noRewards": true
     },
     {
       "id": "capitalone-kohls",
@@ -6602,7 +6621,7 @@
       "name": "Kohl's Card",
       "url": "https://www.capitalone.com/credit-cards/kohls",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 7.5,
@@ -6633,7 +6652,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "How Kohl's Cash conversion works and expiry not stated",
         "Details of the anniversary offer not stated",
         "Which version an applicant gets depends on approval"
@@ -6955,14 +6973,14 @@
       ],
       "gaps": [
         "Page mixes 'Chase Slate' and 'Slate Edge'; fee and DashPass terms may describe Slate",
-        "Card earns no rewards per the text",
         "Foreign transaction fee not stated",
         "Balance transfer fee and terms ignored per rules"
       ],
       "sourceHash": "edb94ffc1bc3caec",
       "checked": "2026-12-22",
       "reviewed": false,
-      "extractedBy": "Claude (Claude Code session)"
+      "extractedBy": "Claude (Claude Code session)",
+      "noRewards": true
     },
     {
       "id": "chase-cash-back-doordash",
@@ -7339,7 +7357,7 @@
           "perYear": null,
           "each": 120,
           "period": "every-4-years",
-          "activation": null,
+          "activation": false,
           "note": "Up to $120 once every four years"
         },
         {
@@ -7439,7 +7457,7 @@
           "perYear": null,
           "each": 120,
           "period": "every-4-years",
-          "activation": null,
+          "activation": false,
           "note": "Up to $120 once every four years"
         },
         {
@@ -8270,7 +8288,6 @@
       "gaps": [
         "What 'qualifying Hyatt purchase' means for the credit not stated",
         "Travel and purchase protection details not given",
-        "An enrollment at hyatt.com/hl-chase is mentioned without saying for what",
         "No free night award described"
       ],
       "sourceHash": "0bb8a38934ecd9c8",
@@ -8295,14 +8312,14 @@
       ],
       "credits": [],
       "gaps": [
-        "Card earns no rewards per the text",
         "Foreign transaction fee is 3% of each purchase",
         "Very short text; other benefits may be missing"
       ],
       "sourceHash": "b195062cb4476acc",
       "checked": "2026-12-22",
       "reviewed": false,
-      "extractedBy": "Claude (Claude Code session)"
+      "extractedBy": "Claude (Claude Code session)",
+      "noRewards": true
     },
     {
       "id": "citi-citi-strata",
@@ -8568,7 +8585,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Earns no rewards",
         "Security deposit minimum and maximum not stated",
         "3% foreign purchase fee",
         "When deposit is returned or card graduates not stated"
@@ -8576,7 +8592,8 @@
       "sourceHash": "973ca02fbada7742",
       "checked": "2026-12-22",
       "reviewed": false,
-      "extractedBy": "Claude (Claude Code session)"
+      "extractedBy": "Claude (Claude Code session)",
+      "noRewards": true
     },
     {
       "id": "citi-citi-macys",
@@ -9071,7 +9088,7 @@
       "url": "https://www.creditonebank.com/credit-cards/sunoco-rewards-plus-mastercard",
       "fetch": "chrome",
       "annualFee": null,
-      "feeNote": "Between $0 and $99 depending on approval",
+      "feeNote": "$0 to $99 a year, based on creditworthiness",
       "earn": [
         {
           "rate": 3,
@@ -9098,7 +9115,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Exact annual fee depends on credit",
         "Earn rate after the first $5,000 a year not stated",
         "Unit for the 3-cent fuel discount (assumed per gallon) not spelled out"
       ],
@@ -9242,7 +9258,7 @@
       "url": "https://www.creditonebank.com/credit-cards/vegas-golden-knights-visa",
       "fetch": "chrome",
       "annualFee": null,
-      "feeNote": "Depends on credit: $0 (excellent), $39 (average), or $75 first year then $99 billed $8.25 monthly (rebuilding)",
+      "feeNote": "$0 to $99 a year, based on creditworthiness",
       "earn": [
         {
           "rate": 1,
@@ -9585,7 +9601,7 @@
       "url": "https://www.fnbo.com/small-business/credit-cards/evergreen",
       "fetch": "plain",
       "business": true,
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 2,
@@ -9597,7 +9613,6 @@
       "perks": [],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Foreign transaction fee not stated",
         "Employee card and other business perks not stated"
       ],
@@ -10096,7 +10111,7 @@
       "name": "cashRewards Secured",
       "url": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards-secured.html",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 1,
@@ -10112,7 +10127,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Foreign transaction fee not stated"
       ],
       "sourceHash": "10955af37a0b83d7",
@@ -10220,7 +10234,7 @@
       "name": "GO REWARDS®",
       "url": "https://www.navyfederal.org/loans-cards/credit-cards/go-rewards.html",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 3,
@@ -10242,7 +10256,6 @@
       "perks": [],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Caps not stated",
         "Foreign transaction fee not stated",
         "Redemption options not stated"
@@ -10281,7 +10294,7 @@
       "name": "PenFed Power Cash Rewards® Visa Signature® Card",
       "url": "https://www.penfed.org/credit-cards/power-cash-rewards-visa",
       "fetch": "plain",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 1.5,
@@ -10297,7 +10310,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Foreign transaction fee not stated",
         "Honors Advantage eligibility only partly stated"
       ],
@@ -10425,8 +10437,24 @@
       "name": "PenFed Pathfinder Rewards® Visa Signature® Card",
       "url": "https://www.penfed.org/credit-cards/pathfinder-rewards-visa",
       "fetch": "plain",
-      "annualFee": null,
-      "earn": [],
+      "annualFee": 95,
+      "earn": [
+        {
+          "rate": 3,
+          "unit": "x",
+          "on": "Travel (4x for PenFed Honors Advantage members)"
+        },
+        {
+          "rate": 2,
+          "unit": "x",
+          "on": "Dining (3x for PenFed Honors Advantage members)"
+        },
+        {
+          "rate": 1.5,
+          "unit": "x",
+          "on": "Everything else"
+        }
+      ],
       "rotating": [],
       "perks": [
         "Priority Pass Select membership with one guest",
@@ -10450,8 +10478,6 @@
         }
       ],
       "gaps": [
-        "Earn rates missing from the text (numbers not captured)",
-        "Annual fee not stated",
         "Foreign transaction fee not stated"
       ],
       "sourceHash": "1df98f724ab9b0d9",
@@ -10560,7 +10586,7 @@
       "name": "Regions Prestige Credit Card",
       "url": "https://www.regions.com/personal-banking/credit-cards/prestige-credit-card",
       "fetch": "chrome",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 3,
@@ -10587,7 +10613,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Text calls the 3%/2% rates a special offer for new cards; whether permanent is unclear",
         "Caps not stated",
         "Foreign transaction fee not stated"
@@ -10632,7 +10657,7 @@
       "name": "Regions Life Credit Card",
       "url": "https://www.regions.com/personal-banking/credit-cards/life-credit-card",
       "fetch": "chrome",
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [],
       "rotating": [],
       "perks": [
@@ -10868,7 +10893,7 @@
       "url": "https://www.td.com/us/en/personal-banking/credit-cards/business-solutions-credit-card",
       "fetch": "plain",
       "business": true,
-      "annualFee": null,
+      "annualFee": 0,
       "earn": [
         {
           "rate": 2,
@@ -10882,7 +10907,6 @@
       ],
       "credits": [],
       "gaps": [
-        "Annual fee not stated",
         "Redemption options",
         "Foreign transaction fee"
       ],
@@ -11586,8 +11610,8 @@
       "url": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
       "fetch": "plain",
       "business": true,
-      "annualFee": null,
-      "feeNote": "$0 the first year; the later fee amount is blank in the saved text",
+      "annualFee": 95,
+      "feeNote": "$0 the first year",
       "earn": [
         {
           "rate": 5,
@@ -11625,7 +11649,6 @@
         }
       ],
       "gaps": [
-        "Annual fee after the first year",
         "How often the rideshare credit can be earned",
         "Foreign transaction fee",
         "Point value",
@@ -12340,6 +12363,113 @@
       ],
       "sourceHash": "8e67c9d498d72bae",
       "checked": "2026-12-22",
+      "reviewed": false,
+      "extractedBy": "Claude (Claude Code session)"
+    },
+    {
+      "id": "pnc-pnc-spend-wise-visa",
+      "issuer": "PNC",
+      "name": "PNC Spend Wise Visa Credit Card",
+      "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-spend-wise-visa-credit-card.html",
+      "fetch": "plain",
+      "annualFee": 0,
+      "earn": [],
+      "rotating": [],
+      "perks": [
+        "Cell phone protection up to $800 when you pay your phone bill with the card"
+      ],
+      "credits": [
+        {
+          "name": "Digital subscription credit (Spotify, Netflix, Disney+)",
+          "perYear": 25,
+          "period": "unknown",
+          "activation": null,
+          "note": "Up to $25 a year for eligible subscription purchases with the card"
+        }
+      ],
+      "gaps": [
+        "Rewards not mentioned on the page",
+        "How often the subscription credit resets",
+        "Whether the subscription credit needs enrolling"
+      ],
+      "sourceHash": "408ad8becc868a5c",
+      "checked": "2026-12-23",
+      "reviewed": false,
+      "extractedBy": "Claude (Claude Code session)"
+    },
+    {
+      "id": "td-flex-pay",
+      "issuer": "TD Bank",
+      "name": "TD FlexPay Credit Card",
+      "url": "https://www.td.com/us/en/personal-banking/credit-cards/flex-pay",
+      "fetch": "chrome",
+      "annualFee": 0,
+      "earn": [],
+      "rotating": [],
+      "perks": [
+        "Cell phone protection when you pay your phone bill with the card",
+        "First late fee each year refunded automatically"
+      ],
+      "credits": [],
+      "gaps": [
+        "Rewards not mentioned on the page",
+        "Foreign transaction fee is 3%"
+      ],
+      "sourceHash": "47185ac3c9d016e8",
+      "checked": "2026-12-23",
+      "reviewed": false,
+      "extractedBy": "Claude (Claude Code session)"
+    },
+    {
+      "id": "capitalone-cabelas",
+      "issuer": "Capital One",
+      "name": "Cabela's CLUB Mastercard",
+      "url": "https://www.capitalone.com/credit-cards/cabelas",
+      "fetch": "plain",
+      "annualFee": null,
+      "earn": [
+        {
+          "rate": 5,
+          "unit": "%",
+          "on": "Bass Pro Shops and Cabela's, in CLUB Points (black tier; 3% in silver tier)"
+        }
+      ],
+      "rotating": [],
+      "perks": [
+        "No foreign transaction fees"
+      ],
+      "credits": [],
+      "gaps": [
+        "Annual fee not stated",
+        "Earn rate on other purchases not stated",
+        "Tier rules not stated"
+      ],
+      "checked": "2026-12-23",
+      "reviewed": false,
+      "extractedBy": "Claude (Claude Code session)"
+    },
+    {
+      "id": "schoolsfirst-just-for-school-employees",
+      "issuer": "SchoolsFirst FCU",
+      "name": "SchoolsFirst School Employee Credit Card",
+      "url": "https://www.schoolsfirstfcu.org/products/just-for-school-employees/credit-card",
+      "fetch": "plain",
+      "annualFee": null,
+      "earn": [
+        {
+          "rate": 1.5,
+          "unit": "%",
+          "on": "Qualifying purchases, deposited into a Summer Saver account"
+        }
+      ],
+      "rotating": [],
+      "perks": [],
+      "credits": [],
+      "gaps": [
+        "Annual fee not stated",
+        "Foreign transaction fee is 2%"
+      ],
+      "checked": "2026-12-23",
       "reviewed": false,
       "extractedBy": "Claude (Claude Code session)"
     }

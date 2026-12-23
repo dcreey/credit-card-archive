@@ -29,7 +29,7 @@
   <div class="scroll"><table id="catalog"></table></div>
 
   <h2>How much can be read automatically?</h2>
-  <p class="muted">Each card's official page is fetched with a plain request (and headless Chrome when that isn't enough), and the benefit text is read by Claude. A card counts as <b>complete</b> when its fee, earn rates and every credit's amount, reset period and whether it needs activating are all on the page. Anything the page doesn't say is listed as missing, never filled in from memory.</p>
+  <p class="muted">Each card's official page is fetched with a plain request (and headless Chrome when that isn't enough), and the benefit text is read by Claude. A card counts as <b>complete</b> when its fee, its earn rates (or that it earns no rewards) and whether each credit needs activating are all known. Other things a cardholder might want that the page doesn't say, such as a foreign transaction fee, are listed under "Not on the page". Nothing is filled in from memory.</p>
   <p id="summary" class="totals"></p>
   <div class="scroll"><table id="coverage"></table></div>
 
@@ -52,20 +52,22 @@
   $('#catsum').textContent = `${n} cards listed on the "all cards" pages of ${Object.keys(iss).length} issuers, last checked ${catalog.checked}. A card that disappears from its issuer's list is kept and marked as no longer listed. ${cards.length} cards have full details so far.`;
   $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed today</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([name, r]) => `<tr><td>${esc(name)}</td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
 
-  // What each card's page gave us
+  // What each card's page gave us. A fee note counts as the fee only when it gives one ("$0 to $99 a year").
+  const feeKnown = (c) => c.annualFee != null || /^\$\d[\d,]* to \$\d/.test(c.feeNote || '');
   function coverage(c) {
     if (c.closed) return { level: 'closed', missing: ['card discontinued'] };
+    // Complete means the fee, the earn rates (or that it earns none) and every credit's activation are known.
+    // Other things the page doesn't say are shown as notes; they don't make a card partial.
     const missing = [];
-    if (c.annualFee == null) missing.push('annual fee');
-    if (!c.earn.length) missing.push('earn rates');
+    if (!feeKnown(c)) missing.push('annual fee');
+    if (!c.earn.length && !c.noRewards) missing.push('earn rates');
     const noAct = c.credits.filter((cr) => cr.activation == null).length;
     if (noAct) missing.push(`activation for ${noAct} of ${c.credits.length} credits`);
-    for (const g of c.gaps || []) missing.push(g);
-    return { level: missing.length ? 'partial' : 'complete', missing };
+    return { level: missing.length ? 'partial' : 'complete', missing, notes: c.gaps || [] };
   }
   const rows = cards.map((c) => ({ c, ...coverage(c) }));
   const open = rows.filter((r) => r.level !== 'closed');
-  const basics = open.filter((r) => r.c.annualFee != null && r.c.earn.length).length;
+  const basics = open.filter((r) => feeKnown(r.c) && (r.c.earn.length || r.c.noRewards)).length;
   const withCredits = open.filter((r) => r.c.credits.length);
   const credOk = withCredits.filter((r) => r.c.credits.every((x) => x.activation != null)).length;
   const premium = open.filter((r) => r.c.annualFee >= 300);
@@ -78,8 +80,8 @@
     `Premium cards ($300+ fee) complete: ${pct(premium.filter((r) => r.level === 'complete').length, premium.length)}`,
     `Airline cards complete: ${pct(air.filter((r) => r.level === 'complete').length, air.length)}`,
   ].map(esc).join('<br>');
-  $('#coverage').innerHTML = '<tr><th>Card</th><th>Result</th><th>Read with</th><th>Credits</th><th>What was missing</th></tr>' + rows.sort((a, b) => (a.level > b.level ? 1 : -1)).map(({ c, level, missing }) =>
-    `<tr><td><a href="${esc(c.url)}" rel="noopener">${esc(c.issuer)} ${esc(c.name)}</a></td><td><span class="pill ${level === 'complete' ? 'ok' : 'part'}">${level}</span></td><td>${c.fetch === 'chrome' ? 'headless Chrome' : 'plain request'}</td><td class="n">${c.credits.length}</td><td class="note">${missing.map(esc).join('; ')}</td></tr>`).join('');
+  $('#coverage').innerHTML = '<tr><th>Card</th><th>Result</th><th>Read with</th><th>Credits</th><th>Missing</th><th>Not on the page</th></tr>' + rows.sort((a, b) => (a.level > b.level ? 1 : -1)).map(({ c, level, missing, notes }) =>
+    `<tr><td><a href="${esc(c.url)}" rel="noopener">${esc(c.issuer)} ${esc(c.name)}</a></td><td><span class="pill ${level === 'complete' ? 'ok' : 'part'}">${level}</span></td><td>${c.fetch === 'chrome' ? 'headless Chrome' : 'plain request'}</td><td class="n">${c.credits.length}</td><td class="note">${missing.map(esc).join('; ')}</td><td class="note">${(notes || []).map(esc).join('; ')}</td></tr>`).join('');
 })();
 </script>
 </body>

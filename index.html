@@ -169,6 +169,7 @@
     for (const k of withD) {
       const c = k.detail;
       out += `<div class="card"><h3>${esc(c.issuer)} ${esc(c.name)}</h3><div class="fee">Annual fee ${money(c.annualFee)}${c.feeNote ? ' (' + esc(c.feeNote) + ')' : ''} · <a href="${esc(c.url)}" rel="noopener">issuer's page</a></div>${stateHtml(k)}${historyHtml(k)}`;
+      if (c.noRewards) out += '<p class="note">Earns no rewards.</p>';
       if (c.earn.length) out += `<p class="note">${c.earn.map((e) => `<b>${e.rate}${e.unit}</b> ${esc(e.on)}${e.ends ? ' (to ' + e.ends + ')' : ''}`).join(' · ')}</p>`;
       if (c.rotating && c.rotating.length) out += `<p class="note">${c.rotating.map((r) => (typeof r === 'string' ? esc(r) : `<b>${esc(r.quarter)}:</b> ${esc(r.categories)}`)).join('<br>')}</p>`;
       if (c.credits.length) out += `<div class="scroll"><table><tr><th>Credit</th><th>Amount</th><th>Resets</th><th>Activate?</th><th>Ends</th></tr>${c.credits.map(creditRow).join('')}</table></div>`;
@@ -189,7 +190,7 @@
   };
   function compact(c) {
     const cr = c.credits.map((x) => `${x.name} ${x.perYear ? money(x.perYear) + '/yr' : money(x.each)} (${x.period}${x.each && x.perYear ? ', ' + money(x.each) + ' each' : ''}${x.activation ? ', activate' : ''}${x.ends ? ', ends ' + x.ends : ''})`);
-    return `${c.issuer} ${c.name}: fee ${money(c.annualFee)}${c.feeNote ? ' (' + c.feeNote + ')' : ''}. Earn: ${c.earn.map((e) => e.rate + e.unit + ' ' + e.on).join('; ')}.${cr.length ? ' Credits: ' + cr.join('; ') + '.' : ''}${c.perks.length ? ' Perks: ' + c.perks.join('; ') + '.' : ''} Source: ${c.url}`;
+    return `${c.issuer} ${c.name}: fee ${money(c.annualFee)}${c.feeNote ? ' (' + c.feeNote + ')' : ''}. Earn: ${c.noRewards ? 'no rewards' : c.earn.map((e) => e.rate + e.unit + ' ' + e.on).join('; ')}.${cr.length ? ' Credits: ' + cr.join('; ') + '.' : ''}${c.perks.length ? ' Perks: ' + c.perks.join('; ') + '.' : ''} Source: ${c.url}`;
   }
   const caveat = (k) => { const w = pageState(health, k).filter((x) => x.warn); return w.length ? ` (Warning: ${w.map((x) => x.text).join(' ')})` : ''; };
   function prompt() {
