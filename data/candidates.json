@@ -1,0 +1,368 @@
+{
+ "about": "Card pages found in the issuers' own sitemaps that are not in the catalog yet (tools/sitemaps.js). Only addresses matching the issuer's card pattern in tools/discover.js are kept. These are leads for a person to check, never added automatically. firstSeen: the first week a page was found.",
+ "checked": "2026-12-23",
+ "sites": {
+  "fifththird": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 1312,
+   "candidates": 0
+  },
+  "huntington": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 3164,
+   "candidates": 0
+  },
+  "keybank": {
+   "checked": "2026-12-23",
+   "files": 5,
+   "pages": 4383,
+   "candidates": 0
+  },
+  "regions": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 6701,
+   "candidates": 0
+  },
+  "mtb": {
+   "checked": "2026-12-23",
+   "files": 0,
+   "pages": 0,
+   "candidates": 0
+  },
+  "bmo": {
+   "checked": "2026-12-23",
+   "files": 17,
+   "pages": 1825,
+   "candidates": 0
+  },
+  "santander": {
+   "checked": "2026-12-23",
+   "files": 2,
+   "pages": 219,
+   "candidates": 0
+  },
+  "fnbo": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 1427,
+   "candidates": 0
+  },
+  "firsttech": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 823,
+   "candidates": 0
+  },
+  "becu": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 952,
+   "candidates": 0
+  },
+  "schoolsfirst": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 695,
+   "candidates": 0
+  },
+  "golden1": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 736,
+   "candidates": 0
+  },
+  "bread": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 133,
+   "candidates": 0
+  },
+  "synchronymc": {
+   "checked": "2026-12-23",
+   "files": 7,
+   "pages": 2085,
+   "candidates": 1
+  },
+  "imprint": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 32,
+   "candidates": 0
+  },
+  "alliant": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 0,
+   "candidates": 0
+  },
+  "chase": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 91,
+   "candidates": 9
+  },
+  "amex": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 0,
+   "candidates": 0
+  },
+  "citi": {
+   "checked": "2026-12-23",
+   "files": 11,
+   "pages": 722,
+   "candidates": 0
+  },
+  "capitalone": {
+   "checked": "2026-12-23",
+   "files": 40,
+   "pages": 165801,
+   "candidates": 2
+  },
+  "bofa": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 27,
+   "candidates": 0
+  },
+  "wellsfargo": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 101,
+   "candidates": 0
+  },
+  "usbank": {
+   "checked": "2026-12-23",
+   "files": 5,
+   "pages": 9871,
+   "candidates": 3
+  },
+  "discover": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 890,
+   "candidates": 0
+  },
+  "barclays": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 171,
+   "candidates": 0
+  },
+  "pnc": {
+   "checked": "2026-12-23",
+   "files": 10,
+   "pages": 4283,
+   "candidates": 6
+  },
+  "truist": {
+   "checked": "2026-12-23",
+   "files": 40,
+   "pages": 1148,
+   "candidates": 0
+  },
+  "td": {
+   "checked": "2026-12-23",
+   "files": 4,
+   "pages": 5052,
+   "candidates": 5
+  },
+  "navyfederal": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 1586,
+   "candidates": 0
+  },
+  "usaa": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 1022,
+   "candidates": 0
+  },
+  "penfed": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 452,
+   "candidates": 2
+  },
+  "citizens": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 1580,
+   "candidates": 0
+  },
+  "creditone": {
+   "checked": "2026-12-23",
+   "files": 3,
+   "pages": 1007,
+   "candidates": 1
+  },
+  "cardless": {
+   "checked": "2026-12-23",
+   "files": 1,
+   "pages": 0,
+   "candidates": 0
+  },
+  "synchrony": {
+   "checked": "2026-12-23",
+   "files": 7,
+   "pages": 2085,
+   "candidates": 1
+  }
+ },
+ "cards": [
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/aircanada",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/avios",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/ihg",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/southwest",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/united",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "chase",
+   "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "capitalone",
+   "url": "https://www.capitalone.com/small-business/credit-cards/charge-cards",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "capitalone",
+   "url": "https://www.capitalone.com/small-business/credit-cards/no-annual-fee",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "creditone",
+   "url": "https://www.creditonebank.com/credit-cards/platinum",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "penfed",
+   "url": "https://www.penfed.org/credit-cards/pathfinder-honors-advantage",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "penfed",
+   "url": "https://www.penfed.org/credit-cards/power-cash-honors-advantage",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "pnc",
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/credit-card-comparison1.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "pnc",
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cashbuilder-visa-credit-card.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "pnc",
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-core-visa-credit-card.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "pnc",
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-points-visa-credit-card.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "pnc",
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-premier-traveler-visa-credit-card.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "pnc",
+   "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-spend-wise-visa-credit-card1.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "synchronymc",
+   "url": "https://www.synchrony.com/financing/credit-cards",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "synchrony",
+   "url": "https://www.synchrony.com/financing/synchrony-mastercards",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "td",
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/cashdoubleup",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "td",
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/my-double-up-credit-card",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "td",
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/my-secured-credit-card",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "td",
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/my-td-cash-credit-card",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "td",
+   "url": "https://www.td.com/us/en/personal-banking/credit-cards/no-annual-fee",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "usbank",
+   "url": "https://www.usbank.com/credit-cards/co-branded-credit-cards.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "usbank",
+   "url": "https://www.usbank.com/credit-cards/low-interest-credit-cards.html",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "issuer": "usbank",
+   "url": "https://www.usbank.com/credit-cards/no-annual-fee-credit-cards.html",
+   "firstSeen": "2026-12-23"
+  }
+ ]
+}

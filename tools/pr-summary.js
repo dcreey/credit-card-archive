@@ -27,6 +27,11 @@ const dropped = cat.cards.filter((c) => baseListed.has(c.id) && c.status !== 'li
 const fresh = changes.slice(baseChanges.length);
 const failing = Object.entries(health.cards).filter(([, h]) => h.status !== 'ok');
 const r = health.run || {};
+// Leads for a person, not changes to the site: card pages in the issuers' sitemaps, and details that don't match.
+const cand = (readNew('data/candidates.json') || { cards: [] }).cards;
+const candNew = cand.filter((c) => c.firstSeen === (readNew('data/candidates.json') || {}).checked);
+const checks = Object.entries((readNew('data/checks.json') || { cards: {} }).cards);
+const cardsChecked = (readNew('data/checks.json') || {}).cardsChecked;
 
 const out = [
   `Weekly check of every card's official page${r.date ? ` on ${r.date.slice(0, 10)}` : ''}. All files passed \`tools/validate.js\` (fixed shapes, ordinary text, links only to sites already in the catalog). Merging publishes them.`,
@@ -41,6 +46,14 @@ const out = [
   '',
   `### No longer listed (${dropped.length})`,
   ...(dropped.length ? dropped.map((c) => `- ${label(c.id)}`) : ['None.']),
+  '',
+  `### Details to re-check (${checks.length}${cardsChecked ? ` of ${cardsChecked} cards checked` : ''})`,
+  'Card details whose numbers are not on the page today (tools/verify.js). Not proof of an error: look at the page and fix `data/cards.json` if needed.',
+  ...(checks.length ? checks.slice(0, 40).map(([id, v]) => `- ${label(id)}: \`${v.join('; ')}\``) : ['None.']),
+  '',
+  `### Possible new cards in the issuers' sitemaps (${cand.length}, ${candNew.length} new this week)`,
+  'Pages not in the catalog yet (tools/sitemaps.js). Merging does not add them; to add a real card, put it in `tools/singles.json` or fix its issuer\'s pattern in `tools/discover.js`.',
+  ...(cand.length ? [...candNew, ...cand.filter((c) => !candNew.includes(c))].slice(0, 40).map((c) => `- ${c.issuer}: \`${c.url}\`${candNew.includes(c) ? ' (new)' : ''}`) : ['None.']),
   '',
   `### Pages not loading (${failing.length})`,
   ...(failing.length ? failing.map(([id, h]) => `- ${label(id)}: ${h.status}${h.failStreak > 1 ? `, ${h.failStreak} checks in a row` : ''}`) : ['None.']),

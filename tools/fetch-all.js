@@ -146,6 +146,7 @@ function settle(card, h) {
         const d = detailsByUrl[card.url.replace(/\/$/, '')];
         if (best.status === 'ok') {
           const textHash = hash(best.benefits);
+          fs.mkdirSync(path.join(root, 'snapshots'), { recursive: true }); // not in the repository, so absent on a fresh checkout
           fs.writeFileSync(path.join(root, 'snapshots', `${card.id}.txt`), `${card.name}\n${card.url}\n\n${best.benefits}\n`);
           Object.assign(h, { lastOk: now, failStreak: 0, since: before.status === 'ok' ? before.since : today, textHash, changed: before.textHash && before.textHash !== textHash ? today : (before.changed || today), chars: best.benefits.length, fees: best.fees });
           for (const k of ['factVariants', 'factsMethod', 'factsReads', 'factsNew']) if (before[k] !== undefined) h[k] = JSON.parse(JSON.stringify(before[k]));

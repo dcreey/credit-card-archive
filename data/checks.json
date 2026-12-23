@@ -1,0 +1,28 @@
+{
+ "about": "Card details that may not match the card's page today, found by tools/verify.js by comparing numbers only (annual fee, earn rates, credit amounts). A mismatch says where to look; it is not proof of an error, since pages leave numbers out or show them as images.",
+ "checked": "2026-12-23",
+ "cardsChecked": 291,
+ "cards": {
+  "barclays-cards-emirates-skywards-rewards-world-elite-mastercard": [
+   "the 3x earn rate is not on the page",
+   "the 2x earn rate is not on the page",
+   "the 1x earn rate is not on the page"
+  ],
+  "barclays-cards-emirates-skywards-premium-world-elite-mastercard": [
+   "the 3x earn rate is not on the page",
+   "the 2x earn rate is not on the page",
+   "the 1x earn rate is not on the page"
+  ],
+  "chase-business-sapphire-reserve": [
+   "the $240 credit amount is not on the page"
+  ],
+  "citi-citi-aadvantage-executive-world-legend-mastercard": [
+   "the 12x earn rate is not on the page"
+  ],
+  "penfed-pathfinder-rewards-visa": [
+   "the 3x earn rate is not on the page",
+   "the 2x earn rate is not on the page",
+   "the 1.5x earn rate is not on the page"
+  ]
+ }
+}

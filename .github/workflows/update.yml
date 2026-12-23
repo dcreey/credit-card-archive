@@ -52,7 +52,11 @@ jobs:
           ARGS=(--no-extract --reads 4)
           if [ "$EVENT" = "schedule" ] || [ "$DISCOVER" = "true" ]; then ARGS+=(--discover); fi
           node tools/pipeline.js "${ARGS[@]}"
-          echo "pipeline exit code $?"
+          CODE=$?
+          echo "pipeline exit code $CODE"
+          # 2 means many pages failed (the site may be blocking GitHub's machines): still propose what was read.
+          # Anything else is a crash: stop here rather than propose last week's data as new.
+          if [ "$CODE" -ne 0 ] && [ "$CODE" -ne 2 ]; then exit 1; fi
 
       # A public copy of each page whose benefits just changed, to cite and to read later (data/changes.json).
       - name: Save changed pages to the Internet Archive
@@ -70,7 +74,7 @@ jobs:
       - name: Collect the data files
         run: |
           mkdir -p out/data out/sources/catalog
-          for f in health changes catalog history history-captures listings; do [ -f "data/$f.json" ] && cp "data/$f.json" out/data/; done
+          for f in health changes catalog history history-captures listings candidates checks; do [ -f "data/$f.json" ] && cp "data/$f.json" out/data/; done
           for f in sources/catalog/*.json; do case "$(basename "$f" .json)" in *[!a-z0-9]*) ;; *) cp "$f" out/sources/catalog/;; esac; done
           find out -type f | sort | head -50
 
@@ -116,7 +120,7 @@ jobs:
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           git switch -c weekly-data
           # Copy only the files the check covered, by name.
-          for f in health changes catalog history history-captures listings; do [ -f "$RUNNER_TEMP/new/data/$f.json" ] && cp "$RUNNER_TEMP/new/data/$f.json" data/; done
+          for f in health changes catalog history history-captures listings candidates checks; do [ -f "$RUNNER_TEMP/new/data/$f.json" ] && cp "$RUNNER_TEMP/new/data/$f.json" data/; done
           for f in "$RUNNER_TEMP"/new/sources/catalog/*.json; do case "$(basename "$f" .json)" in *[!a-z0-9]*) ;; *) cp "$f" sources/catalog/;; esac; done
           git add data sources/catalog
           if git diff --cached --name-only | grep -vE '^(data/[a-z-]+\.json|sources/catalog/[a-z0-9]+\.json)$'; then echo "::error::Unexpected files staged"; exit 1; fi

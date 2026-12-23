@@ -105,6 +105,11 @@ const SHAPES = {
       versions: arr(obj({ from: date, to: date, fee: nullable(int(0, 1500)), copies: int(0, 1000), textChanges: int(0, 1000), archive: url, lastArchive: url }), 200) }), 800),
   }),
   'data/history-captures.json': map(id, arr(obj({ ts, readable: bool, hash: nullable(hex), fee: nullable(int(0, 1500)) }), 1000), 800),
+  'data/candidates.json': obj({ about: text(1000), checked: date,
+    sites: map(id, obj({ checked: date, files: int(0, 1000), pages: int(0, 10000000), candidates: int(0, 100000) }), 100),
+    cards: arr(obj({ issuer: id, url, firstSeen: date }), 300) }),
+  'data/checks.json': obj({ about: text(1000), checked: date, cardsChecked: int(0, 2000),
+    cards: map(id, arr(text(200), 10), 800) }),
   'data/listings.json': obj({ about: text(1000), issuers: map(id, obj({ checked: iso, status: oneOf('ok', 'failed'), found: int(0, 2000), previous: int(0, 2000), pages: arr(url, 20), note: text(300) }), 100) }),
 };
 // The issuers' card lists (link texts read from their "all cards" pages): kept in the repository but never on the site.
@@ -130,7 +135,7 @@ if (cat && Array.isArray(cat.cards)) {
   if (baseCatalog.cards.length && listed(cat) < 0.85 * listed(baseCatalog)) fail('data/catalog.json', `listed cards fell from ${listed(baseCatalog)} to ${listed(cat)}`);
   if (new Set(cat.cards.map((c) => c.id)).size !== cat.cards.length) fail('data/catalog.json', 'a card id appears twice');
   // Every card another file mentions must be in the catalog.
-  for (const f of ['data/health.json', 'data/history.json']) if (now[f] && now[f].cards) for (const k of Object.keys(now[f].cards)) if (!ids.has(k)) fail(`${f}.${k}`, 'not a card in the catalog');
+  for (const f of ['data/health.json', 'data/history.json', 'data/checks.json']) if (now[f] && now[f].cards) for (const k of Object.keys(now[f].cards)) if (!ids.has(k)) fail(`${f}.${k}`, 'not a card in the catalog');
   if (now['data/history-captures.json']) for (const k of Object.keys(now['data/history-captures.json'])) if (!ids.has(k)) fail(`data/history-captures.json.${k}`, 'not a card in the catalog');
   if (now['data/changes.json']) for (const c of now['data/changes.json'].changes || []) if (!ids.has(c.id)) fail(`data/changes.json ${c.id}`, 'not a card in the catalog');
 }
