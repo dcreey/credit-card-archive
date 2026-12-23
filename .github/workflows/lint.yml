@@ -7,6 +7,7 @@
 #   JavaScript  ESLint on tools/, common.js and the scripts inside each page
 #   HTML        html-validate        CSS  Stylelint        Markdown  markdownlint
 #   data        every JSON and YAML file parses, and tools/validate.js passes on the data in the repository
+#   phone       every page fits a 375px phone (lab rule 24; the lab's shared check, run on the built dist/)
 name: Lint
 
 on:
@@ -80,3 +81,12 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           if [ -n "$BASE" ] && git cat-file -e "$BASE" 2>/dev/null; then node tools/validate.js --base "$BASE"; else node tools/validate.js; fi
+
+  phone:
+    permissions:
+      contents: 'read'
+    uses: 'dcreey/useful-ai-lab/.github/workflows/lab-site-checks.yml@7d1fd44073e969cd131110309c99fb083c4270c6' # v1.1.0
+    with:
+      build: 'sh build.sh'
+      folder: 'dist'
+      pages: '/ /history.html /coverage.html /status.html'
