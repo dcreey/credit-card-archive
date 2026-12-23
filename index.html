@@ -103,6 +103,24 @@
   const flagged = (k) => pageState(health, k).some((x) => x.warn);
   const checked = health.run ? day(health.run.date) : data.checked;
   $('#search').placeholder = `Search ${listed.length} cards: bank, airline, hotel, store…`;
+  // Filters live in the address (?q=…&business=1&store=1&ask=…), so a view can be bookmarked or shared.
+  // The picked cards stay in this browser only.
+  const params = new URLSearchParams(location.search);
+  $('#search').value = params.get('q') || '';
+  $('#showBiz').checked = params.get('business') === '1';
+  $('#showStore').checked = params.get('store') === '1';
+  if (params.get('ask') && $(`#question option[value="${CSS.escape(params.get('ask'))}"]`)) $('#question').value = params.get('ask');
+  function saveFilters() {
+    const p = new URLSearchParams();
+    if ($('#search').value.trim()) p.set('q', $('#search').value.trim());
+    if ($('#showBiz').checked) p.set('business', '1');
+    if ($('#showStore').checked) p.set('store', '1');
+    if ($('#question').value !== 'credits') p.set('ask', $('#question').value);
+    const qs = p.toString();
+    window.history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+  }
+  // Business and store cards reach the AI only when their box is ticked.
+  const inScope = (k) => ($('#showBiz').checked || !k.business) && ($('#showStore').checked || !k.storeOnly);
 
   // 1. Picker
   function renderPicker() {
@@ -121,7 +139,7 @@
       ? 'Picked: ' + [...selected].map((id) => `<button class="chip" data-id="${id}" title="Remove">${esc(byKey[id].name)} ×</button>`).join('')
       : `${cards.length} cards have full details; faded ones are listed by their bank but not read yet (your AI can still look them up).`;
   }
-  ['#search', '#showBiz', '#showStore'].forEach((s) => $(s).addEventListener('input', renderPicker));
+  ['#search', '#showBiz', '#showStore'].forEach((s) => $(s).addEventListener('input', () => { saveFilters(); renderPicker(); updateAsk(); }));
   $('#picker').addEventListener('change', (e) => { e.target.checked ? selected.add(e.target.value) : selected.delete(e.target.value); save(); renderPicker(); renderWallet(); updateAsk(); });
   $('#chosen').addEventListener('click', (e) => { if (!e.target.dataset.id) return; selected.delete(e.target.dataset.id); save(); renderPicker(); renderWallet(); updateAsk(); });
 
@@ -177,21 +195,24 @@
   function prompt() {
     const q = $('#question').value;
     const head = `Card data from each issuer's public page, via wallet.usefulailab.org (checked ${checked}). Terms change, so say if something looks out of date.`;
-    if (q === 'shop') return `${QUESTIONS.shop}\n\n${head}\n${listed.filter((k) => k.detail).map((k) => compact(k.detail) + caveat(k)).join('\n')}\n\nAlso offered today, details not collected (look up any that fit): ${listed.filter((k) => !k.detail && !k.program).map((k) => k.issuer + ' ' + k.name).join('; ')}`;
-    const picked = all.filter((k) => selected.has(k.id));
+    if (q === 'shop') return `${QUESTIONS.shop}\n\n${head}\n${listed.filter((k) => k.detail && inScope(k)).map((k) => compact(k.detail) + caveat(k)).join('\n')}\n\nAlso offered today, details not collected (look up any that fit): ${listed.filter((k) => !k.detail && !k.program && inScope(k)).map((k) => k.issuer + ' ' + k.name).join('; ')}`;
+    const picked = all.filter((k) => selected.has(k.id) && inScope(k));
     const lines = picked.map((k) => (k.detail ? compact(k.detail) : `${k.issuer} ${k.name}: details not collected yet; read them from the issuer's page ${k.url}`) + caveat(k));
     return `I have these credit cards: ${picked.map((k) => k.issuer + ' ' + k.name).join(', ')}.\n\n${QUESTIONS[q]}\n\n${head}\n${lines.join('\n')}`;
   }
   function updateAsk() {
     const shop = $('#question').value === 'shop';
-    const ready = shop || selected.size;
+    const left = all.filter((k) => selected.has(k.id) && !inScope(k)).length;
+    const ready = shop || selected.size - left;
     document.querySelectorAll('.ask button[data-llm]').forEach((b) => (b.disabled = !ready));
     $('#asknote').textContent = !ready ? 'Pick at least one card first, or choose the shopping question.'
       : shop ? 'Sends the public details of every card here. Your AI will ask about your spending first.'
       : 'Sends only the names of the cards you picked and their public details.';
+    if (left && !shop) $('#asknote').textContent += ` ${left} picked card${left > 1 ? 's are' : ' is'} left out: tick Business cards or Store cards to include ${left > 1 ? 'them' : 'it'}.`;
+    else if (shop && !$('#showBiz').checked) $('#asknote').textContent += ' Business cards are left out unless Business cards is ticked.';
     document.querySelectorAll('.use').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.q === $('#question').value)));
   }
-  $('#question').addEventListener('change', updateAsk);
+  $('#question').addEventListener('change', () => { saveFilters(); updateAsk(); });
   document.querySelector('.ask').addEventListener('click', async (e) => {
     const llm = e.target.dataset && e.target.dataset.llm;
     if (!llm) return;
@@ -207,6 +228,7 @@
     const b = e.target.closest('.use');
     if (!b) return;
     $('#question').value = b.dataset.q;
+    saveFilters();
     updateAsk();
     const needCards = b.dataset.q !== 'shop' && !selected.size;
     (needCards ? $('#pick') : $('#ask')).scrollIntoView({ behavior: 'smooth' });
