@@ -15,4 +15,5 @@ for a in style.css common.js; do
   sed -i.bak "s|\"$a\"|\"$a?v=$v\"|" dist/index.html dist/history.html dist/coverage.html dist/status.html
 done
 rm -f dist/*.bak
+node tools/sitemap.js dist/sitemap.xml
 exit 0

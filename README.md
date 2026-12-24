@@ -61,7 +61,7 @@ Before a pull request, `npm run lint` runs the same checks as `.github/workflows
 
 ## Website
 
-Live at <https://wallet.usefulailab.org>: a Cloudflare Worker that serves files only (`wrangler.jsonc`), connected to this repo, so every push to `main` publishes within a couple of minutes, including the daily data commits. `sh build.sh` copies the four pages, `style.css`, `common.js`, `llms.txt`, `robots.txt`, `_headers` and the `data/*.json` files the pages use into `dist/`; nothing else is published. Caching and costs: [docs/caching.md](docs/caching.md). `_headers` allows no outside scripts, styles, images or trackers.
+Live at <https://wallet.usefulailab.org>: a Cloudflare Worker that serves files only (`wrangler.jsonc`), connected to this repo, so every push to `main` publishes within a couple of minutes, including the daily data commits. `sh build.sh` copies the four pages, `style.css`, `common.js`, `llms.txt`, `robots.txt`, a generated `sitemap.xml` (`tools/sitemap.js`; `npm run lint` checks it covers every page), `_headers` and the `data/*.json` files the pages use into `dist/`; nothing else is published. Caching and costs: [docs/caching.md](docs/caching.md). `_headers` allows no outside scripts, styles, images or trackers.
 
 ## Where the job runs
 

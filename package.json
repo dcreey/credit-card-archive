@@ -7,7 +7,7 @@
     "pipeline": "node tools/pipeline.js",
     "fetch": "node tools/fetch-all.js",
     "extract": "node tools/extract.js",
-    "lint": "eslint . && html-validate \"*.html\" && stylelint style.css && markdownlint-cli2 README.md \"docs/*.md\" && actionlint && ratchet lint .github/workflows/*.yml && shellcheck build.sh && zizmor --offline .github && node tools/validate.js"
+    "lint": "eslint . && html-validate \"*.html\" && stylelint style.css && markdownlint-cli2 README.md \"docs/*.md\" && actionlint && ratchet lint .github/workflows/*.yml && shellcheck build.sh && zizmor --offline .github && node tools/validate.js && node tools/sitemap.js --check"
   },
   "engines": {
     "node": ">=22"

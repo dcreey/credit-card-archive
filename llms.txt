@@ -1,6 +1,17 @@
-# Card Wallet (wallet.usefulailab.org)
+# Card Benefits
 
 > Fees, earn rates, statement credits and perks of US credit cards, read from each issuer's public page and re-checked every week. Free to use; no login, no tracking.
+
+Card Benefits is part of the [Useful AI Lab](https://usefulailab.org): free and open source, no ads or tracking. Its page on the lab's site: https://usefulailab.org/projects/card-benefits. Source: https://github.com/dcreey/credit-cards. Sitemap: https://wallet.usefulailab.org/sitemap.xml
+
+## Pages
+
+- [Card Benefits](https://wallet.usefulailab.org/): pick cards and compare fees, earn rates, credits and perks. The address keeps the view (?q=, business=1, store=1, ask=).
+- [History](https://wallet.usefulailab.org/history.html): how a card's fee and benefits changed over time.
+- [Coverage](https://wallet.usefulailab.org/coverage.html): which cards are read and which are not.
+- [Status](https://wallet.usefulailab.org/status.html): the last weekly check of each card's page.
+
+## Data
 
 - [data/catalog.json](data/catalog.json): every card the issuers list on their own "all cards" pages. `status` is `listed`, `not listed` (seen before, since removed) or `closed`. `firstSeen` and `lastSeen` are dates.
 - [data/cards.json](data/cards.json): full details for the cards read so far. Each card has `annualFee`, `earn` (rate, unit x or %, category), `credits` (name, `perYear`, `each`, `period`, `activation` true/false/null for not stated, `ends`), `perks`, `url` (official source), `noRewards: true` when the page shows the card earns no rewards, `feeNote` (for example a fee range based on creditworthiness), and `gaps` for anything the page didn't say. `reviewed: false` means Claude read it from the page and a person hasn't checked it yet.

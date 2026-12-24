@@ -1,3 +1,6 @@
-# People and AI tools are welcome to read everything here. See /llms.txt for the data files.
+# Card Benefits, part of the Useful AI Lab (https://usefulailab.org). Everyone is welcome to read and index this site,
+# including search engines and AI tools. See /llms.txt for the data files.
 User-agent: *
 Allow: /
+
+Sitemap: https://wallet.usefulailab.org/sitemap.xml
