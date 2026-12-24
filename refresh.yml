@@ -1,0 +1,25 @@
+# Manual refreshes for Card Benefits (lab rule 35). Read weekly by tools/refreshes.mjs in useful-ai-lab.
+# The weekly workflow re-reads every issuer's card pages; a person reviews the changes and merges its pull request.
+
+- id: weekly-data-pr
+  what: "Review the \"Weekly data\" pull request: changed and failing issuer benefit pages"
+  why_manual: "The checks stop bad markup, not wrong facts; a person compares each changed page with the card and merges (README, Reviewing)"
+  schedule: { every_days: 10 }
+  lead_days: 0
+  who: owner+agent
+  agent_prompt: "In ~/dev/credit-cards, open the newest 'Weekly data' pull request (gh pr list). For each changed page, open the issuer's page, compare it with the card in data/cards.json, fix the card's details (node tools/extract.js --from <folder>, as README step 7 says) and run node tools/mark-reviewed.js <id>. For each failing page, find whether the card moved (update tools/singles.json or tools/discover.js) or closed (CLOSED in tools/build-catalog.js). Run node tools/validate.js and npm run lint, commit on a branch, and report. Don't merge or push to main: the owner merges."
+  done_when: { path: data/health.json }
+  est_time: 30m
+  est_cost: $0
+
+- id: benefits-history
+  what: Read new Internet Archive copies into the benefits history (fees, earn rates, credits, perks)
+  why_manual: "Reading archived pages into periods is done by Claude in a session a person starts, never by the weekly job (docs/benefit-history.md)"
+  schedule: { months: [3, 6, 9, 12], day: 15 }
+  lead_days: 14
+  who: agent
+  agent_prompt: "In ~/dev/credit-cards, follow docs/benefit-history.md: find archived copies in data/history-captures.json newer than each card's last period in data/benefits-history.json, read them with the rules there, and run node tools/benefit-history.js to merge them. Run node tools/validate.js, commit, and don't push."
+  done_when: { path: data/benefits-history.json }
+  est_time: 2h
+  est_cost: $0
+  confirm: "Quarterly is assumed from the Archive's roughly one copy a quarter; the repo gives no schedule"
