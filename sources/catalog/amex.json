@@ -21,8 +21,7 @@
     "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
     "texts": [
       "American Express ® Gold Card",
-      "Learn More",
-      "View Details"
+      "Learn More"
     ],
     "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
   },
@@ -30,8 +29,7 @@
     "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
     "texts": [
       "Blue Cash Preferred ® Card",
-      "Learn More",
-      "View Details"
+      "Learn More"
     ],
     "from": "https://www.americanexpress.com/us/credit-cards/view-all-personal-cards/"
   },
@@ -179,10 +177,13 @@
     "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
   },
   {
-    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
-    "texts": [
-      "Hilton Honors Business Card"
-    ],
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-credit-card-amex/",
+    "texts": [],
+    "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+  },
+  {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors-american-express-business-credit-card-amex/",
+    "texts": [],
     "from": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
   }
 ]
