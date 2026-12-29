@@ -1,3 +1,5 @@
 {
- "changes": []
+ "changes": [],
+ "about": "Benefit changes spotted by the weekly read of each card's official page (4 reads a run): new numbers in its benefit text (annual fees, earn rates like 3x or 2%, credit amounts) appeared on at least two reads and the old numbers on none. seen: the first day the new numbers appeared; confirmed: the day the change was logged. what: the difference in words. Changes without numbers (a lounge or status perk) are not caught here; the Internet Archive history catches those later. read: whether it has been read into data/benefits-history.json. archive: an Internet Archive copy of the page saved when the change was spotted.",
+ "updated": "2026-12-28"
 }

@@ -113,6 +113,7 @@
     "url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
     "texts": [
       "Explore offer",
+      "Venture X Business",
       "View Card Details",
       "Venture X Business Card",
       "Explore card details"
@@ -127,15 +128,164 @@
     "from": "https://www.capitalone.com/credit-cards/compare/"
   },
   {
+    "url": "https://www.capitalone.com/credit-cards/platinum/",
+    "texts": [
+      "Platinum"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/venture-x/",
+    "texts": [
+      "Venture X Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/venture/",
+    "texts": [
+      "Venture Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/ventureone/",
+    "texts": [
+      "VentureOne Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "texts": [
+      "Quicksilver Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/savor/",
+    "texts": [
+      "Savor Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/ventureone-good-credit/",
+    "texts": [
+      "VentureOne Rewards for Good Credit"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-good-credit/",
+    "texts": [
+      "Quicksilver Rewards for Good Credit"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/savor-good-credit/",
+    "texts": [
+      "Savor Rewards for Good Credit"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/savorone/",
+    "texts": [
+      "SavorOne Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/quicksilverone/",
+    "texts": [
+      "QuicksilverOne Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/savor-student/",
+    "texts": [
+      "Savor Rewards for Students"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+    "texts": [
+      "Quicksilver Rewards for Students"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
+    "texts": [
+      "Quicksilver Secured Rewards"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/platinum-secured/",
+    "texts": [
+      "Platinum Secured"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
     "url": "https://www.capitalone.com/credit-cards/t-mobile/",
     "texts": [
+      "T-Mobile Visa®",
       "View Card Details"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/kohls/",
+    "texts": [
+      "Kohl's Rewards® Visa"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/rei/",
+    "texts": [
+      "REI Co-op Mastercard"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/potterybarn",
+    "texts": [
+      "Pottery Barn Key Rewards® Visa"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/williams-sonoma/",
+    "texts": [
+      "Williams Sonoma Key Rewards® Visa"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/westelm/",
+    "texts": [
+      "West Elm Key Rewards® Visa"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/thekeyrewards/",
+    "texts": [
+      "Key Rewards® Visa"
     ],
     "from": "https://www.capitalone.com/credit-cards/compare/"
   },
   {
     "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
     "texts": [
+      "Spark 2% Cash Plus",
       "View Card Details",
       "Spark 2% Cash Plus Card",
       "Explore card details"
@@ -145,9 +295,17 @@
   {
     "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
     "texts": [
+      "Spark 2% Cash",
       "View Card Details",
       "Spark 2% Cash Credit Card",
       "Explore card details"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select",
+    "texts": [
+      "Spark 1.5% Cash Select"
     ],
     "from": "https://www.capitalone.com/credit-cards/compare/"
   },
@@ -163,6 +321,7 @@
   {
     "url": "https://www.capitalone.com/small-business/credit-cards/spark-classic/",
     "texts": [
+      "Spark 1% Classic",
       "View Card Details",
       "Spark 1% Classic Credit Card",
       "Explore card details"
@@ -172,6 +331,7 @@
   {
     "url": "https://www.capitalone.com/small-business/credit-cards/venture-business/",
     "texts": [
+      "Venture Business",
       "View Card Details",
       "Venture Business Credit Card",
       "Explore card details"
@@ -181,6 +341,7 @@
   {
     "url": "https://www.capitalone.com/small-business/credit-cards/ventureone-business/",
     "texts": [
+      "VentureOne Business",
       "View Card Details",
       "VentureOne Business Credit Card",
       "Explore card details"
@@ -188,135 +349,33 @@
     "from": "https://www.capitalone.com/credit-cards/compare/"
   },
   {
+    "url": "https://www.capitalone.com/credit-cards/cabelas/",
+    "texts": [
+      "Cabela’s CLUB Card"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
+    "url": "https://www.capitalone.com/credit-cards/bass-pro-shops/",
+    "texts": [
+      "Bass Pro Shops CLUB Card"
+    ],
+    "from": "https://www.capitalone.com/credit-cards/compare/"
+  },
+  {
     "url": "https://www.capitalone.com/credit-cards/club-business/",
     "texts": [
+      "Bass Pro Shops and Cabela's CLUB Business card",
       "View Card Details"
     ],
     "from": "https://www.capitalone.com/credit-cards/compare/"
   },
   {
-    "url": "https://www.capitalone.com/credit-cards/platinum/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/venture-x/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/venture/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/ventureone/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/savor/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/ventureone-good-credit/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/quicksilver-good-credit/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/savor-good-credit/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/savorone/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/quicksilverone/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/savor-student/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/platinum-secured/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/kohls/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/rei/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/potterybarn/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/williams-sonoma/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/westelm/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/thekeyrewards/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/cabelas/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/bass-pro-shops/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
     "url": "https://www.capitalone.com/credit-cards/bjs-wholesale-club/",
-    "texts": [],
+    "texts": [
+      "BJ’s One® Mastercard®",
+      "BJ’s One+® Mastercard®"
+    ],
     "from": "https://www.capitalone.com/credit-cards/compare/"
-  },
-  {
-    "url": "https://www.capitalone.com/credit-cards/discover-it-cash-back/",
-    "texts": [],
-    "from": "https://www.capitalone.com/credit-cards/cash-back/"
   }
 ]
