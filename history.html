@@ -35,11 +35,15 @@
 <script src="common.js"></script>
 <script>
 (async function () {
-  const { $, esc, money, get } = CW;
+  const { $, esc, money, get, norm, checkedText, feeText } = CW;
   const [bh, catalog, current, spotted] = await Promise.all([get('data/benefits-history.json', { cards: {} }), get('data/catalog.json'), get('data/cards.json', { cards: [] }), get('data/changes.json', { changes: [] })]);
-  const today = Object.fromEntries(current.cards.map((c) => [c.id, c]));
   const B = bh.cards || {};
   const byId = Object.fromEntries(catalog.cards.map((k) => [k.id, k]));
+  // A card's details today, matched by its page's address as on the wallet (some ids differ between the files).
+  const byUrl = Object.fromEntries(current.cards.map((c) => [norm(c.url), c]));
+  const today = Object.fromEntries(catalog.cards.map((k) => [k.id, byUrl[norm(k.url)]]));
+  // The day this card's archived copies were read; each card has its own.
+  const read = (id) => checkedText({ checked: B[id].updated, checkedBy: B[id].reviewed ? 'person' : '' });
   // "Chase Sapphire Reserve", not "Chase Chase Sapphire Reserve" when the name already starts with the bank.
   const label = (id) => { const k = byId[id]; if (!k) return id; return k.name.toLowerCase().startsWith(k.issuer.toLowerCase()) ? k.name : `${k.issuer} ${k.name}`; };
   const ids = Object.keys(B).filter((id) => byId[id]).sort((a, b) => label(a).localeCompare(label(b)));
@@ -51,7 +55,7 @@
   const rate = (e) => `${e.rate}${e.unit === '%' ? '%' : 'x'} ${esc(e.on)}`;
   const earn = (p) => p.earn.map(rate).join('<br>');
   const credits = (p) => p.credits.map((c) => `${esc(c.name)}${c.perYear ? ` ${money(c.perYear)}/yr` : ''}`).join('<br>');
-  const fee = (p) => (p.annualFee == null ? '<span class="unk">?</span>' : money(p.annualFee));
+  const fee = (p) => (p.annualFee == null ? `<span class="unk">${esc(feeText(p))}</span>` : money(p.annualFee));
 
   function show(id) {
     const c = B[id];
@@ -65,10 +69,11 @@
       `<tr><td class="n"><a href="${esc(first.archive)}" rel="noopener">${month(first.from)}</a></td><td class="note">Earliest saved copy: ${first.annualFee == null ? 'fee not stated' : money(first.annualFee) + ' annual fee'}${first.earn.length ? '; ' + first.earn.map(rate).join(', ') : ''}</td></tr>`;
     $('#card').innerHTML =
       `<h2>${esc(label(id))}</h2>` +
+      `<p class="note">${read(id)}, from the archived copies</p>` +
       `<p class="totals">${n ? `Benefits changed ${n === 1 ? 'once' : n + ' times'}` : 'No change to its benefits found'} between ${month(first.from)} and ${month(c.periods.at(-1).to)}, across ${c.copies} saved copies of its page. <a href="https://web.archive.org/web/*/${esc(c.url)}" rel="noopener">Every saved copy</a>${byId[id] ? ` · <a href="${esc(byId[id].url)}" rel="noopener">the card's page today</a>` : ''}</p>` +
       `<div class="scroll"><table><tr><th>When</th><th>What changed</th></tr>${rows}</table></div>` +
       '<details><summary>Full benefits in each period</summary><div class="scroll"><table><tr><th>When</th><th>Fee</th><th>Earn</th><th>Credits</th><th>Perks</th></tr>' +
-      (today[id] ? `<tr class="today"><td class="n"><b>Today</b><div class="note">page read ${esc(today[id].checked || '')}</div></td><td class="n">${fee(today[id])}</td><td>${earn(today[id])}</td><td>${credits(today[id])}</td><td>${today[id].perks.map(esc).join('<br>')}</td></tr>` : '') +
+      (today[id] ? `<tr class="today"><td class="n"><b>Today</b><div class="note">${checkedText(today[id])}</div></td><td class="n">${fee(today[id])}</td><td>${earn(today[id])}</td><td>${credits(today[id])}</td><td>${today[id].perks.map(esc).join('<br>')}</td></tr>` : '') +
       [...c.periods].reverse().map((p) => `<tr><td class="n"><a href="${esc(p.archive)}" rel="noopener">${span(p.from, p.to)}</a></td><td class="n">${fee(p)}</td><td>${earn(p)}</td><td>${credits(p)}</td><td>${p.perks.map(esc).join('<br>')}</td></tr>`).join('') +
       '</table></div><p class="note">The Today row comes from the card\'s current page. Archived copies sometimes left parts of the page out, so something missing from the latest period but shown today probably didn\'t end.</p></details>' +
       (c.notes ? `<p class="note">Reading notes: ${esc(c.notes)}</p>` : '') +
@@ -90,7 +95,7 @@
     if (!words.length) { $('#results').innerHTML = ''; return; }
     const changes = (id) => B[id].periods.length - 1;
     $('#results').innerHTML = matches.length
-      ? matches.slice(0, 12).map((id, i) => `<li><button type="button" data-id="${esc(id)}"${i ? '' : ' class="on"'}>${esc(label(id))}<small>${changes(id) ? changes(id) + (changes(id) === 1 ? ' change' : ' changes') : 'no changes'}</small></button></li>`).join('') +
+      ? matches.slice(0, 12).map((id, i) => `<li><button type="button" data-id="${esc(id)}"${i ? '' : ' class="on"'}>${esc(label(id))}<small>${changes(id) ? changes(id) + (changes(id) === 1 ? ' change' : ' changes') : 'no changes'} · ${read(id)}</small></button></li>`).join('') +
         (matches.length > 12 ? `<li class="none">${matches.length - 12} more. Keep typing to narrow it down.</li>` : '')
       : '<li class="none">No card matches. Try fewer words, or the bank name.</li>';
   }

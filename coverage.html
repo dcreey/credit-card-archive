@@ -42,18 +42,20 @@
 <script src="common.js"></script>
 <script>
 (async function () {
-  const { $, esc } = CW;
-  const { catalog, all, listed, cards } = await CW.load();
+  const { $, esc, day, checkedText, feeKnown } = CW;
+  const { health, all, listed, cards } = await CW.load();
 
   // Cards each issuer lists today
   const iss = {};
-  for (const k of all) { if (k.program) continue; const r = (iss[k.issuer] ||= { listed: 0, biz: 0, detail: 0, closed: 0 }); if (k.status === 'closed') r.closed++; else if (k.status === 'listed') { r.listed++; if (k.business) r.biz++; if (k.detail) r.detail++; } }
+  for (const k of all) { if (k.program) continue; const r = (iss[k.issuer] ||= { listed: 0, biz: 0, detail: 0, closed: 0, list: [], page: [] }); if (k.status === 'listed') { const h = health.cards[k.id]; if (!k.source) { if (k.lastSeen) r.list.push(k.lastSeen); } else if (h && h.lastOk) r.page.push(day(h.lastOk)); } if (k.status === 'closed') r.closed++; else if (k.status === 'listed') { r.listed++; if (k.business) r.biz++; if (k.detail) r.detail++; } }
+  // When each bank's list was last read. Cards sold on a partner's own site are on no list: their pages' dates are used.
+  const oldest = (a) => a.slice().sort()[0];
+  const when = (r) => (r.list.length ? `Bank's list last read ${oldest(r.list)}` : r.page.length ? `Card page last loaded ${oldest(r.page)}` : r.listed ? 'Not checked yet' : 'No cards listed now');
   const n = listed.filter((k) => !k.program).length;
-  $('#catsum').textContent = `${n} cards listed on the "all cards" pages of ${Object.keys(iss).length} issuers, last checked ${catalog.checked}. A card that disappears from its issuer's list is kept and marked as no longer listed. ${cards.length} cards have full details so far.`;
-  $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed today</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([name, r]) => `<tr><td>${esc(name)}</td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
+  $('#catsum').textContent = `${n} cards from ${Object.keys(iss).length} issuers. A script reads each bank's "all cards" page about once a week; each row shows when. That only shows a card is on the list, not that its details were checked. A card that disappears from its issuer's list is kept and marked as no longer listed. ${cards.length} cards have full details so far.`;
+  $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed today</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([name, r]) => `<tr><td>${esc(name)}<div class="note">${when(r)}</div></td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
 
-  // What each card's page gave us. A fee note counts as the fee only when it gives one ("$0 to $99 a year").
-  const feeKnown = (c) => c.annualFee != null || /^\$\d[\d,]* to \$\d/.test(c.feeNote || '');
+  // What each card's page gave us.
   function coverage(c) {
     if (c.closed) return { level: 'closed', missing: ['card discontinued'] };
     // Complete means the fee, the earn rates (or that it earns none) and every credit's activation are known.
@@ -81,7 +83,7 @@
     `Airline cards complete: ${pct(air.filter((r) => r.level === 'complete').length, air.length)}`,
   ].map(esc).join('<br>');
   $('#coverage').innerHTML = '<tr><th>Card</th><th>Result</th><th>Read with</th><th>Credits</th><th>Missing</th><th>Not on the page</th></tr>' + rows.sort((a, b) => (a.level > b.level ? 1 : -1)).map(({ c, level, missing, notes }) =>
-    `<tr><td><a href="${esc(c.url)}" rel="noopener">${esc(c.issuer)} ${esc(c.name)}</a></td><td><span class="pill ${level === 'complete' ? 'ok' : 'part'}">${level}</span></td><td>${c.fetch === 'chrome' ? 'headless Chrome' : 'plain request'}</td><td class="n">${c.credits.length}</td><td class="note">${missing.map(esc).join('; ')}</td><td class="note">${(notes || []).map(esc).join('; ')}</td></tr>`).join('');
+    `<tr><td><a href="${esc(c.url)}" rel="noopener">${esc(c.issuer)} ${esc(c.name)}</a><div class="note">${checkedText(c)}</div></td><td><span class="pill ${level === 'complete' ? 'ok' : 'part'}">${level}</span></td><td>${c.fetch === 'chrome' ? 'headless Chrome' : 'plain request'}</td><td class="n">${c.credits.length}</td><td class="note">${missing.map(esc).join('; ')}</td><td class="note">${(notes || []).map(esc).join('; ')}</td></tr>`).join('');
 })();
 </script>
 </body>

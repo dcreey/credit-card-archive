@@ -21,10 +21,10 @@
 <main class="wrap">
   <section class="hero">
     <h1>Page status</h1>
-    <p class="lede">Every listed card's official page, and each bank's list of cards, is re-read once a week. If a page stops loading, moves, or blocks us, the card is flagged here and in the wallet, and its last good details stay up with their date. If a page's benefits change, the card is flagged until its details are read again and checked by a person.</p>
+    <p class="lede">Every listed card's official page, and each bank's list of cards, is re-read once a week. If a page stops loading, moves, or blocks us, the card is flagged here and in the wallet, and its last good details stay up with the date they were checked. If a page's benefits change, the card is flagged until its details are read again.</p>
   </section>
 
-  <h2>Last check</h2>
+  <h2>Last weekly read</h2>
   <p id="runsum" class="totals"></p>
 
   <h2>Cards that need attention</h2>
@@ -57,7 +57,7 @@
     .sort((a, b) => (health.cards[b.id].failStreak || 0) - (health.cards[a.id].failStreak || 0));
   $('#problems').innerHTML = probs.length ? '<tr><th>Card</th><th>State</th><th>Since</th><th>Failed checks in a row</th><th>What happened</th></tr>' + probs.map((k) => {
     const h = health.cards[k.id];
-    return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a></td><td><span class="pill bad">${h.status !== 'ok' ? h.status : 'changed'}</span></td><td class="n">${h.status !== 'ok' ? day(h.since) : h.changed || ''}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(health, k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
+    return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a><div class="note">Page last tried ${day(h.checked)}</div></td><td><span class="pill bad">${h.status !== 'ok' ? h.status : 'changed'}</span></td><td class="n">${h.status !== 'ok' ? day(h.since) : h.changed || ''}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(health, k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
   }).join('') : '<tr><td class="note">Every listed card\'s page loaded on the last check, and no details are out of date.</td></tr>';
 
   // Fee history per card, from the Internet Archive.
@@ -68,7 +68,7 @@
   $('#histsum').textContent = withHist.length ? `${withHist.length} cards traced so far (updated ${history.updated}); ${feeChanged.length} changed their annual fee.` : 'Not traced yet.';
   $('#changes').innerHTML = feeChanged.length ? '<tr><th>Card</th><th>Annual fee over time</th><th>Archived pages</th></tr>' + feeChanged.map((k) => {
     const v = H[k.id].versions.filter((x) => x.fee != null);
-    return `<tr><td>${esc(k.issuer)} ${esc(k.name)}</td><td class="n">${v.map((x) => `$${x.fee} <span class="note">${x.from.slice(0, 7)}</span>`).join(' → ')}</td><td><a href="https://web.archive.org/web/*/${esc(H[k.id].url)}" rel="noopener">all copies</a></td></tr>`;
+    return `<tr><td>${esc(k.issuer)} ${esc(k.name)}<div class="note">${H[k.id].checked ? 'Updated ' + esc(H[k.id].checked) : 'Not checked yet'}</div></td><td class="n">${v.map((x) => `$${x.fee} <span class="note">${x.from.slice(0, 7)}</span>`).join(' → ')}</td><td><a href="https://web.archive.org/web/*/${esc(H[k.id].url)}" rel="noopener">all copies</a></td></tr>`;
   }).join('') : '<tr><td class="note">No fee changes found yet.</td></tr>';
 })();
 </script>

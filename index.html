@@ -35,7 +35,7 @@
     <ol class="how">
       <li><b>Pick your cards</b> below. Search by bank, airline or hotel.</li>
       <li><b>See your credits</b>: amounts, reset dates and what to activate.</li>
-      <li><b>Ask your AI</b>: one click opens Claude or ChatGPT with your cards filled in.</li>
+      <li><b>Ask your AI</b>: one click copies your cards and opens Claude or ChatGPT. Paste them in.</li>
     </ol>
   </section>
 
@@ -71,7 +71,7 @@
   <div class="ways">
     <div class="way">
       <h3>The buttons above</h3>
-      <p>Claude and ChatGPT open in a new tab with your cards and question filled in. For Gemini, Copilot, a local model or anything else, press <b>Copy for any AI</b> and paste.</p>
+      <p>Your cards and question are copied, and Claude or ChatGPT opens in a new tab: paste them in. Your cards are never put in a web address. For Gemini, Copilot, a local model or anything else, press <b>Copy for any AI</b> and paste.</p>
     </div>
     <div class="way">
       <h3>Point it at the data</h3>
@@ -81,27 +81,26 @@
     </div>
     <div class="way">
       <h3>Attach the file</h3>
-      <p>Download <a href="data/cards.json" download>cards.json</a> (about 80 KB) and attach it to a chat, or load it in your own scripts. It's updated weekly.</p>
+      <p>Download <a href="data/cards.json" download>cards.json</a> (about 80 KB) and attach it to a chat, or load it in your own scripts. Each card has the date its details were <code>checked</code>.</p>
     </div>
   </div>
 </main>
 
 <footer><div class="wrap">
-  Not financial advice. Card terms change; every card links to the issuer's own page, which is checked weekly (<a href="status.html">page status</a>). Missing a card, or found a mistake? <a href="https://github.com/dcreey/credit-card-archive/issues/new/choose">Tell us</a>. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
+  Not financial advice. Card terms change; every card links to the issuer's own page, which is loaded weekly to look for changes (<a href="status.html">page status</a>). Missing a card, or found a mistake? <a href="https://github.com/dcreey/credit-card-archive/issues/new/choose">Tell us</a>. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
 </div></footer>
 <div id="toast"></div>
 
 <script src="common.js"></script>
 <script>
 (async function () {
-  const { $, esc, money, day, toast, pageState } = CW;
+  const { $, esc, money, day, toast, pageState, checkedText, feeText, feeRange, ended } = CW;
   const { data, health, history, all, listed, cards } = await CW.load();
   const byKey = Object.fromEntries(all.map((k) => [k.id, k]));
   const KEY = 'cards.selected.v2';
   let selected = new Set(JSON.parse(localStorage.getItem(KEY) || '[]').filter((id) => byKey[id]));
   const save = () => localStorage.setItem(KEY, JSON.stringify([...selected]));
   const flagged = (k) => pageState(health, k).some((x) => x.warn);
-  const checked = health.run ? day(health.run.date) : data.checked;
   $('#search').placeholder = `Search ${listed.length} cards: bank, airline, hotel, store…`;
   // Filters live in the address (?q=…&business=1&store=1&ask=…), so a view can be bookmarked or shared.
   // The picked cards stay in this browser only.
@@ -131,8 +130,8 @@
     let html = '', last = '';
     for (const k of list) {
       if (k.issuer !== last) { html += `<div class="issuer">${esc(k.issuer)}</div>`; last = k.issuer; }
-      const tag = k.detail ? (k.detail.annualFee ? '$' + k.detail.annualFee : '$0') : '';
-      html += `<label class="${k.detail || selected.has(k.id) ? '' : 'dim'}"><input type="checkbox" value="${k.id}" ${selected.has(k.id) ? 'checked' : ''}> <span>${esc(k.name)}${k.business ? ' <small>business</small>' : ''} <small>${tag}</small>${flagged(k) ? ' <small class="unk" title="See the note on the card">⚠</small>' : ''}</span></label>`;
+      const tag = k.detail ? (k.detail.annualFee == null && !feeRange(k.detail) ? 'fee not known' : esc(feeText(k.detail))) : '';
+      html += `<label class="${k.detail || selected.has(k.id) ? '' : 'dim'}"><input type="checkbox" value="${k.id}" ${selected.has(k.id) ? 'checked' : ''}> <span>${esc(k.name)}${k.business ? ' <small>business</small>' : ''} <small>${tag}</small>${flagged(k) ? ' <small class="unk" title="See the note on the card">⚠</small>' : ''}<small class="when">${checkedText(k.detail)}</small></span></label>`;
     }
     $('#picker').innerHTML = html || '<p class="muted">No cards match.</p>';
     $('#chosen').innerHTML = selected.size
@@ -147,8 +146,8 @@
   const stateHtml = (k) => pageState(health, k).map((x) => `<p class="state${x.warn ? ' warn' : ''}">${x.warn ? '⚠ ' : ''}${esc(x.text)}</p>`).join('');
   function creditRow(cr) {
     const act = cr.activation === true ? 'Yes' : cr.activation === false ? 'No' : '<span class="unk">Not stated</span>';
-    const amt = cr.each && cr.perYear ? `${money(cr.each)} → ${money(cr.perYear)}/yr` : cr.perYear ? `${money(cr.perYear)}/yr` : money(cr.each);
-    return `<tr><td>${esc(cr.name)}${cr.note ? `<div class="note">${esc(cr.note)}</div>` : ''}</td><td class="n">${amt}</td><td>${esc(data.periods[cr.period] || cr.period)}</td><td>${act}</td><td class="n">${cr.ends || ''}</td></tr>`;
+    const amt = cr.each && cr.perYear ? `${money(cr.each)} → ${money(cr.perYear)}/yr` : cr.perYear ? `${money(cr.perYear)}/yr` : money(cr.each) || '<span class="unk">Not stated</span>';
+    return `<tr><td>${esc(cr.name)}${cr.note ? `<div class="note">${esc(cr.note)}</div>` : ''}</td><td class="n">${amt}</td><td>${data.periods[cr.period] ? esc(data.periods[cr.period]) : '<span class="unk">Not stated</span>'}</td><td>${act}</td><td class="n">${cr.ends ? (ended(cr) ? '<span class="unk">Ended</span> ' : '') + esc(cr.ends) : '<span class="note">Not stated</span>'}</td></tr>`;
   }
   // The card's annual fee over the years, from the Internet Archive's copies of its page.
   function historyHtml(k) {
@@ -164,13 +163,17 @@
     const bare = picked.filter((k) => !k.detail);
     if (!picked.length) { $('#wallet').innerHTML = '<p class="muted">Pick a card above to see its credits here.</p>'; return; }
     const fees = withD.reduce((s, k) => s + (k.detail.annualFee || 0), 0);
-    const credits = withD.reduce((s, k) => s + k.detail.credits.reduce((t, cr) => t + (cr.perYear || 0), 0), 0);
-    let out = `<p class="totals">${picked.length} card${picked.length > 1 ? 's' : ''} · annual fees ${money(fees)} · credits if you use every one ${money(credits)}/yr</p>`;
+    const credits = withD.reduce((s, k) => s + k.detail.credits.reduce((t, cr) => t + (ended(cr) ? 0 : cr.perYear || 0), 0), 0);
+    // What the totals can't include is said beside them, so a gap never reads as $0.
+    const noFee = picked.filter((k) => !k.detail || k.detail.annualFee == null).length;
+    const noAmt = withD.reduce((s, k) => s + k.detail.credits.filter((cr) => !ended(cr) && cr.perYear == null).length, 0);
+    const left = [noFee ? `${noFee} card${noFee > 1 ? 's' : ''} with no single known fee` : '', noAmt ? `${noAmt} credit${noAmt > 1 ? 's' : ''} with no yearly amount` : '', bare.length ? `credits on ${bare.length} card${bare.length > 1 ? 's' : ''} not read yet` : ''].filter(Boolean);
+    let out = `<p class="totals">${picked.length} card${picked.length > 1 ? 's' : ''} · annual fees ${money(fees)} · credits if you use every one ${money(credits)}/yr${left.length ? `<br><span class="note">Not counted: ${left.join('; ')}.</span>` : ''}</p>`;
     for (const k of withD) {
       const c = k.detail;
-      out += `<div class="card"><h3>${esc(c.issuer)} ${esc(c.name)}</h3><div class="fee">Annual fee ${money(c.annualFee)}${c.feeNote ? ' (' + esc(c.feeNote) + ')' : ''} · <a href="${esc(c.url)}" rel="noopener">issuer's page</a></div>${stateHtml(k)}${historyHtml(k)}`;
+      out += `<div class="card"><h3>${esc(c.issuer)} ${esc(c.name)}</h3><div class="fee">Annual fee ${esc(feeText(c))}${c.feeNote && c.feeNote !== feeText(c) ? ' (' + esc(c.feeNote) + ')' : ''} · <a href="${esc(c.url)}" rel="noopener">issuer's page</a></div>${stateHtml(k)}${historyHtml(k)}`;
       if (c.noRewards) out += '<p class="note">Earns no rewards.</p>';
-      if (c.earn.length) out += `<p class="note">${c.earn.map((e) => `<b>${e.rate}${e.unit}</b> ${esc(e.on)}${e.ends ? ' (to ' + e.ends + ')' : ''}`).join(' · ')}</p>`;
+      if (c.earn.length) out += `<p class="note">${c.earn.map((e) => `<b>${e.rate}${e.unit}</b> ${esc(e.on)}${e.ends ? (ended(e) ? ' (ended ' : ' (to ') + esc(e.ends) + ')' : ''}`).join(' · ')}</p>`;
       if (c.rotating && c.rotating.length) out += `<p class="note">${c.rotating.map((r) => (typeof r === 'string' ? esc(r) : `<b>${esc(r.quarter)}:</b> ${esc(r.categories)}`)).join('<br>')}</p>`;
       if (c.credits.length) out += `<div class="scroll"><table><tr><th>Credit</th><th>Amount</th><th>Resets</th><th>Activate?</th><th>Ends</th></tr>${c.credits.map(creditRow).join('')}</table></div>`;
       if (c.perks.length) out += `<p class="note">Also: ${c.perks.map(esc).join(' · ')}</p>`;
@@ -189,16 +192,16 @@
     shop: 'I am shopping for a new credit card. First ask me about my monthly spending by category, which airlines and hotels I use, whether I pay a balance, and which perks I would actually use. Then rank the cards below by value to me after annual fees, and explain the trade-offs. Use only this data; do not recommend sign-up links.',
   };
   function compact(c) {
-    const cr = c.credits.map((x) => `${x.name} ${x.perYear ? money(x.perYear) + '/yr' : money(x.each)} (${x.period}${x.each && x.perYear ? ', ' + money(x.each) + ' each' : ''}${x.activation ? ', activate' : ''}${x.ends ? ', ends ' + x.ends : ''})`);
-    return `${c.issuer} ${c.name}: fee ${money(c.annualFee)}${c.feeNote ? ' (' + c.feeNote + ')' : ''}. Earn: ${c.noRewards ? 'no rewards' : c.earn.map((e) => e.rate + e.unit + ' ' + e.on).join('; ')}.${cr.length ? ' Credits: ' + cr.join('; ') + '.' : ''}${c.perks.length ? ' Perks: ' + c.perks.join('; ') + '.' : ''} Source: ${c.url}`;
+    const cr = c.credits.map((x) => `${x.name} ${x.perYear ? money(x.perYear) + '/yr' : money(x.each) || 'amount not stated'} (${data.periods[x.period] ? x.period : 'reset not stated'}${x.each && x.perYear ? ', ' + money(x.each) + ' each' : ''}${x.activation ? ', activate' : x.activation == null ? ', activation not stated' : ''}${x.ends ? (ended(x) ? ', ENDED ' : ', ends ') + x.ends : ''})`);
+    return `${c.issuer} ${c.name}: fee ${feeText(c)}${c.feeNote && c.feeNote !== feeText(c) ? ' (' + c.feeNote + ')' : ''}. Earn: ${c.noRewards ? 'no rewards' : c.earn.map((e) => e.rate + e.unit + ' ' + e.on + (e.ends ? (ended(e) ? ' (ENDED ' : ' (ends ') + e.ends + ')' : '')).join('; ') || 'not stated'}.${cr.length ? ' Credits: ' + cr.join('; ') + '.' : ''}${c.perks.length ? ' Perks: ' + c.perks.join('; ') + '.' : ''} ${checkedText(c)}. Source: ${c.url}`;
   }
   const caveat = (k) => { const w = pageState(health, k).filter((x) => x.warn); return w.length ? ` (Warning: ${w.map((x) => x.text).join(' ')})` : ''; };
   function prompt() {
     const q = $('#question').value;
-    const head = `Card data from each issuer's public page, via wallet.usefulailab.org (checked ${checked}). Terms change, so say if something looks out of date.`;
-    if (q === 'shop') return `${QUESTIONS.shop}\n\n${head}\n${listed.filter((k) => k.detail && inScope(k)).map((k) => compact(k.detail) + caveat(k)).join('\n')}\n\nAlso offered today, details not collected (look up any that fit): ${listed.filter((k) => !k.detail && !k.program && inScope(k)).map((k) => k.issuer + ' ' + k.name).join('; ')}`;
+    const head = `Card data from each issuer's public page, via wallet.usefulailab.org. Each card shows the day its details were checked.${health.run ? ` The weekly job last loaded the pages on ${day(health.run.date)}, to look for changes; that is not when the details were checked.` : ''} Terms change, so say if something looks out of date.`;
+    if (q === 'shop') return `${QUESTIONS.shop}\n\n${head}\n${listed.filter((k) => k.detail && inScope(k)).map((k) => compact(k.detail) + caveat(k)).join('\n')}\n\nAlso listed by their banks, details not checked yet (look up any that fit): ${listed.filter((k) => !k.detail && !k.program && inScope(k)).map((k) => k.issuer + ' ' + k.name).join('; ')}`;
     const picked = all.filter((k) => selected.has(k.id) && inScope(k));
-    const lines = picked.map((k) => (k.detail ? compact(k.detail) : `${k.issuer} ${k.name}: details not collected yet; read them from the issuer's page ${k.url}`) + caveat(k));
+    const lines = picked.map((k) => (k.detail ? compact(k.detail) : `${k.issuer} ${k.name}: details not checked yet; read them from the issuer's page ${k.url}`) + caveat(k));
     return `I have these credit cards: ${picked.map((k) => k.issuer + ' ' + k.name).join(', ')}.\n\n${QUESTIONS[q]}\n\n${head}\n${lines.join('\n')}`;
   }
   function updateAsk() {
@@ -207,8 +210,8 @@
     const ready = shop || selected.size - left;
     document.querySelectorAll('.ask button[data-llm]').forEach((b) => (b.disabled = !ready));
     $('#asknote').textContent = !ready ? 'Pick at least one card first, or choose the shopping question.'
-      : shop ? 'Sends the public details of every card here. Your AI will ask about your spending first.'
-      : 'Sends only the names of the cards you picked and their public details.';
+      : shop ? 'Copies the public details of every card here for you to paste. Your AI will ask about your spending first.'
+      : 'Copies only the names of the cards you picked and their public details, for you to paste.';
     if (left && !shop) $('#asknote').textContent += ` ${left} picked card${left > 1 ? 's are' : ' is'} left out: tick Business cards or Store cards to include ${left > 1 ? 'them' : 'it'}.`;
     else if (shop && !$('#showBiz').checked) $('#asknote').textContent += ' Business cards are left out unless Business cards is ticked.';
     document.querySelectorAll('.use').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.q === $('#question').value)));
@@ -219,9 +222,12 @@
     if (!llm) return;
     const p = prompt();
     const home = { claude: 'https://claude.ai/new', chatgpt: 'https://chatgpt.com/' }[llm];
-    if (home && encodeURIComponent(p).length < 8000) return window.open(home + '?q=' + encodeURIComponent(p), '_blank', 'noopener');
+    // Which cards someone holds is personal, so it never goes in a link: the prompt is copied instead. Only the
+    // shopping question, which is public data alone, may ride in the address.
+    const personal = $('#question').value !== 'shop';
+    if (home && !personal && encodeURIComponent(p).length < 8000) return window.open(home + '?q=' + encodeURIComponent(p), '_blank', 'noopener');
     await navigator.clipboard.writeText(p);
-    if (home) { toast('Too long for a link, so it was copied. Paste it in.'); window.open(home, '_blank', 'noopener'); }
+    if (home) { toast('Copied. Paste it into the chat that opens.'); window.open(home, '_blank', 'noopener'); }
     else toast('Copied. Paste it into any AI.');
   });
   // Use-case buttons pick the question and take you to the next step.

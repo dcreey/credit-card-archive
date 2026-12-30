@@ -30,17 +30,29 @@ window.CW = (function () {
     return { data, catalog, health, listings, history, all, listed, cards: data.cards };
   }
 
+  // The day each entry was last checked, and who or what checked it (lab rules 37 and 38). A card's own date is
+  // the only one used: with no date of its own it is "Not checked yet", never the file's or the weekly job's date.
+  const isDay = (d) => typeof d === 'string' && /^20\d\d-\d\d-\d\d$/.test(d);
+  const checkedText = (d) => (d && isDay(d.checked) ? `Checked ${d.checked} by ${d.checkedBy === 'person' ? 'a person' : 'Claude (AI)'}` : 'Not checked yet');
+  // A fee note counts as the fee only when it gives a range ("$0 to $99 a year").
+  const feeRange = (c) => (/^\$\d[\d,]* to \$\d/.test(c.feeNote || '') ? c.feeNote : '');
+  const feeKnown = (c) => c.annualFee != null || !!feeRange(c);
+  const feeText = (c) => (c.annualFee != null ? money(c.annualFee) : feeRange(c) || 'not known');
+  // An end date is the last day something works, on the visitor's own calendar.
+  const today = () => { const d = new Date(); return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-'); };
+  const ended = (x) => !!x.ends && x.ends < today();
+
   const WHY = { blocked: 'the site refused the request', gone: 'the page no longer exists', degraded: "the page loaded without the card's terms", error: 'the page did not load' };
   // What we know about a card's page: is it loading, and do its details still match it?
   function pageState(health, k) {
     const h = health.cards[k.id];
     const d = k.detail;
     const out = [];
-    if (h && h.status !== 'ok') out.push({ warn: true, text: `The issuer's page has not loaded since ${day(h.since)} (${WHY[h.status] || h.status}${h.note ? ': ' + h.note : ''}).${d ? ` These details are from ${h.lastOk ? day(h.lastOk) : 'an earlier read'}; check the source before relying on them.` : ''}` });
+    if (h && h.status !== 'ok') out.push({ warn: true, text: `The issuer's page has not loaded since ${day(h.since)} (${WHY[h.status] || h.status}${h.note ? ': ' + h.note : ''}).${d ? ` Check the source before relying on these details.` : ''}` });
     else if (h && d && h.detailsStale) out.push({ warn: true, text: `The issuer's page changed on ${h.changed}, after these details were read. Check the source; an update is waiting for review.` });
-    else if (h) out.push({ warn: false, text: `Page checked ${day(h.lastOk)}${h.changed && h.changed !== day(h.lastOk) ? `; benefits unchanged since ${h.changed}` : ''}.` });
-    if (d && d.reviewed === false) out.push({ warn: false, text: `Details read by Claude from the issuer's page${d.checked ? ' on ' + d.checked : ''}.` });
+    else if (h) out.push({ warn: false, text: `Page last loaded ${day(h.lastOk)}${h.changed && h.changed !== day(h.lastOk) ? `; benefits unchanged since ${h.changed}` : ''}.` });
+    out.push({ warn: false, text: `${checkedText(d)}${d && isDay(d.checked) ? ", from the issuer's page" : ''}.` });
     return out;
   }
-  return { $, esc, money, day, norm, get, toast, load, pageState, WHY };
+  return { $, esc, money, day, norm, get, toast, load, pageState, WHY, checkedText, feeKnown, feeRange, feeText, ended };
 })();
