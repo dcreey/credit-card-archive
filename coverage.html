@@ -24,7 +24,7 @@
     <p class="lede">Which cards are here, and how much of each one a script can read from the bank's own public page, with no login.</p>
   </section>
 
-  <h2>Cards offered today</h2>
+  <h2>Cards on each bank's list</h2>
   <p class="muted" id="catsum"></p>
   <div class="scroll"><table id="catalog"></table></div>
 
@@ -53,7 +53,7 @@
   const when = (r) => (r.list.length ? `Bank's list last read ${oldest(r.list)}` : r.page.length ? `Card page last loaded ${oldest(r.page)}` : r.listed ? 'Not checked yet' : 'No cards listed now');
   const n = listed.filter((k) => !k.program).length;
   $('#catsum').textContent = `${n} cards from ${Object.keys(iss).length} issuers. A script reads each bank's "all cards" page about once a week; each row shows when. That only shows a card is on the list, not that its details were checked. A card that disappears from its issuer's list is kept and marked as no longer listed. ${cards.length} cards have full details so far.`;
-  $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed today</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([name, r]) => `<tr><td>${esc(name)}<div class="note">${when(r)}</div></td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
+  $('#catalog').innerHTML = '<tr><th>Issuer</th><th>Listed</th><th>Business</th><th>With details</th><th>Recently closed</th></tr>' + Object.entries(iss).sort((a, b) => b[1].listed - a[1].listed).map(([name, r]) => `<tr><td>${esc(name)}<div class="note">${when(r)}</div></td><td class="n">${r.listed}</td><td class="n">${r.biz}</td><td class="n">${r.detail}</td><td class="n">${r.closed || ''}</td></tr>`).join('');
 
   // What each card's page gave us.
   function coverage(c) {

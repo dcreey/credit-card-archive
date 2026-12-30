@@ -92,12 +92,16 @@ const seenOn = (issuer, old) => {
   const d = !l ? null : l.status === 'ok' ? l.checked.slice(0, 10) : (old || {}).lastSeen;
   return d ? { lastSeen: d } : {};
 };
+const loadedOn = (id) => { const d = (health[id] || {}).lastOk; return d ? { lastSeen: d.slice(0, 10) } : {}; };
 
 const cards = [];
 const perIssuer = {};
 // Cards named on a listing page without their own link (Bilt's three cards share one page).
 for (const [issuer, fix] of Object.entries(FIX)) for (const a of fix.add || []) {
-  cards.push({ id: issuer + '-' + a.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-card-?$|-$/g, ''), issuer: ISSUER_NAMES[issuer], name: a.name, url: a.url, business: false, status: 'listed', firstSeen: (prevByUrl[a.url] || {}).firstSeen || today, ...seenOn(issuer, prevByUrl[a.url]), details: detailed.has(a.url) });
+  const id = issuer + '-' + a.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-card-?$|-$/g, '');
+  // Bilt has no "all cards" list to read, so its cards count as seen when their own page loaded.
+  const noList = !listings[issuer] && !fs.existsSync(path.join(dir, `${issuer}.json`));
+  cards.push({ id, issuer: ISSUER_NAMES[issuer], name: a.name, url: a.url, business: false, status: 'listed', firstSeen: (prevByUrl[a.url] || {}).firstSeen || today, ...(noList ? { source: "card's own page", ...loadedOn(id) } : seenOn(issuer, prevByUrl[a.url])), details: detailed.has(a.url) });
   perIssuer[issuer] = (perIssuer[issuer] || 0) + 1;
 }
 for (const file of fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f)).sort()) {
@@ -131,8 +135,7 @@ for (const file of fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f)
 const singles = JSON.parse(fs.readFileSync(path.join(__dirname, 'singles.json'), 'utf8'));
 for (const c of singles.cards) {
   const id = 'partner-' + c.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
-  const loaded = (health[id] || {}).lastOk;
-  cards.push({ id, issuer: c.issuer, name: c.name, url: c.url, business: false, status: 'listed', source: "card's own page", firstSeen: (prevByUrl[c.url] || {}).firstSeen || today, ...(loaded ? { lastSeen: loaded.slice(0, 10) } : {}), details: detailed.has(c.url), ...(c.storeOnly ? { storeOnly: true } : {}) });
+  cards.push({ id, issuer: c.issuer, name: c.name, url: c.url, business: false, status: 'listed', source: "card's own page", firstSeen: (prevByUrl[c.url] || {}).firstSeen || today, ...loadedOn(id), details: detailed.has(c.url), ...(c.storeOnly ? { storeOnly: true } : {}) });
   perIssuer.partner = (perIssuer.partner || 0) + 1;
 }
 // Cards known to have closed to new applicants recently, with where that was reported.

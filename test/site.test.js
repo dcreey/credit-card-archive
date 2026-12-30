@@ -192,13 +192,14 @@ test('a card on a list that failed to load keeps the day it was last seen', () =
     put('data/cards.json', { cards: [] });
     put('data/catalog.json', { cards: [cat('regions-life', 'Life', { url: regions, lastSeen: '2026-12-22' })] });
     put('data/listings.json', { issuers: { regions: { checked: '2026-12-28T00:00:00Z', status: 'failed' }, pnc: { checked: '2026-12-28T00:00:00Z', status: 'ok' } } });
-    put('data/health.json', { cards: { 'partner-loaded': { lastOk: '2026-12-21T00:00:00Z' } } });
+    put('data/health.json', { cards: { 'bilt-bilt-blue': { lastOk: '2026-12-20T00:00:00Z' }, 'partner-loaded': { lastOk: '2026-12-21T00:00:00Z' } } });
     put('tools/singles.json', { cards: [{ issuer: 'A', name: 'Loaded', url: U + 'l' }, { issuer: 'A', name: 'Never', url: U + 'n' }] });
     fs.copyFileSync(path.join(site, 'tools', 'build-catalog.js'), path.join(dir, 'tools', 'build-catalog.js'));
     execFileSync(process.execPath, [path.join(dir, 'tools', 'build-catalog.js')]);
     const seen = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(dir, 'data', 'catalog.json'), 'utf8')).cards.map((c) => [c.url, c.lastSeen]));
     assert.equal(seen[regions], '2026-12-22');
     assert.equal(seen[pnc], '2026-12-28');
+    assert.equal(seen['https://www.bilt.com/card#blue'], '2026-12-20'); // no list to read: its own page's date
     assert.equal(seen[U + 'l'], '2026-12-21');
     assert.equal(seen[U + 'n'], undefined);
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
