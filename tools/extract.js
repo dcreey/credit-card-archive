@@ -127,6 +127,7 @@ function save(k, out, by) {
       sourceHash: health[k.id].textHash, checked: today,
       reviewed: false, extractedBy: by,
     };
+    delete card.checkedBy; // the new reading is Claude's, whoever checked the last one
     if (!card.feeNote) delete card.feeNote;
     if (!card.gaps.length) delete card.gaps;
     const i = db.cards.findIndex((c) => c.id === card.id);

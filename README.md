@@ -43,7 +43,8 @@ The data comes from banks' pages and from anyone who opens an issue, so all of i
 
 ## Reviewing
 
-- A changed page: open the card's page and compare it with the card in `data/cards.json`, fix the card, then `node tools/mark-reviewed.js <id>`.
+- A changed page: open the card's page and compare it with the card in `data/cards.json`, fix the card, then `node tools/mark-reviewed.js <id>`, which records today as its `checked` date and `checkedBy: person`.
+- `checked` is the day someone or something opened the card's page and found its details there (lab rule 38). It is Claude unless `checkedBy` says a person. The weekly job only loads pages, so it never changes `checked`; a card with no date shows "Not checked yet".
 - A failing page (listed in the Weekly data pull request): open its link. If the card moved, update its URL (for partner-site cards, `tools/singles.json`; otherwise the issuer's entry in `tools/discover.js`). If it closed, add it to `CLOSED` in `tools/build-catalog.js`.
 
 ## Running it yourself
@@ -57,7 +58,7 @@ node tools/pipeline.js --discover --no-extract
 
 `sources/` (raw pages) and `snapshots/` (benefit text) stay on the machine that ran the job and are never committed.
 
-Before a pull request, `npm run lint` runs the same checks as `.github/workflows/lint.yml` (it also needs `actionlint`, `ratchet`, `shellcheck` and `zizmor`, for example from Homebrew).
+`npm test` runs the unit tests (Node's own test runner, nothing to install). Before a pull request, `npm run lint` runs the same checks as `.github/workflows/lint.yml` (it also needs `actionlint`, `ratchet`, `shellcheck` and `zizmor`, for example from Homebrew).
 
 ## Website
 

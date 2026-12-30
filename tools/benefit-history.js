@@ -127,7 +127,7 @@ if (opt('--inputs')) {
     });
     // Changes the daily read spotted on or before the last copy are now read into the history.
     if (changes) for (const c of changes.changes) if (c.id === id && !c.read && c.seen <= periods.at(-1).to) c.read = true;
-    out.cards[id] = { url: history[id] ? history[id].url : '', copies: list.length, periods, ...(r.notes ? { notes: r.notes } : {}), readBy: process.env.READ_BY || 'Claude (Claude Code session)', reviewed: false };
+    out.cards[id] = { url: history[id] ? history[id].url : '', copies: list.length, periods, ...(r.notes ? { notes: r.notes } : {}), readBy: process.env.READ_BY || 'Claude (Claude Code session)', updated: new Date().toISOString().slice(0, 10), reviewed: false };
     ok++;
   }
   out.about = "Each card's ongoing benefits over time, read from its official page as archived by the Internet Archive (about one copy a quarter since 2018). periods: from and to are the dates of the first and last archived copy showing that set of benefits; a new period starts when the fee, an earn rate, a credit or a perk changes (rewording and welcome offers don't count). changes says what changed from the period before. archive links to the copy where the period starts. Read by Claude from the archived text and not yet checked by a person (reviewed: false); the dates are as precise as the archive's copies.";

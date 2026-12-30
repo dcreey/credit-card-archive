@@ -119,6 +119,7 @@
    ],
    "notes": "Spending-above-limit text dropped from the page in 2020; kept as nothing contradicts it. Purchase protection may predate its first appearance in the text. 2020 merchant credits looked like a limited-time offer with no stated end date.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-american-express-blue-business-plus-amex": {
@@ -295,6 +296,7 @@
    ],
    "notes": "Early pages showed fewer benefits; perks added in 2018-05 and 2026-10 may reflect fuller page capture rather than new benefits. The 2020 merchant credits look like a limited-time offer; text gave no end date.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-american-express-business-gold-card-amex": {
@@ -712,6 +714,7 @@
    ],
    "notes": "Page captures flicker: in Oct 2020 the 25% airline bonus, Travel Collection, baggage insurance and employee-card lines disappeared and the airline bonus reappeared in mid-2022, so those were treated as capture gaps rather than changes until the bonus dropped again in Apr 2023. Purchase protection appears briefly in 2020 and again from Jul 2026. Global Assist and Travel Collection are not mentioned after 2020 but were not explicitly ended until the Jul 2026 page, which lists a different perk set. G Suite and ZipRecruiter were first-year credits.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-american-express-business-green-card-amex": {
@@ -840,6 +843,7 @@
    ],
    "notes": "Fee shown as $0 intro first year then $95 for much of the history; $95 used throughout. The 2026-10 copy shows the fee label without a value; $95 carried. Baggage insurance missing from 2020-10 to 2026-10 is probably page scraping rather than a real removal.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-american-express-business-platinum-amex": {
@@ -1802,6 +1806,7 @@
    ],
    "notes": "From late 2020 to late 2023 the archived page was a shorter summary: Global Entry/TSA, Fine Hotels & Resorts, Marriott and Hilton status, car rental status and (until 2022) the 35% points back were not listed, then reappeared; they are treated as continuing. The 2022-01 copy shows the $595 fee with $695 for applications from 1/13/2022. In 2024 some credits (Dell, Indeed, Adobe) were shown with end dates (12/31/24, later 6/30/2025 for Dell) and then continued; those dates are not recorded as changes. The first copy (2018-01) listed only a few benefits, so the 2018-05 period mostly reflects fuller page text rather than new benefits.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-amex-marriott-bonvoy-business": {
@@ -1910,6 +1915,7 @@
    ],
    "notes": "Copies from 2020-10 to 2023-04 dropped the status, free night and night-credit text (page layout); treated as continuous since they reappear unchanged in 2023-07. Fee not stated before 2020-07. 'Boingo enrollment required' in 2019 had no benefit context; ignored. 2025-04 copy briefly lacked earn lines; treated as layout gap.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-graphite-business-cash-unlimited-card": {
@@ -1950,6 +1956,7 @@
    ],
    "notes": "Cash back paid as Reward Dollars, usable as statement credit or at Amazon checkout.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-business-hilton-honors": {
@@ -2164,6 +2171,7 @@
    ],
    "notes": "Early copies are partial: Gold status appears in 2022-04, vanishes, and returns in 2024-04; the 6X categories vanish in 2024-01 one quarter before the full earn restructure, so the 2022-07 and 2024-01 periods may reflect page capture gaps rather than real changes. The insurance and employee-card perks first appear in the 2026-10 copy, which has much fuller text; they may have existed earlier. The fee amount stops being shown after mid-2026 (2026-10 copy shows a blank fee); $195 carried forward.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-blue-cash-everyday": {
@@ -2245,6 +2253,7 @@
    ],
    "notes": "No archived copies between 2020-07-02 and 2026-07-16, so the change date is unknown (anywhere in that gap). 6% supermarket lines in early copies belong to the Blue Cash Preferred cross-sell and were ignored. 2026 copies state a 2.7% foreign transaction fee.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-blue-cash-preferred": {
@@ -2337,6 +2346,7 @@
    ],
    "notes": "Only three archived copies with a long gap (2020-2026). The 2018 page showed no-fee and $95 labels for cross-sold cards; the BCP's own fee was not clear then. The 2020 copy lacks earn text, likely a page capture gap, not a real removal.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-delta-skymiles-blue-american-express-card": {
@@ -2380,6 +2390,7 @@
    ],
    "notes": "The protection coverage limit text changed in Oct 2026 ($10,000 per item became $1,000 per purchase within 90 days); unclear whether it describes the same benefit, so not recorded as a change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-delta-skymiles-gold-american-express-card": {
@@ -2482,6 +2493,7 @@
    ],
    "notes": "Only one early copy (2020-07) and then 2026; changes could date from any time in between. The 2026 page doesn't say what triggers the $200 flight credit. The 2020 page shows no 1X base rate. The $250 and $550 fees on the 2020 page belong to other Delta cards.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-delta-skymiles-platinum-american-express-card": {
@@ -2562,6 +2574,7 @@
    ],
    "notes": "Only two copies (2026-07 and 2026-10); the second only reworded the same benefits.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-delta-skymiles-reserve-american-express-card": {
@@ -2625,6 +2638,7 @@
    ],
    "notes": "Only two archived copies (2026-07 and 2026-10) with no benefit change between them.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-gold-card": {
@@ -2748,6 +2762,7 @@
    ],
    "notes": "No archived copies between 2019-07-01 and 2026-07-01, so all changes in that gap are dated to 2026-07-01 though they happened earlier at unknown dates. The 2019 text names no base earn rate and no insurance/travel perks (its Travel tab text was not captured). The 2026-10-06 copy dropped some header sentences but the fee and Hotel Collection credit still appear elsewhere, so no change recorded. The context of the 10% concessions back offer is unclear.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-hilton-honors": {
@@ -2877,6 +2892,7 @@
    ],
    "notes": "The 2020 page shows a $95 annual fee next to a 'View Details' link that looks like a cross-sell for another Hilton card, so the 2020 fee is null. The 2026 pages say there's no annual fee. Only one copy before 2026, so the 2026-07 items could date from earlier; they may only reflect a fuller page.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-hilton-honors-aspire": {
@@ -2977,6 +2993,7 @@
    ],
    "notes": "Only two archived copies (2020 and 2026), so the timing of changes between them is unknown. The 2020 page listed $95 and no-fee amounts belonging to other cards; the Aspire's own fee was not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-hilton-honors-surpass": {
@@ -3131,6 +3148,7 @@
    ],
    "notes": "Only two copies far apart (2019-10 and 2026-07), so the 2026-07 changes could date from any time in between. The 2019 'No Annual Fee' line looks like a cross-sell for another Hilton card, so the 2019 fee is null. The 2026-07 copy doesn't name gas outright (one sentence is cut off), but 6X gas shows in both 2019 and 2026-10, so it's kept. The Free Night Reward and no-FX items first listed in 2026-10 may only reflect a fuller page capture.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-marriott-bonvoy-bevy": {
@@ -3177,6 +3195,7 @@
    ],
    "notes": "Only two copies (2026-08 and 2026-10). No lounge access, as the page itself says.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-marriott-bonvoy-brilliant": {
@@ -3244,6 +3263,7 @@
    ],
    "notes": "Only one archived copy. The page lists Priority Pass unlimited lounge visits but its FAQ says the card has no lounge access; the Priority Pass listing is kept. The $100 property credit amount is listed without per-stay detail.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-card-platinum": {
@@ -3452,6 +3472,7 @@
    ],
    "notes": "Only two archived copies (2026-07 and 2026-10). Priority Pass 'Select' wording changed to 'Priority Pass' in 2026-10, treated as rewording.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-delta-skymiles-gold": {
@@ -3635,6 +3656,7 @@
    ],
    "notes": "Copies from 2021-01 to mid-2023 drop most benefit text (page gap); benefits treated as continuous. 1x base rate first stated in 2022-07 but applied from the start. 15% award discount missing from the 2024-04 copy only. Delta Stays credit period not stated beyond 'annual'. The 2026-10 copy shows the fee label without an amount; kept $150.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-delta-skymiles-platinum": {
@@ -4014,6 +4036,7 @@
    ],
    "notes": "Card is the Delta SkyMiles Platinum Business card. Many benefit lines vanished from captures between Jan 2021 and Jul 2023 and then reappeared unchanged, so they were treated as capture gaps. Status Boost and the Sky Club per-visit rate are not mentioned after 2022 and 2020 respectively; they were dropped at the Apr 2024 overhaul. The 1.5X category text is cut off after 'eligible U.S.' and 'Shipping & Purchases'. In Jul 2026 the bag benefit is headed 'two bags' but its detail mentions only the first bag. Oct 2026 copy shows the fee field blank but the $350 FAQ line was not removed, so $350 is kept.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "amex-delta-skymiles-reserve": {
@@ -4650,6 +4673,7 @@
    ],
    "notes": "The page is for the Delta SkyMiles Reserve Business card (the id says just 'reserve'). Copies from 2021-01-01 to 2023-07-14 lost most benefit text (lounge, companion certificate, boarding, bag), which reappeared unchanged in 2023-07-14, so those benefits are treated as continuous. Sky Club access itself is first mentioned in 2023-10-01 (via the future visit limit); the 2025-04-07 copy drops the visit-limit text, and 2026-07 FAQ again mentions access. The 2026-04-01 copy dropped the rideshare, Delta Stays and Hertz descriptions but they returned in 2026-07-01, so treated as continuous. Priority boarding (Zone 5) disappears in 2026-07-01 without replacement; the 'two bags free' headline's body text only mentions the first bag. Delta Stays credit period not stated beyond 'annual'.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-aarp-essential-rewards-mastercard": {
@@ -4716,6 +4740,7 @@
    ],
    "notes": "Annual fee never stated in the text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-aarp-travel-rewards-mastercard": {
@@ -4782,6 +4807,7 @@
    ],
    "notes": "Annual fee not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-athleta-encore-mastercard": {
@@ -4818,6 +4844,7 @@
    ],
    "notes": "First-purchase discount treated as a welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-banana-republic-encore-mastercard": {
@@ -4854,6 +4881,7 @@
    ],
    "notes": "First-purchase discount treated as a welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-barnes-noble-mastercard": {
@@ -4942,6 +4970,7 @@
    ],
    "notes": "The 2022-10 removal was the whole terms block, so the membership perk may simply have stopped being shown rather than ended. Fee never stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-breeze-airways": {
@@ -5049,6 +5078,7 @@
    ],
    "notes": "Annual fee is never stated. Breeze airfare rates mix card earning with points Breeze gives for flying. Breeze-purchase earning may still exist under a general rule (page describes 'when you buy' earning) but no rate is given after 2026-06.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-capital-vacations": {
@@ -5085,6 +5115,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-emirates-skywards-premium-world-elite-mastercard": {
@@ -5250,6 +5281,7 @@
    ],
    "notes": "Global Entry/TSA PreCheck credit is every five years; no matching period value exists, so period is 'unknown'. The first copy does not state the fee. The 'save up to $499 on up to 4 Emirates tickets' line comes and goes alongside the sign-up bonus, so it is treated as a new-cardmember offer and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-emirates-skywards-rewards-world-elite-mastercard": {
@@ -5393,6 +5425,7 @@
    ],
    "notes": "The $99 fee is first stated in the 2021-10 copy; assumed for the first copies too. The up-to-$99 ticket discount appears in the summary box in 2022-06, drops out 2022-10, returns 2023-05 and is gone 2023-11; it may be an offer rather than an ongoing benefit, and the gap may just be page variation.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-frontier-airlines-world-mastercard": {
@@ -5633,6 +5666,7 @@
    ],
    "notes": "Annual fee text ($99) last seen 2024-09-16 and removed 2025-01-19; $99 carried forward as nothing contradicts it. Elite earning switched from qualifying miles to elite status points around 2024-04 (not split into a period). 'Up to 15x/17x' likely includes elite-status bonus; text doesn't break it down. 1x base rate after 2026 assumed unchanged (not restated).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-gap-encore-mastercard": {
@@ -5667,6 +5701,7 @@
    ],
    "notes": "First-purchase discount treated as a welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-general-motors": {
@@ -5697,6 +5732,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-general-motors-business": {
@@ -5725,6 +5761,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-jetblue-business-card": {
@@ -5892,6 +5929,7 @@
    ],
    "notes": "The $99 annual fee is stated only in an FAQ that left the page in 2021-01; $99 carried forward as nothing states a change. In 2026-08 the boarding perk is called Group 3 instead of Group A; treated as a relabel, not a new period. Several short benefit lines were removed in 2025-11 but the same benefits remain in other sentences on the page.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-jetblue-card": {
@@ -6019,6 +6057,7 @@
    ],
    "notes": "Annual fee never stated in the page text. Earn-rate lines are missing from the 2023-04 copy and return in 2023-09; treated as continuous. No foreign transaction fee is last mentioned explicitly in 2023-01, but nothing contradicts it.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-jetblue-plus-card": {
@@ -6229,6 +6268,7 @@
    ],
    "notes": "The $99 fee is stated only in 2019-2020 copies; carried forward since nothing contradicts it. The 2026-10-20 removal of the 2X and free-bag lines may be a page-capture issue. 2025-07-20 dropped a summary list of perks, but the same perks remained in the feature list, so they are kept.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-jetblue-premier-card": {
@@ -6425,6 +6465,7 @@
    ],
    "notes": "Authorized users cost $150 each. The anniversary-points headline was removed in Jul 2025 but the anniversary bonus is still listed elsewhere, so kept.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-lufthansa-miles-more-world-elite-mastercard": {
@@ -6540,6 +6581,7 @@
    ],
    "notes": "The $89 fee is stated only through 2020-08 (terms removed 2020-10); carried forward since nothing contradicts it. The no-foreign-transaction-fee line appears only in the first copy, so it may have just moved off the scraped text. Several 2022-2023 copies show empty diffs.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-old-navy-encore-mastercard": {
@@ -6574,6 +6616,7 @@
    ],
    "notes": "First-purchase discount treated as a welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-rci-elite-rewards-mastercard": {
@@ -6686,6 +6729,7 @@
    ],
    "notes": "1x base rate and no-foreign-fee FAQ dropped from the page in 2022-10 and 2024-10 respectively; 1x kept since nothing contradicts it, foreign fee perk dropped as no longer implied.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-upromise-world-mastercard": {
@@ -6760,6 +6804,7 @@
    ],
    "notes": "Annual fee line absent from 2020-02 to 2025-11 copies but $0 is restated in 2025-11; kept at $0 throughout. A $100 bonus cash back mention in 2020 is a welcome offer, ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-wyndham-rewards-earner-business-card": {
@@ -6818,6 +6863,7 @@
    ],
    "notes": "The page never states the base earn rate on other purchases. The fee was not shown before 2021-08 and is unknown for that time.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-wyndham-rewards-earner-card": {
@@ -6880,6 +6926,7 @@
    ],
    "notes": "The $0 fee is first stated in 2024-10; assumed for earlier copies. No base earn rate for other purchases is ever stated. In 2026-06 the page is inconsistent: the summary says 2x on dining, grocery and gas while the details say 3x on Vacation Club, dining and grocery; recorded as 3x dining/grocery and 2x gas, which is uncertain.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-wyndham-rewards-earner-plus-card": {
@@ -6967,6 +7014,7 @@
    ],
    "notes": "No base earn rate stated. The fee is not stated before 2024-10-06; the 2026-10-19 copy no longer shows the fee amount (it only says the anniversary bonus follows payment of the fee), so it is null there.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "barclays-cards-wyndham-rewards-earner-premier-card": {
@@ -7027,6 +7075,7 @@
    ],
    "notes": "Only two archived copies (2026-06 and 2026-10) with no benefit change between them. The page never states the base earn rate on other purchases.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "becu-business-banking-cash-back": {
@@ -7065,6 +7114,7 @@
    ],
    "notes": "Earn rate missing from the 2024-2025 text; the 1.5% line also vanished Jan-Apr 2026 and returned in Jul 2026 (treated as continuous). No annual fee is first stated in Jul 2026. The $300 bonus is a sign-up offer, ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "becu-business-banking-low-rate": {
@@ -7083,6 +7133,7 @@
    ],
    "notes": "Most text on these pages describes BECU's Business Cash Back card (1.5%), not this card; that is not recorded. The first copy (2024-05-21) had nothing about this card. The only stated benefit is no annual fee and a low rate.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "becu-cash-back": {
@@ -7110,6 +7161,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "becu-low-rate": {
@@ -7131,6 +7183,7 @@
    ],
    "notes": "Low-rate card with no rewards. 'No annual fee' is first stated in 2024-07. The Visa benefits line left the page in 2025-01 during a redesign, but the 2026-10 page still links to Visa Benefits, so it's kept. The no-cash-advance-fee line appears 2024-07 to 2025-01 only.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "becu-rewards-points": {
@@ -7149,6 +7202,7 @@
    ],
    "notes": "Only one archived copy, mostly site navigation. It says the card earns up to 3x points, with extra points on travel, gift cards and more, but gives no rates by category, so no earn rates recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bilt-bilt-blue": {
@@ -7249,6 +7303,7 @@
    ],
    "notes": "Page covers all three Bilt cards (Blue, Obsidian, Palladium); only Blue details recorded. Second period reflects newly shown detail, not necessarily a real benefit change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bilt-bilt-obsidian": {
@@ -7379,6 +7434,7 @@
    ],
    "notes": "Page covers all three Bilt cards (Blue, Obsidian, Palladium); only Obsidian details recorded. Second period reflects newly shown detail, not necessarily a real benefit change. No foreign transaction fee is shown in the comparison table but its column attribution is unclear.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bmo-bmo-boost-secured": {
@@ -7400,6 +7456,7 @@
    ],
    "notes": "Secured card with no rewards (minimum $300 deposit, stated 2026). Annual fee amount missing from the saved text. CreditView line briefly dropped in Jan 2026 and returned in May 2026; treated as continuous.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bmo-bmo-cash-back": {
@@ -7437,6 +7494,7 @@
    ],
    "notes": "From Apr 2026 the 5% line no longer says 'unlimited', but no cap is stated. Oct 2026 double cash back is a new-applicant offer, ignored. Annual fee not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bmo-bmo-escape": {
@@ -7524,6 +7582,7 @@
    ],
    "notes": "Annual fee amount missing from the saved text. The 25% redemption bonus line is truncated; what it applies to isn't stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bmo-bmo-platinum": {
@@ -7542,6 +7601,7 @@
    ],
    "notes": "Saved text is only FAQs and service links; no fee, rewards or perks are stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bmo-bmo-platinum-rewards": {
@@ -7574,6 +7634,7 @@
    ],
    "notes": "Annual fee not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bmo-bmo-premium-rewards": {
@@ -7596,6 +7657,7 @@
    ],
    "notes": "Saved text lacks the earn rates and annual fee; the 25% redemption boost sentence is cut off, so what it applies to is unclear.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-air-france": {
@@ -7614,6 +7676,7 @@
    ],
    "notes": "Archived page describes the earlier Air France KLM World Elite Mastercard version; it only says miles are earned on every purchase and the fee is low, with no amounts.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-alaska-airlines": {
@@ -7649,6 +7712,7 @@
    ],
    "notes": "Base earn rate on other purchases isn't stated in the saved text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-alaska-airlines-infinite": {
@@ -7688,6 +7752,7 @@
    ],
    "notes": "Base earn rate on other purchases isn't stated in the saved text. The 50% flight discount code after opening is treated as a welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-allegiant": {
@@ -7724,6 +7789,7 @@
    ],
    "notes": "Only one archived copy, so no history.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-bankamericard": {
@@ -7742,6 +7808,7 @@
    ],
    "notes": "Only the $0 annual fee is stated; no rewards or perks.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-cash-back": {
@@ -7812,6 +7879,7 @@
    ],
    "notes": "First copies (2018-01 to 2018-04) describe the older BankAmericard Cash Rewards page without rates. The 'no annual fee' line disappeared in 2018-07 and the fee is not stated after that, so it is null.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-norwegian-cruise-lines": {
@@ -7880,6 +7948,7 @@
    ],
    "notes": "Jan 2018 copy is a generic rates table ('Annual Fee: None', 3% foreign fee) that may not be this card. Big gap Oct 2019 to Apr 2026, so the 2X category could have started any time in between. Jul 2026 copy mentions BofA Rewards without details.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-premium-rewards": {
@@ -7941,6 +8010,7 @@
    ],
    "notes": "The Jan 2018 copy is a generic 'Rewards Credit Cards' rates table ($95 fee) and may not be this card. Earn rates first appear in 2026. Big gap between Oct 2019 and Jul 2026, so changes could have happened any time in between.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-royal-one": {
@@ -7977,6 +8047,7 @@
    ],
    "notes": "Only one archived copy (2026-05-14), with little text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-secured": {
@@ -7997,6 +8068,7 @@
    ],
    "notes": "Archived text is almost all terms snippets; the only 'Annual Fee: None' line sits next to a Travel Rewards cards heading, so it may belong to another card. No rewards or benefits are described. Copies cover 2018-01 to 2019-10 only.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-student-cash-back": {
@@ -8041,6 +8113,7 @@
    ],
    "notes": "First copies show an older BankAmericard student page with no rates. A '$39 annual fee' line there sits next to 'Build or Rebuild Credit', so it likely belongs to another card in a listing; fee left null. Fee never stated otherwise.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-student-rewards": {
@@ -8114,6 +8187,7 @@
    ],
    "notes": "The Jan 2018 copy is a generic 'Travel Rewards' rates table ($0 first year, then $59, 3% foreign fee) and may not describe the student card; its fee was not restated until 2026. Big gap between Oct 2019 and Apr 2026.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-susan-komen": {
@@ -8152,6 +8226,7 @@
    ],
    "notes": "Copies from 2018 to 2021 show only rates and fees, with no rewards detail, and nothing is archived between 2021-04 and 2026-07. The 2026 copy's first-year 6% choice rate counts as a new-account offer and isn't recorded. The 2026 copy states no other earn rates (e.g. grocery, base).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-travel-rewards": {
@@ -8178,6 +8253,7 @@
    ],
    "notes": "Only short page summary text was archived (2018-05 to 2019-10); it never states the annual fee or other benefits.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-travel-rewards-secured": {
@@ -8225,6 +8301,7 @@
    ],
    "notes": "The Preferred Rewards line may have been dropped from the page rather than ended.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-unlimited-cash-back-secured": {
@@ -8251,6 +8328,7 @@
    ],
    "notes": "The extra 0.5% (2% total) in the first year is treated as an introductory offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bofa-products-unlimited-cash-back-student": {
@@ -8269,6 +8347,7 @@
    ],
    "notes": "Only a first-year 2% rate is stated (treated as introductory); the ongoing rate isn't in the saved text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bread-en-bread-financial-cashback-card": {
@@ -8355,6 +8434,7 @@
    ],
    "notes": "The 2023-12-02 removal of the ID theft/presale/dining sentence may be a page layout change rather than a benefit cut.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "bread-en-bread-rewards": {
@@ -8438,6 +8518,7 @@
    ],
    "notes": "Early copies say 3%/1% 'rewards points', later 3X/1X; treated as the same. The 2026-10 copy no longer mentions the annual fee; kept at $0 since nothing contradicts it.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-bass-pro-shops": {
@@ -8522,6 +8603,7 @@
    ],
    "notes": "2019-2023 copies hold almost no text. The Oct 2025 copy dropped the header with the 1% base rate and $0 fee without replacement; likely a page redesign, not a real change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-bjs-wholesale-club": {
@@ -8554,6 +8636,7 @@
    ],
    "notes": "First copy (2024-04-01) had only site navigation, no card details. The page also shows the BJ's One+ card (5%/2%, Club+ membership), not recorded. The $0 fee line was missing from 2025-10 to 2026-07 and then returned; treated as unchanged.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-club-business": {
@@ -8634,6 +8717,7 @@
    ],
    "notes": "Fee not stated in the first copies.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-kohls": {
@@ -8712,6 +8796,7 @@
    ],
    "notes": "Page covers both the Kohl's Rewards Visa and the store-only Kohl's Card (7.5% at Kohl's only). Fee never stated. MVC and monthly-deal text disappeared in stages (Nov 2025, Apr 2026); may be a page redesign rather than a real cut.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-platinum": {
@@ -8767,6 +8852,7 @@
    ],
    "notes": "The 2018 copies have no benefit text. The 2019 '2% earn rate' sentence refers to a cross-sold card. This is a no-rewards card; the page holds little benefit detail, so the 2023 drop of the credit-line perk may be a page redesign rather than a real change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-platinum-secured": {
@@ -8831,6 +8917,7 @@
    ],
    "notes": "No annual fee stated in summary text only. The 2023-11 to 2024-01 copies carried earn rates (4% dining/grocery, 1.5%/2%, 5% brands) that belong to cross-sold cards, not this one; ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-potterybarn": {
@@ -8957,6 +9044,7 @@
    ],
    "notes": "First copy did not state the annual fee or perks. 2026 copies also exclude Dormify from the 5% brands (minor, not split out).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-quicksilver": {
@@ -9186,6 +9274,7 @@
    ],
    "notes": "Fee first stated ($0) in 2024-01; null before. Capital One Travel 5% rate disappears from 2023-05 to 2024-10 and again from 2025-10 (page redesigns; may still exist). Uber One terms first appear 2023-05 without a stated end date until 2024-01. Fee kept at 0 after 2025-10 though the $0 line was dropped. 2022-10 page includes SavorOne cross-sell, ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-quicksilver-good-credit": {
@@ -9293,6 +9382,7 @@
    ],
    "notes": "Annual fee sentence ($0) disappears from Jan 2024 until Oct 2026; kept at $0 since nothing contradicts it. Uber One fine print lingered until Oct 2024 after its headline was removed in Jan 2024. Rewards-redemption text was absent Nov 2025 - Apr 2026 and reappears Oct 2026, likely a page-capture gap.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-quicksilver-secured": {
@@ -9320,6 +9410,7 @@
    ],
    "notes": "The $0 annual fee is first stated in the 2024-01-06 copy; the 2023-05-15 copy doesn't mention the fee. Several 2024-2026 copies are mostly customer reviews.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-quicksilver-student": {
@@ -9465,6 +9556,7 @@
    ],
    "notes": "Oct 2025 to Apr 2026 copies lost most benefit text (including the $0 fee line), probably a capture gap; fee kept at $0. The last period mainly reflects text returning, not a real benefit change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-quicksilverone": {
@@ -9590,6 +9682,7 @@
    ],
    "notes": "The card's annual fee is never stated in the page text (only a reviewer mentions a fee). Redemption lines drop out 2025-11 to 2026-10 and then return, likely page scraping. Much of the later text is customer reviews.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-rei": {
@@ -9665,6 +9758,7 @@
    ],
    "notes": "The double-rewards event text came and went (footnote removed Jul 2024, headline removed Feb 2025, footnote back Jul 2025); the gap may be page editing rather than a real removal. Card earns on top of the separate REI Co-op member reward (typically 10%). From 2026 the page calls it a World Elite Mastercard.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-savor": {
@@ -9811,6 +9905,7 @@
    ],
    "notes": "From 2025-10 the 8% entertainment rate and Hertz status appear only in footnotes; both footnotes vanish in 2026-04, so they are ended there, but this may be page trimming rather than a real removal. Café discount/PayPal lines dropped in 2025-10 may also be layout. A footnote in 2025-10 mentions a credit expiring after the first year, likely part of a welcome offer, so it is not recorded. 2026-10 re-adds the 'redeem any amount' line.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-savor-good-credit": {
@@ -9950,6 +10045,7 @@
    ],
    "notes": "The page never states this card's annual fee (only customer reviews mention none), so annualFee is null. From Nov 2025 most benefit sections disappear from captured text; Hertz fine print stayed until May 2026, and the 8% Entertainment rate is kept until its fine print disappears in May 2026. Some changes may be capture gaps.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-savor-student": {
@@ -10008,6 +10104,7 @@
    ],
    "notes": "Copies from 2025-10-02 to 2026-01-07 lost most benefit text (reviews only); the 8% footnote stayed until 2026-05-05, so the change date is uncertain. Fee not restated 2025-10 to 2026-07; carried as $0.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-savorone": {
@@ -10092,6 +10189,7 @@
    ],
    "notes": "The 2025-10 copy dropped many benefit blurbs in a page redesign, so the 8% entertainment removal may be a page gap rather than a real change. From 2026-04 the page is the fair-credit SavorOne version with a $39 fee; earlier copies never state a fee.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-spark-cash": {
@@ -10161,6 +10259,7 @@
    ],
    "notes": "No copies from 2020-04 to 2024-09, so the 2024-09 changes could date from any time in that gap. Fee isn't stated before 2025-07. Year-end summaries and Visa Signature benefits are first mentioned in 2019-10.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-spark-cash-plus": {
@@ -10229,6 +10328,7 @@
    ],
    "notes": "Global Entry/TSA PreCheck credit text on the page belongs to the Spark Miles / Venture X Business cross-sells and was ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-spark-cash-select": {
@@ -10278,6 +10378,7 @@
    ],
    "notes": "Gap in copies from 2019-07 to 2023-05, so the 5% travel rate could have started any time in that span. The $0 fee is first stated in 2023-05.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-spark-classic": {
@@ -10339,6 +10440,7 @@
    ],
    "notes": "2018-2020 copies contain almost no benefit text (no rates or fee). No copies between 2020-04 and 2023-05, so the 2023-05-04 period may reflect earlier terms.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-t-mobile": {
@@ -10369,6 +10471,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-thekeyrewards": {
@@ -10495,6 +10598,7 @@
    ],
    "notes": "First copy did not state the annual fee or perks. 2026 copies also exclude Dormify from the 5% brands (minor, not split out).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-venture": {
@@ -10793,6 +10897,7 @@
    ],
    "notes": "Annual fee never stated on these copies. Base 2x earn not stated until 2024-10. Big gap between 2020-01 and 2023-07 copies. Global Entry credit missing from 2019-04 to 2019-10 copies; treated as a gap. Several 'periods' (2023-07, 2024-10) may reflect page content changes rather than real benefit changes.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-venture-business": {
@@ -10876,6 +10981,7 @@
    ],
    "notes": "Annual fee is never stated. Only three copies (2026-04 to 2026-10).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-venture-x": {
@@ -11212,6 +11318,7 @@
    ],
    "notes": "Extracted text never states the annual fee or base/travel earn rates (only customer reviews mention 2x and $395; ignored). The $300 travel credit headline vanished in 2023-10 but annual-credit fine print stayed, so kept until 2026-04. The anniversary miles and Global Entry headlines vanished 2025-10 while fine print stayed until 2026-04; their removal in 2026-04 (and price drop protection in 2026-10) may be a page redesign/extraction gap rather than real cuts. Page includes many customer reviews, ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-venture-x-business": {
@@ -11438,6 +11545,7 @@
    ],
    "notes": "First copy did not say the $300 travel credit was yearly; 'annual' appears from 2023-10. Lounge program wording shifted between Priority Pass and 'Partner Lounge Network' in 2025; treated as the same perk. A 2025-07 footnote mentioned 5x on hotels and rental cars for Capital One Business Travel, conflicting with the 10x headline; headline kept.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-ventureone": {
@@ -11645,6 +11753,7 @@
    ],
    "notes": "Page text is thin. The base earn rate (1.25x) is stated only 2019-10 to 2023-05 and not afterward, so it is left out of later periods even though nothing says it changed. Fee: $0 implied by the 2018 page title and stated from 2024; kept at 0 throughout. Hertz fine print lingered until Apr 2026 after the headline was removed in Oct 2025. Several later 'changes' may reflect page captures missing sections rather than real benefit changes.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-ventureone-business": {
@@ -11670,6 +11779,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-ventureone-good-credit": {
@@ -11731,6 +11841,7 @@
    ],
    "notes": "The card's own earn rate is never stated in the text (the 2X miles line is a cross-sell for another card; the 2023-12 rates belong to other Capital One cards). $0 fee is stated only in 2026-10 (and implied by reviews); assumed throughout. Statement-credit redemption drops out of the text 2025-10 to 2026-10 and may have remained available.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-westelm": {
@@ -11857,6 +11968,7 @@
    ],
    "notes": "First copy did not state the annual fee or perks. 2026-07 copy also excludes Dormify from the 5% brands (minor, not split out).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "capitalone-williams-sonoma": {
@@ -11957,6 +12069,7 @@
    ],
    "notes": "No annual fee and the cardmember perks are first stated 2024-01; assumed from the start.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-aircanada-aeroplan": {
@@ -12498,6 +12611,7 @@
    ],
    "notes": "The fee line is missing from copies between 2022-04 and 2023-11; $95 carried forward since nothing contradicts it. DashPass appears, disappears (2023-02, 2025-01) and returns, which may reflect page capture gaps rather than real changes. Earn rates for Air Canada in the last period: the card's own rate is 3x; the 5x figure includes 2x awarded by Air Canada to 25K members. Pay Yourself Back and the 10% transfer bonus are redemption features recorded as perks.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-avios-aer-lingus": {
@@ -12762,6 +12876,7 @@
    ],
    "notes": "Annual fee ($95) is only stated in the 2023-11 to 2024-04 copies; set to 95 from the 2022-12 period on, null before. First-year bonus earn rates (5x/3x first 12-18 months, 5x gas/grocery/dining first year) treated as new-account offers and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-avios-british-airways": {
@@ -13430,6 +13545,7 @@
    ],
    "notes": "Annual fee not stated before the 2024-01-06 copy. No-foreign-fee and coverage list appears 2020-09 and disappears from the text 2022-11 (likely a page section, not a real change). Base 1x line briefly missing in the 2024-04 copy but implied by the terms. The Travel Together voucher's earning requirement is never stated in the text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-avios-iberia": {
@@ -13683,6 +13799,7 @@
    ],
    "notes": "The $95 fee is first stated in the 2024-01-06 copy (set on the period starting 2022-12) and is not stated in the 2026-10-18 copy, so that period has null. No foreign transaction fee is first mentioned in 2024-09. The 2024-04 copy listed LEVEL in the 3x airline group; later copies drop it, not treated as a change. New-account offers ignored (5x airline/3x hotel in first 12-18 months, 5x gas/grocery/dining first year). The 2026-02-08 copy lacks several terms that return in 2026-08, likely a partial capture.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-balance-transfer-slate": {
@@ -13741,6 +13858,7 @@
    ],
    "notes": "Big gap between copies (Apr 2020 to Feb 2026). The 2020 page is the Chase Slate; later pages also name Slate Edge. No earn rates stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-business-sapphire-reserve": {
@@ -14161,6 +14279,7 @@
    ],
    "notes": "The 2026-04-02 copy dropped most fine-print terms (earn rates, travel credit, lounge terms); the headline benefits remained and later copies restored the terms, so this was treated as a capture gap, not a change. Points Boost (better redemption value) is a redemption feature and not recorded as earn. The $120,000 spend benefits run for the rest of the qualifying year and the next year.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-cash-back-amazon-prime-rewards": {
@@ -14311,6 +14430,7 @@
    ],
    "notes": "2026-05-04 copy dropped most fine print, restored in 2026-07-12; treated as a page gap. Additional-rewards promotion fine print appeared briefly in 2023-03; not counted as a standing benefit.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-cash-back-amazon-rewards": {
@@ -14441,6 +14561,7 @@
    ],
    "notes": "From 2023-06 the page's terms are shared with the Prime Visa (5% with Prime); the Amazon Visa itself is shown at 3%, and the 5% line reads as a cross-sell. Before 2023 the same card earned 5% if linked to a Prime account. A 2022 promo mention of extra Prime rewards was treated as temporary marketing, not an ongoing benefit.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-cash-back-doordash": {
@@ -14728,6 +14849,7 @@
    ],
    "notes": "2023-07 copy included Sapphire Reserve cross-sell benefits (Lyft Pink, Priority Pass, Peloton etc.), not recorded. 2026-07-02 copy dropped most fine print, restored 2026-10-22; treated as a page gap.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-cash-back-instacart": {
@@ -14870,6 +14992,7 @@
    ],
    "notes": "Free Instacart+ year may be a new-cardmember offer; recorded as a perk. Pay-with-rewards went live by 2023-05 (not split into a period).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-disney-inspire": {
@@ -14995,6 +15118,7 @@
    ],
    "notes": "Fee first stated in the Oct 2026 copy ($149); earlier copies only show a 'No Annual Fee' category navigation link, so the fee is left null there rather than assumed to be $0. Disney Cruise Line discount removal may be a fine-print cut only.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-disney-premier": {
@@ -15340,6 +15464,7 @@
    ],
    "notes": "Annual fee not stated until 2023-11-14. The 2026-05-16 copy lacks most terms text (restored 2026-08-09); treated as a gap. Rotating card-design statement credit and gift-card offers treated as sign-up offers and left out. Airline redemption moved to Pay Yourself Back in 2024 (redemption detail, not tracked as a change).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-disney-rewards": {
@@ -15582,6 +15707,7 @@
    ],
    "notes": "Starting 2022-05 the shopping perk headline names only shopDisney.com, though fine print still covered Disney Store locations until 2023-10; recorded as unchanged. Cruise Line mention dropped from the main perk text in 2026-02 but a separate cruise merchandise line stayed until 2026-10. Statement-credit and gift-card offers treated as welcome offers.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-freedom-flex": {
@@ -16104,6 +16230,7 @@
    ],
    "notes": "Annual fee stated as $0 throughout. First-year 5% grocery/gas offers treated as sign-up offers and left out. The 2023-07 copy listed Lyft Pink, Priority Pass, DoorDash/Instacart monthly credits and a hotel collection under a 'Reserve' partner module; these look like a Sapphire Reserve cross-sell and were not recorded. The 2026-04 copy dropped the rewards terms, DashPass and Lyft text, which all returned in 2026-08, so treated as a page glitch, not a change. Amazon redemption perk is only stated in early copies; assumed ongoing.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-freedom-rise": {
@@ -16326,6 +16453,7 @@
    ],
    "notes": "2026-07-21 copy showed a new-cardmember 3% dining offer (first 6 months, up to $6,000), treated as a welcome offer and gone by 2026-10. The Lyft 2% headline left the page in 2026-07 but its terms stayed, so it's kept.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-freedom-unlimited": {
@@ -16692,6 +16820,7 @@
    ],
    "notes": "The first copy (Jan 2020) already mentions the DashPass offer, which may be page text mixed from a later capture. The 2% Lyft headline disappeared in July 2026 but its fine print stayed, so it is kept. Chase Offers (targeted merchant offers, from Oct 2025) not counted as a card benefit. Grocery and gas 5% offers limited to the first year are treated as welcome offers.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ihg-rewards-club-one-rewards": {
@@ -16750,6 +16879,7 @@
    ],
    "notes": "Only one archived copy. The page also mentions earning up to 50K bonus points per year without detail; not recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ihg-rewards-club-premier": {
@@ -17214,6 +17344,7 @@
    ],
    "notes": "Annual fee not stated in 2020 copies; $89 first stated 2021-01 (with intro $0 first year). The 40,000-point free night cap is first stated 2020-10, likely a clarification. The 2024-07 terms mention an automatic Diamond Elite status ending 12/31/2024 that is not otherwise described. First-year $100 IHG purchase credit (2023-09) treated as a sign-up offer. The 2026-10 copy's terms also mention a Premier Select card; benefits recorded as shown for Premier. Travel, purchase protection and no foreign transaction fee are from an overlay list and carried throughout.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ihg-rewards-club-premier-select": {
@@ -17288,6 +17419,7 @@
    ],
    "notes": "Only one archived copy (2026-10-04).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ink-business-preferred": {
@@ -17460,6 +17592,7 @@
    ],
    "notes": "Annual fee ($95) only appears in the 2024-01-06 copy; earlier and later copies don't state it, so earlier periods are null and later ones carry $95 forward. The 25% travel redemption bonus text disappears in the 2025-07-15 copy with no replacement. The 2026-04-02 copy dropped the rewards fine print (3x terms, DashPass details) but kept the headlines, and the 2026-10-22 copy restored it, so those benefits are treated as continuous. The referral bonus (20k-40k points per referred business) is left out as it is not a card benefit in the usual sense.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ink-cash": {
@@ -17621,6 +17754,7 @@
    ],
    "notes": "One-time 10% first-year Business Relationship Bonus (2024-04 to 2025-01 copies, with Chase business checking) and employee referral points treated as new-account offers and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ink-premier": {
@@ -17755,6 +17889,7 @@
    ],
    "notes": "Annual fee line ($195) removed on 2025-01-15 copy and not restated; carried forward. Referral bonuses treated as a promotion, not tracked.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-ink-unlimited": {
@@ -17875,6 +18010,7 @@
    ],
    "notes": "Refer-a-business bonus amounts (varying between $150 cash back and 20,000-40,000 points per referral) treated as a promotion, not tracked as a benefit. Monthly Instacart credit requires an active Instacart+ membership; perYear assumes 12 months.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-marriott-bonvoy-bold": {
@@ -18173,6 +18309,7 @@
    ],
    "notes": "2023-07 copy listed Priority Pass, Lyft Pink, Instacart, Peloton and Luxury Hotel benefits from a cross-sell (Sapphire Reserve-style) module; ignored as not this card. Food-delivery 2X fine print disappeared from 2025-01 while the headline remained; kept. '14X at Marriott' includes Marriott program points, recorded as 3X card earn. Free Night Award line in 2026-02 treated as welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-marriott-bonvoy-boundless": {
@@ -18452,6 +18589,7 @@
    ],
    "notes": "Annual fee line ($95) disappears from copies from 2025-01 on; $95 carried forward as nothing states a change. In 2025-07 the 3x cap's year changed from calendar year to a December-statement-cycle year; treated as fine print. 2026-04 copy dropped most fine print (restored 2026-07), so benefits were carried through. '17X total' figures include Marriott member and Silver Elite points and are not card earn.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-marriott-bonvoy-bountiful": {
@@ -18685,6 +18823,7 @@
    ],
    "notes": "Annual fee amount not stated until 2023-12-26 ($250); 2023-09 page said a fee applies after the first year. DashPass terms were missing from the 2023-04-03 copy and back by 2023-09-28; treated as a page gap.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-sapphire-preferred": {
@@ -19690,6 +19829,7 @@
    ],
    "notes": "Annual fee is not stated before the 2024-01 copy, so earlier periods have null. From 2023-07 the page included a comparison panel for the Sapphire Reserve (Priority Pass, 10X Lyft/Peloton, $5 DoorDash credit, Lyft Pink, luxury hotel collection); those are excluded. The 2026-04 copy looked partial (fine print missing) and is treated as no change. In the 2026-07 copy the 3X dining line, the 3X fine print and the 10% anniversary bonus disappeared while a new earning summary omitted dining; they are ended there based on the text alone, which may reflect page layout rather than a real cut. Referral bonuses and the first-year $50 grocery credit were treated as sign-up/marketing offers and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-sapphire-reserve": {
@@ -21631,6 +21771,7 @@
    ],
    "notes": "Annual fee not stated on the page before 2024-01-06, so earlier periods are null. Pages mix in Sapphire Preferred and J.P. Morgan Reserve details (e.g. 2023-10 5x Lyft/Peloton and quarterly Instacart lines were Preferred cross-sells and were ignored). The 2026-07-10 copy dropped most fine print (earn tiers, IHG Platinum, credits), which returned in the 2026-10-06 copy, so it was treated as a capture gap; it also first mentions a $195 authorized-user fee. A truncated '$500 Credit Towards Chase Travel' line appeared in 2025-07 only and was not recorded. DoorDash promo per-year values are monthly amount x 12. Refer-a-friend bonuses ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-southwest-performance-business": {
@@ -22408,6 +22549,7 @@
    ],
    "notes": "Base earn rate on other purchases never stated. DashPass text vanished in 2025-04-25 and reappeared 2025-12-06 with a window starting 2/1/2025, then vanished again 2026-01-01; recorded as the page shows. Whether the $120 trusted-traveler credit survived after 2026-01-01 is assumed from its terms still being present. Referral bonuses ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-southwest-plus": {
@@ -22878,6 +23020,7 @@
    ],
    "notes": "New-account offers ignored (5x Southwest for applicants Dec 2020-Mar 2021, 3x dining first year). The EarlyBird headline left the page in the 2025-12 copy and its terms in the 2026-02 copy; ended at 2026-02. The 2026-04-16 copy looks partial (several terms missing that return in July); the free Standard seat appears only in that copy and was absent in July, so it may have been short-lived or a page error. 'Unlimited reward seats' is not restated after 2020; dropped from Dec 2025 when the page was rebuilt (uncertain).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-southwest-premier": {
@@ -23497,6 +23640,7 @@
    ],
    "notes": "2021-03 promotional Companion Pass and 2021-05 3x dining for the first year were new-account offers and are left out. The 2x transit and internet/streaming categories stopped being listed in 2022-05 with no replacement; treated as ended. 2026-05 copy dropped most fine print (restored 2026-10), so those benefits were carried through. Instacart credit text says it ran from 5/1/2025 but first appears in the 2026-10 copy. Free bags in early periods may reflect Southwest's general policy rather than a card benefit.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-southwest-premier-business": {
@@ -23918,6 +24062,7 @@
    ],
    "notes": "Free 1st/2nd checked bags (2020-21) reflect airline policy shown on the page; dropped when no longer mentioned in 2022-01. The 25% inflight benefit headline was never removed after 2025-11, so kept. EarlyBird and transfer-fee credit headlines vanished 2025-11 but fine print remained until 2026-02.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-southwest-priority": {
@@ -24505,6 +24650,7 @@
    ],
    "notes": "2021 limited 5X Southwest and first-year 3X dining offers applied to new applicants and were treated as sign-up offers. The 2023-07 copy showed partner perks of another Chase card (Lyft Pink, Priority Pass, Peloton, Instacart $15) for about one quarter; ignored. In 2025-01 the DashPass headline dropped but its terms stayed, so treated as continuous. The 2026-04 copy lacked most fine print (restored 2026-07); treated as a capture gap. The Preferred seat benefit appears only in the 2026-04 copy; its removal in 2026-07 may be a wording change. Base 1X is stated in 2020 and 2026 and assumed between.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-travel-world-of-hyatt": {
@@ -24912,6 +25058,7 @@
    ],
    "notes": "The 2026-04-02 and 2026-07-10 copies lack most of the terms text (restored in 2026-10-27); treated as a gap, not a change. Base earn rate on other purchases is never stated. New cardmembers' 2x on all purchases for 6 months (from 2021) treated as a sign-up offer and left out. Fee not stated until 2019-10-14.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-united-club-infinite": {
@@ -25811,6 +25958,7 @@
    ],
    "notes": "Fee $525 is first stated in the 2020-11 copy and applied to the first period; no fee is stated after 2024-07, so later periods are null. The 'over $875' partner credit total (2025-10, up from $675) is not broken down in the text; no new credit was identified. Trip insurance is mentioned only in the 2022-01 copy and assumed ongoing. The 2026-04 summary stopped mentioning the 4 Club passes, but their terms stayed, so they were kept. The 2026-10 copy dropped much offer text (Avis/Budget credit, credit drawer, Star Alliance bullet, Saver terms) while keeping the other credits' terms; treated as a page restructure, not removals. Hotel 4x on United Hotels (2024-07) is the card's 2x plus MileagePlus miles, so not recorded as a card earn change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-united-united-business-card": {
@@ -26885,6 +27033,7 @@
    ],
    "notes": "Annual fee not stated in the first copy; it disappears from some copies (2021-07, 2022-01 to 2023-12, 2025-04) and was carried forward when nothing contradicted it. The 2026-04-17 copy dropped most of the detailed terms (credits, bag, club passes, 25% back), which all return unchanged in 2026-08, so they were treated as continuous. DashPass and award-ticket upgrades appear and disappear several times, possibly due to capture gaps. The card's own United rate stays 2x; the 7x/8x totals include MileagePlus membership miles.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-united-united-club-business": {
@@ -27368,6 +27517,7 @@
    ],
    "notes": "Annual fee not stated until 2023-12 ($450); fee line disappears from 2024-12 copies and $450 is carried forward as nothing states a change. From 2024-08 the page counts MileagePlus member miles in totals (7x, later 8x on flights; 3.5x on United Hotels), the card's own rates stayed 2x United / 1.5x other, so 2024-08 is not a period. In 2025-11 the partner credits total rose from 'over $725' to 'over $925' but no individual credit change is visible in the text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-united-united-explorer": {
@@ -28169,6 +28319,7 @@
    ],
    "notes": "Checked-bag savings figures rose over time ($120, $140, $160, $200 per roundtrip) as bag fees changed; not treated as benefit changes. The 2024-10-01 copy says the card adds 1x (not 2x) on United Hotels but keeps the 4x total; recorded as unchanged. PQP earn wording first appears 2021-08-03 but the rate is only shown from 2022-05-16; from 2025-04-01 the rate is no longer stated. The 2026-04-24 copy dropped the credit fine print and PQP lines, which returned on 2026-10-27; treated as a capture gap. On 2026-10-27 the fine print describes the $100 travel credit as earned after seven United purchases of $100+ per anniversary year, while the headline still says after $10,000 spend; left as the headline version. Referral bonuses ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-united-united-gateway": {
@@ -28592,6 +28743,7 @@
    ],
    "notes": "Flight and hotel totals above 2x include miles from United's MileagePlus program, not the card; card earn on United stayed 2x. The 2023-07 to 2023-10 copies contain cross-sell text for another Chase card (Priority Pass, Lyft, Instacart, Peloton), ignored. A 3x grocery offer for the first 12 months (2021-10) was treated as a new-account offer and ignored. Hotel collection perk not restated after 2024; kept as present.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-united-united-quest": {
@@ -29522,6 +29674,7 @@
    ],
    "notes": "The annual fee is not stated on the page until 2024-01-15 ($250), so earlier periods have null. The 2024-07-06 and later copies advertise 8x and then 10x total on United flights, but that counts the regular MileagePlus earn; the card's own rate (3x, then 4x) is recorded. Free checked bags text was briefly missing in some 2022-2023 copies but other mentions remained, so treated as continuous. The 2026-04-17 copy lost most fine-print terms and 2026-08-14 restored them, so no change was recorded for that gap. The 2025-08-03 '30% savings' and 2026-04-17 '10% off' award pricing may be the same program described differently.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "chase-world-of-hyatt-hyatt-business-card": {
@@ -29899,6 +30052,7 @@
    ],
    "notes": "The $199 annual fee appears only in copies from 2023-10-29 to 2024-10-10; earlier and later copies don't state a fee, so those periods have null. The 10% redemption cap may have been disclosed rather than newly added in 2022.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-aadvantage-mile-up": {
@@ -29966,6 +30120,7 @@
    ],
    "notes": "The archived pages mix in many other Citi cards (Costco, Premier, Custom Cash, other AAdvantage cards); only MileUp statements were used. The copies from 2022-12-06 through early 2023 lack the MileUp benefit text (MileUp text returns 2023-07-24), so benefits are assumed unchanged across that gap. Loyalty Points text appearing in 2022-12 belongs to other AAdvantage cards.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-aadvantage-business": {
@@ -30003,6 +30158,7 @@
    ],
    "notes": "Annual fee amount never stated (only that it is waived the first year). The 2026-01-29 redesign dropped the category headlines but the FAQ still lists the same 2x categories, so no change recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-aadvantage-executive-world-legend-mastercard": {
@@ -30070,6 +30226,7 @@
    ],
    "notes": "Only two identical copies (2026-09, 2026-10). Annual fee is never stated. The 12X hotel/car rate comes from the FAQ (the main section's numbers are cut off). No base rate for other purchases is given.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-aadvantage-globe-mastercard": {
@@ -30136,6 +30293,7 @@
    ],
    "notes": "The page says the card earns miles on American Airlines purchases but the multiplier for that category is missing from the saved text, so it is left out. Annual fee not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-aadvantage-platinum-select-world-elite-mastercard": {
@@ -30181,6 +30339,7 @@
    ],
    "notes": "The fee amount is missing from the saved text (only says it is waived the first 12 months).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-att-pointsplus": {
@@ -30309,6 +30468,7 @@
    ],
    "notes": "2022-12 copy is mostly a Citi cross-sell page; it only mentions the $240 AT&T bill credit for this card, with point rates cut off. Spend threshold for the $20 tier is blank on 2023-2026 pages (stated as $1,000 from 2026-07).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-diamond-preferred": {
@@ -30327,6 +30487,7 @@
    ],
    "notes": "Card earns no rewards per the text; no annual fee throughout. Many copies (2021-04 to 2023-09) include cross-sell text for other Citi cards, ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-double-cash": {
@@ -30422,6 +30583,7 @@
    ],
    "notes": "Mid-2021 copies mix in many other Citi cards (cross-sell list); ignored. A 2024-04 line mentions an extra reward on top of the 2% without saying what it is. The Citi Travel 5% text is missing from the 2026-01 copy but back in 2026-04, treated as continuous.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-home-depot-consumer": {
@@ -30454,6 +30616,7 @@
    ],
    "notes": "No earn rates on the page. Fee unstated before 2026-10. The extended-returns sentence disappeared in the 2026-10 copy along with the whole benefits block; unclear whether the benefit actually ended or the page was redesigned.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-llbean": {
@@ -30564,6 +30727,7 @@
    ],
    "notes": "Rewards paid as Bean Bucks ($1 each toward L.L.Bean purchases).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-macys": {
@@ -30600,6 +30764,7 @@
    ],
    "notes": "Page covers both the Macy's store card and the Macy's American Express Card; outside-Macy's earning (3X restaurants, 2X gas/supermarkets, 1X elsewhere) is shown as Amex-only and left out. 3% foreign transaction fee.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-secured": {
@@ -30642,6 +30807,7 @@
    ],
    "notes": "Card earns no rewards (stated 2026). Most archived copies also carry cross-sell text and comparison FAQs for many other Citi cards (Double Cash, Costco, AAdvantage, Prestige, Custom Cash); those were ignored. A $200-$2,500 security deposit is required.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-simplicity": {
@@ -30660,6 +30826,7 @@
    ],
    "notes": "The page describes no rewards, credits or perks for this card; it states no annual fee and a 3% foreign transaction fee throughout. From Feb to Sept 2023 the captured text was mostly other Citi cards (Double Cash, Custom Cash, Costco, AAdvantage, Premier), which were ignored. A July 2022 line mentions free credit monitoring enrollment without naming the card, so it was not recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-strata": {
@@ -30711,6 +30878,7 @@
    ],
    "notes": "The page asks whether there is an annual fee but the saved text never gives the amount.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-strata-elite": {
@@ -30780,6 +30948,7 @@
    ],
    "notes": "Annual fee amount missing from the saved text. Later copies only change trademark symbols.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-citi-strata-premier": {
@@ -30823,6 +30992,7 @@
    ],
    "notes": "Annual fee is never stated in the page text. Credit monitoring is first mentioned in 2025-10.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-costco-anywhere-visa-business-card": {
@@ -30870,6 +31040,7 @@
    ],
    "notes": "Annual fee is $0 only with an active Costco membership.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-costco-anywhere-visa-card": {
@@ -30918,6 +31089,7 @@
    ],
    "notes": "Annual fee is $0 only with an active Costco membership.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citi-home-depot-pro-xtra": {
@@ -30966,6 +31138,7 @@
    ],
    "notes": "Oct 2026 was a page redesign; the dropped perks may still exist.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citizens-amp": {
@@ -31012,6 +31185,7 @@
    ],
    "notes": "The September 2026 copy adds an unclear '$10 off your second monthly purchase' line, probably a new Mastercard partner offer whose name isn't in the saved text; not recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citizens-spring": {
@@ -31043,6 +31217,7 @@
    ],
    "notes": "Only two archived copies with very little benefit text; no earn rates stated. In 2026-12-08 the Instacart sentence was reworded to mention only $10 off the second monthly purchase; unclear whether the free-delivery months ended, so no new period was started.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citizens-summit": {
@@ -31115,6 +31290,7 @@
    ],
    "notes": "Dec 2026 copy dropped most footnotes and benefit lines; the Peacock and HealthLock removals may be page restructuring rather than real cuts. Peacock, Instacart and transit perks are Mastercard World benefits.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "citizens-summit-reserve": {
@@ -31219,6 +31395,7 @@
    ],
    "notes": "The 2026-12 copy lost nearly all fine print, so HealthLock and Soho Friends may simply be missing from the text rather than removed. A Global Entry/TSA disclaimer appears in 2026-01 but no such credit is described, so none is recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-american-express-card": {
@@ -31302,6 +31479,7 @@
    ],
    "notes": "Fee comes from embedded page data (feeLow/feeHigh), not readable sentences; from 2025-10 to 2026-10 it was a $0-$39 range, recorded as null.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-american-express-for-rebuilding-credit": {
@@ -31330,6 +31508,7 @@
    ],
    "notes": "Fee is $75 the first year, then $99 (billed monthly). No rate on other purchases is stated. The 2026-10 copy dropped most detail sentences but the overview still mentions cash back, Retail Protection and Amex Offers.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-omni-american-express": {
@@ -31357,6 +31536,7 @@
    ],
    "notes": "The 2026-10 copy dropped the detailed 2% sentence but the overview still states unlimited 2%.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-platinum-no-fee": {
@@ -31428,6 +31608,7 @@
    ],
    "notes": "The page never states a rate for purchases outside the listed categories. The first copies list no category earn rate; unclear if 2% existed before 2022-09.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-platinum-suite-visa": {
@@ -31489,6 +31670,7 @@
    ],
    "notes": "Annual fee never stated. From 2024-01 the page is titled Platinum Visa (later Platinum Rewards Visa) and also says unlimited 1% on eligible purchases, which may mean 1% on everything; the older category sentence was never removed, so the categories are kept. The page may now describe a successor card.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-platinum-visa-for-rebuilding-credit": {
@@ -31541,6 +31723,7 @@
    ],
    "notes": "Annual fee never stated. In the 2026-10 copy every earn sentence was removed with no replacement; this may be a page-capture problem, not a real change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-platinum-x5-visa": {
@@ -31603,6 +31786,7 @@
    ],
    "notes": "The $95 fee first shows in page data in 2024-04 (fee null before then). Renamed Platinum X5 Visa Signature in 2025-02. In the 2026-10 copy every earn sentence was removed with no replacement; this may be a page-capture problem, not a real change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-secured-card-visa": {
@@ -31640,6 +31824,7 @@
    ],
    "notes": "No annual fee is stated from 2024 on. The Nov 2026 copy lost all benefit text with nothing replacing it; may be a capture problem or the card being withdrawn.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-vegas-golden-knights-visa": {
@@ -31667,6 +31852,7 @@
    ],
    "notes": "Fee depends on credit and is first stated in Aug 2026: $0 (excellent), $39 (average), or $75 first year then $99 (rebuilding). Base rate on other purchases not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "creditone-wander-american-express": {
@@ -31759,6 +31945,7 @@
    ],
    "notes": "The 2026-04 change may be only a relabeling of the same rewards. The fee was never stated before 2026-08, so the $95 period marks when it was first shown, not necessarily a fee change. The 2026-11 copy removed most detail lines.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "discover-cash-back-chrome": {
@@ -31792,6 +31979,7 @@
    ],
    "notes": "Three copies, 2026-06 to 2026-10; the October copy carries Capital One terms but the same benefits. First-year Cashback Match treated as a welcome offer and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "discover-cash-back-it-card": {
@@ -31825,6 +32013,7 @@
    ],
    "notes": "Only three copies (2026-06 to 2026-10), all readable. The 1% base rate is first stated in the 2026-10 copy; the 2026-10 copy names CreditWise as the free monitoring benefit. First-year Cashback Match treated as a welcome offer and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "discover-cash-back-nhl-card": {
@@ -31880,6 +32069,7 @@
    ],
    "notes": "First-year Cashback Match treated as a welcome offer and left out. The October 2026 redesign dropped the explicit 5%/1% sentences but says the card has the same rewards as Discover it Cash Back, so the rates are kept. The fee is not stated after the redesign.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "discover-student-chrome-card": {
@@ -31911,6 +32101,7 @@
    ],
    "notes": "Oct 2026 copy adds Capital One fine print; benefits unchanged.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "discover-student-it-card": {
@@ -31943,6 +32134,7 @@
    ],
    "notes": "Quarterly cap amount not stated. The Oct 2026 redesign dropped the $0 fraud liability line and added Capital One fine print; not treated as a benefit change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "fifththird-fifth-third-cash-back": {
@@ -32060,6 +32252,7 @@
    ],
    "notes": "2026 Lyft/Peacock/Instacart items are Mastercard network offers that depend on the card's Mastercard tier, which the page doesn't state. The 2026-05 page rewrite dropped the benefits list; the protections may still exist. 2022 copies also mention a 3% international fee briefly (2022-04) that conflicts with the no-fee claim.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "fifththird-fifth-third-preferred-cash-back": {
@@ -32135,6 +32328,7 @@
    ],
    "notes": "The 2026-08 Lyft, Peacock and Instacart items are Mastercard network perks tied to card tier (World/World Elite/Legend); the page doesn't say which tier this card is. A $3/month Peacock credit for World Elite/Legend cards only is left out. The zero-liability line stops showing in 2026-08 along with the old benefits block.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "fifththird-secured-card": {
@@ -32156,6 +32350,7 @@
    ],
    "notes": "No rewards described. Card lock in the mobile app is mentioned 2023-08 to 2024-04 only; contactless appears briefly in 2023. Treated as features, not benefit changes.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "fifththird-truly-simple": {
@@ -32174,6 +32369,7 @@
    ],
    "notes": "Saved text contains only transaction fees; no annual fee, rewards or perks stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "fnbo-evergreen": {
@@ -32272,6 +32468,7 @@
    ],
    "notes": "The 2021 page calls it a Visa; from 2022 the QuickBooks perk is a Mastercard benefit. Little card text was saved; most diffs are navigation. Fee never stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "fnbo-secured-business-edition": {
@@ -32318,6 +32515,7 @@
    ],
    "notes": "Security deposit is 110% of the credit limit ($2,200-$110,000). Later diffs are navigation only.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "golden1-member-cash-rewards-plus": {
@@ -32360,6 +32558,7 @@
    ],
    "notes": "From the 2026-07-18 copy the page says warehouse clubs don't earn the 3% rate; treated as a clarified exclusion, not a new period.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "golden1-member-first": {
@@ -32380,6 +32579,7 @@
    ],
    "notes": "Most of the saved text is site navigation; the earn rates on the page (4%/3%/1%) belong to Golden 1's Member Cash Rewards+ card and are not recorded. The fee and foreign-fee lines come from a generic statement covering all Golden 1 cards.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "golden1-member-rate-advantage": {
@@ -32400,6 +32600,7 @@
    ],
    "notes": "Most of the saved text is site navigation; the earn rates on the page (4%/3%/1%) belong to Golden 1's Member Cash Rewards+ card and are not recorded. The fee and foreign-fee lines come from a generic statement covering all Golden 1 cards.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "huntington-cash-back-card": {
@@ -32449,6 +32650,7 @@
    ],
    "notes": "The 2025-10 change came with a page redesign; the new perks may have existed earlier and authorized users may still be allowed.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "huntington-osu": {
@@ -32491,6 +32693,7 @@
    ],
    "notes": "The 2026-04 redesign dropped every benefit sentence; the new page only says you decide what fits you, so the old benefits may continue. $100 bonus lines are new-account offers, left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "huntington-secured": {
@@ -32522,6 +32725,7 @@
    ],
    "notes": "No annual fee first stated 2024-07; assumed from the start. Free FICO score is listed only 2024-07 to 2025-09; Airport Concierge drops out 2025-09 and returns 2025-12. Treated as page redesigns, not benefit changes.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "huntington-voice-low-rate": {
@@ -32555,6 +32759,7 @@
    ],
    "notes": "The $100 statement credits that came and went (2023, 2024) are new-account offers and are left out. The 2025-10 page redesign removed the fee/foreign-fee sentence; they may still apply.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "huntington-voice-rewards": {
@@ -32609,6 +32814,7 @@
    ],
    "notes": "From 2025-10-06 the page stops saying there is no annual fee; fee set to null since not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "keybank-key-cashback": {
@@ -32664,6 +32870,7 @@
    ],
    "notes": "No copies between 2023-04-20 and 2025-07-20, so the change date is somewhere in that gap. Fee stated $0 only in the 2022 FAQ; not contradicted later. 3% foreign transaction fee throughout.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "keybank-key-secured": {
@@ -32685,6 +32892,7 @@
    ],
    "notes": "No rewards; the 'up to 2% cash back' line (removed 2023) refers to other KeyBank cards. The twice-yearly review sentence was removed in Jul 2025 but the page still discusses upgrading. 3% foreign transaction fee stated from 2025. Fee never stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "keybank-keybank-latitude-mastercard": {
@@ -32705,6 +32913,7 @@
    ],
    "notes": "The page's 'up to 2% cash back' lines look like a cross-sell for other KeyBank cards, so no earn rate is recorded. 3% foreign transaction fee. Little card-specific text was saved.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "mtb-card-with-rewards": {
@@ -32725,6 +32934,7 @@
    ],
    "notes": "Only one archived copy with a single benefit sentence; fee and earn rates not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "mtb-signature-card": {
@@ -32745,6 +32955,7 @@
    ],
    "notes": "Page text is very brief: no fee or earn rates stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "navyfederal-cash-rewards": {
@@ -32832,6 +33043,7 @@
    ],
    "notes": "Early copies only mention the $49 fee of a different card (Flagship Rewards); the cashRewards fee is not stated until 2026-11. From 2025 the page covers both cashRewards (1.5%) and cashRewards Plus (2%, assigned by credit limit from 2025-04). One-time Walmart+ credits were part of sign-up offers and are not recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "navyfederal-cash-rewards-secured": {
@@ -32859,6 +33071,7 @@
    ],
    "notes": "First copy announced that from April 2, 2025 the card is renamed cashRewards Secured and earns 1% cash back; the rewards before that date aren't described. The $49 fee mentioned belongs to a different card (Flagship Rewards).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "navyfederal-flagship-premier-visa-signature": {
@@ -32905,6 +33118,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "navyfederal-go-rewards": {
@@ -33001,6 +33215,7 @@
    ],
    "notes": "This card's annual fee is never stated; the $49 fee on the page is for a different card (Flagship Rewards). No-cap and no-expiration perks are first stated in 2024-11. Member Deals is a portal for all Navy Federal cards.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "navyfederal-more-rewards": {
@@ -33131,6 +33346,7 @@
    ],
    "notes": "The $49 fee in early copies belongs to a different card (Visa Signature Flagship Rewards). This card's fee is first stated as none in Aug 2025. The perks in 2024-09 may have existed earlier but were not in the captured text. The one-time Walmart+ credit is tied to new accounts and treated as a welcome offer.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "navyfederal-platinum": {
@@ -33149,6 +33365,7 @@
    ],
    "notes": "The archived text never describes this card's benefits; it only mentions the $49 fee of a different card (Flagship Rewards) and site navigation. No benefit history could be built.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-amtrak-guest-rewards-preferred-mastercard": {
@@ -33180,6 +33397,7 @@
    ],
    "notes": "The page shows both the $99 Preferred card and the no-fee Amtrak Guest Rewards Mastercard; benefits listed under the Preferred card recorded. No earn rates are stated. The 2026-07 copy lost all card benefit text, which returned unchanged in 2026-10, so treated as a gap.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-apple-card": {
@@ -33514,6 +33732,7 @@
    ],
    "notes": "Annual fee never stated in the archived text. 5% back on Apple purchases for new cardholders in Jan 2022 treated as a sign-up offer. A short-lived Walgreens 3% with the physical card (through June 30, 2020) had already ended when seen and is left out. Apple Upgrade iPhone leasing (2026-10) is a separate lease product, not counted.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-discover-it-secured-credit-card": {
@@ -33595,6 +33814,7 @@
    ],
    "notes": "First-year Cashback Match treated as a new-cardmember offer and left out. The Jul 2026 copy lost most benefit text (capture gap, not recorded as a change). Oct 2026 restates only the 1% rate with 'plus... all other purchases', so the 2% quarterly category is carried forward but not restated. 'No annual fee' line absent from Jul 2026; kept at 0.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-fidelity-rewards-visa-signature-card": {
@@ -33644,6 +33864,7 @@
    ],
    "notes": "Page also lists a 1% foreign transaction fee (2018-2022). Archive ends 2023-04.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-gemini-credit-card": {
@@ -34009,6 +34230,7 @@
    ],
    "notes": "The 2023 10% and 2024 4% gas offers were limited to a year, likely for new cardholders. Security/metal-card text dropped in 2025-01 may be layout. Card editions (Bitcoin, XRP, Solana) appear 2025-10 onward with the same benefits.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-onepay-cashrewards-card": {
@@ -34045,6 +34267,7 @@
    ],
    "notes": "Only two copies (2026-07 and 2026-10). The 3% on all other purchases for the first 90 days (2026-10) is a welcome offer and left out. Cash back is paid as OnePay points.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-paypal-cashback-mastercard": {
@@ -34102,6 +34325,7 @@
    ],
    "notes": "No annual fee is first stated in the 2024-04-02 copy (fee null before then). Identity theft protection mention dropped in the 2024-04 redesign; unclear if the perk ended.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-qatar-airways-privilege-club-visa-infinite-99": {
@@ -34280,6 +34504,7 @@
    ],
    "notes": "Page covers two cards: the $99 Visa Signature (recorded here, matching the $99 in the card name) and the $499 Visa Infinite (5x Qatar, Gold status, oneworld Sapphire). The page calls the $99 card 'Signature', not 'Infinite'. Lounge passes and booking-fee waiver fine print is not clearly tied to one card. The 12% flight discount is a promo code re-dated each copy; not treated as a change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-robinhood-gold-card": {
@@ -34334,6 +34559,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-state-farm-good-neighbor-visa": {
@@ -34352,6 +34578,7 @@
    ],
    "notes": "The saved text states only the $0 fee and transaction fees; no rewards or perks are described.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-state-farm-premier-cash-rewards-visa-signature": {
@@ -34412,6 +34639,7 @@
    ],
    "notes": "First-year cash back match (up to $300) treated as a welcome offer and left out. Card charges a 3% foreign transaction fee.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-tap-miles-go-american-express-card": {
@@ -34481,6 +34709,7 @@
    ],
    "notes": "Card issued through Cardless. The 15,000 extra Status Miles line in the first copy reads like a sign-up offer and is left out. Fee not stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-target-circle-card": {
@@ -34563,6 +34792,7 @@
    ],
    "notes": "Page covers the credit, debit and reloadable versions of the Target Circle Card together; earn rates outside Target apply to the credit card only.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-venmo-credit-card": {
@@ -34756,6 +34986,7 @@
    ],
    "notes": "2021-07 page advertised double cash back through 12/31/2021 for those applying by 7/31/2021; treated as a sign-up offer and not recorded. In 2026-10, the extra 1% for split transactions may apply beyond dining and entertainment; the text is unclear.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "partner-verizon-visa-card": {
@@ -34905,6 +35136,7 @@
    ],
    "notes": "Copies from 2020-10 to 2021-04 held only site navigation, no card benefit text; benefits assumed unchanged. Up to $100 bill credit over first 24 months (2021-2022) treated as a new-account offer and left out. 0% accessory financing ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "penfed-defender-rewards-visa": {
@@ -34943,6 +35175,7 @@
    ],
    "notes": "One line also mentions earning more on groceries, dining and streaming, which conflicts with the stated categories; not recorded.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "penfed-gold-visa": {
@@ -34961,6 +35194,7 @@
    ],
    "notes": "Only the $0 annual fee is stated; the $100 credit is a one-time new-account offer and is left out. No rewards described.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "penfed-pathfinder-rewards-visa": {
@@ -35098,6 +35332,7 @@
    ],
    "notes": "Most point multipliers on this page lost their numbers in the archive (e.g. 'points on travel, on all dining'), so totals and the base rate are unknown. Fee is $95 in 2021-2023; from Apr 2023 the number is blank and from mid-2024 no fee line appears, so $95 is carried forward as uncertain. Honors Advantage fee-waiver text disappears Oct 2026.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "penfed-platinum-rewards-visa": {
@@ -35158,6 +35393,7 @@
    ],
    "notes": "Page mixes in text about a PenFed cash back card from 2024 on; ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "penfed-power-cash-rewards-visa": {
@@ -35239,6 +35475,7 @@
    ],
    "notes": "Standard (non-checking) cash back rate is never stated until 2026-07-13; from 2024-07 to 2026-07 the page gives no rate. Visa Signature benefits are only linked after 2024-04.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "pnc-pnc-cash-rewards-visa": {
@@ -35316,6 +35553,7 @@
    ],
    "notes": "First-year double cash back (Oct-Dec 2022) treated as a sign-up offer and left out. Redemption terms first appear in late 2022 but are assumed program features, not a change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "pnc-pnc-cash-unlimited-visa": {
@@ -35365,6 +35603,7 @@
    ],
    "notes": "Cell phone protection appeared only in a fine-print block in the first copy and may cover PNC Visa cards generally; its removal could be a fine-print edit rather than a benefit change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "pnc-pnc-secured": {
@@ -35383,6 +35622,7 @@
    ],
    "notes": "Only the $0 annual fee is stated; no rewards or perks described.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "regions-cash-rewards": {
@@ -35429,6 +35669,7 @@
    ],
    "notes": "Regions Offers is first mentioned in 2023-03. The no-foreign-fee item left the at-a-glance row in 2023-05 (replaced by a bonus-offer item), so it's treated as ended, but the page may just have stopped mentioning it.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "regions-explore": {
@@ -35465,6 +35706,7 @@
    ],
    "notes": "Regions Offers is first mentioned in 2023-03. The no-foreign-fee item was swapped out of the at-a-glance row in 2023-05, so it's treated as ended, but the page may just have stopped mentioning it.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "regions-life": {
@@ -35495,6 +35737,7 @@
    ],
    "notes": "No annual fee is stated only in the 2020-2023 copies; no later copy contradicts it. The card has no rewards; the page is mostly intro-APR text.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "regions-prestige": {
@@ -35619,6 +35862,7 @@
    ],
    "notes": "Earliest copies state no benefits. The tiered rates are labeled a 'special offer for new Prestige cards' but read as ongoing earn rates, not a sign-up bonus. Points vs % change in 2023 may be presentation only.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "synchronymc-car-care-cardholder": {
@@ -35641,6 +35885,7 @@
    ],
    "notes": "No ongoing earn rates. Promotional no-interest financing (6 months on $199+) treated as a financing term and left out.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "synchronymc-home-synchrony-home": {
@@ -35663,6 +35908,7 @@
    ],
    "notes": "Archived text is a single short benefits line; no earn rates or financing terms are captured.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "synchronymc-luxury-cardholder": {
@@ -35685,6 +35931,7 @@
    ],
    "notes": "Generic Synchrony luxury-retailer card page; no rewards described.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "td-business-solutions": {
@@ -35802,6 +36049,7 @@
    ],
    "notes": "Annual fee never stated. The earn text after 2023-10 disappears until 2025-07, so the 2021 structure may not have lasted to 2025. From 2025 the page appears to describe more than one TD Business Solutions variant (a flat 2% card and an up-to-3% custom card), so 2025-2026 periods may be mixing products.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "td-cash-card": {
@@ -35893,6 +36141,7 @@
    ],
    "notes": "The first copy only spells out the 1% rate; the 3% dining / 2% grocery lines are first captured 2019-04-29 but the first copy already refers to three ways to earn and the grocery footnote. Fee not stated before 2023-05. 5% gas/grocery for 6 months were new-account offers and were ignored.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "td-double-up": {
@@ -35935,6 +36184,7 @@
    ],
    "notes": "From 2026-02 the page also mentions choosing 3% and 2% spend categories and 'up to 3% custom cash back', which appears to promote a different TD card; the Double Up's own 2% text remains, so not recorded as a change.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "td-first-class-card": {
@@ -35966,6 +36216,7 @@
    ],
    "notes": "The 1X base rate is stated from Apr 2019. From Feb 2026 the page also shows 'choose your 3% and 2% categories, 1% else' and later 'up to 3% custom cash back' text that seems to belong to another TD card or a cross-sell; the First Class 3X/1X text was never removed, so it is not recorded as a change. Fee never stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "td-secured": {
@@ -36072,6 +36323,7 @@
    ],
    "notes": "Annual fee not stated until May 2026 ($29); unclear whether that is new or just newly shown. Graduation-to-unsecured wording disappears in Oct 2020 and is not carried after 2024. The 2025 copies mention five spend categories to choose from.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "truist-enjoy-beyond": {
@@ -36159,6 +36411,7 @@
    ],
    "notes": "The $95 fee is first stated in 2025-01; assumed the same earlier. The loyalty bonus and wealth-client fee waiver may have existed before 2025 but were not on the page.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "truist-enjoy-cash": {
@@ -36268,6 +36521,7 @@
    ],
    "notes": "No annual fee is stated from 2025-01 on; assumed the same earlier. The loyalty bonus sentence drops out of the page 2022-10 to 2025-01, treated as a gap in the text rather than a removal.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "truist-enjoy-cash-secured": {
@@ -36362,6 +36616,7 @@
    ],
    "notes": "Loyalty cash bonus sentence missing 2022-10 to 2024-11; treated as continuous. Security deposit wording dropped in 2024-11 copy; unclear whether card is still secured.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "truist-enjoy-travel": {
@@ -36428,6 +36683,7 @@
    ],
    "notes": "Annual fee not stated before 2025. The loyalty travel bonus sentence vanished from 2022-10 to 2025-01 and returned; treated as continuous. 2025 fine print clarifies car rentals not mentioned in the exclusion text; 2x on car rentals presumed still present from headline.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "truist-future": {
@@ -36458,6 +36714,7 @@
    ],
    "notes": "Truist Deals text may have been a site-wide section rather than a card benefit. No rewards described for this card.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-altitude-connect-visa-signature": {
@@ -36761,6 +37018,7 @@
    ],
    "notes": "Fee and gas-cap changes took effect 9/9/2024 per the text; period starts at the first copy after that. First-year $0 fee before then was an intro offer. From 2026-04 the page lists lounge access and TSA PreCheck only in general terms; kept as before. No-foreign-fee perk may have existed earlier but was first stated 2022-07.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-altitude-go-secured-visa": {
@@ -36872,6 +37130,7 @@
    ],
    "notes": "The $2,000 quarterly cap was announced in the 2025-01 copy to take effect April 14, 2025. Grocery delivery isn't named after the 2024-10 redesign. The streaming credit is described as $15 per 12-month period.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-altitude-go-visa-signature": {
@@ -37051,6 +37310,7 @@
    ],
    "notes": "Foreign transaction fee only appears in the fee table (0% from 2022-07, 3% from 2024-10); fee table disappears 2025-01. The $0 annual fee line disappears in 2026-07 with nothing replacing it; fee kept at 0.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-bank-smartly-visa-signature": {
@@ -37195,6 +37455,7 @@
    ],
    "notes": "The 2024-09 copy was a 'coming soon' page; $0 fee first stated 2025-01 and assumed for it.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-business-business-altitude-connect": {
@@ -37243,6 +37504,7 @@
    ],
    "notes": "Annual fee after the first year is blank on every copy ('$ per year'), so fee is null. Lounge network count grew from 1,600 to 1,800 in 2026-07 (wording only).",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-business-business-essentials": {
@@ -37278,6 +37540,7 @@
     }
    ],
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-business-business-essentials-plus": {
@@ -37317,6 +37580,7 @@
    ],
    "notes": "Only one archived copy.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-business-business-shield": {
@@ -37349,6 +37613,7 @@
    ],
    "notes": "No base earn rate is stated.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-business-business-triple-cash-back": {
@@ -37429,6 +37694,7 @@
    ],
    "notes": "Change announced on the 2025-01-05 copy as effective 2025-04-14. Software credit is per 12-month period.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-cash-plus-secured-visa": {
@@ -37525,6 +37791,7 @@
    ],
    "notes": "Copies 2022-02-06 to 2022-07-20 drop and restore lines (5% categories missing, then the travel 5% missing) - treated as page glitches, since the full list returns in 2022-10. Fee stated $0 in the opening line throughout.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-cash-plus-visa-signature": {
@@ -37725,6 +37992,7 @@
    ],
    "notes": "Page includes a comparison table with Discover it and Chase Freedom (ignored). Annual fee $0 stated through 2026-04; not contradicted after. Shopping portal renamed Earn Mall → Shopping Deals → cash-back deals; treated as the same perk.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-secured-visa": {
@@ -37771,6 +38039,7 @@
    ],
    "notes": "The credit-score sentence was reworded in 2020-11; treated as continuing. Bureau reporting and deposit-return lines appear from 2021-10 and are folded into the 2021 period.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   },
   "usbank-shield-visa": {
@@ -37830,6 +38099,7 @@
    ],
    "notes": "Base earn rate not stated. The $20 credit headline disappeared in Jul 2026 but its fine print stayed, so it is kept. Booking portal renamed from Rewards Center to Travel Center in Oct 2025.",
    "readBy": "Claude (Claude Code session)",
+   "updated": "2026-12-22",
    "reviewed": false
   }
  },

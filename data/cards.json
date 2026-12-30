@@ -743,7 +743,10 @@
       "annualFee": null,
       "earn": [],
       "credits": [],
-      "perks": []
+      "perks": [],
+      "checked": "2026-12-30",
+      "reviewed": false,
+      "extractedBy": "Claude (Claude Code session)"
     },
     {
       "id": "capone-venture-x",
@@ -1163,7 +1166,10 @@
       "perks": [],
       "gaps": [
         "This quarter's categories aren't on the card page (they're on Discover's separate cashback calendar)."
-      ]
+      ],
+      "checked": "2026-12-30",
+      "reviewed": false,
+      "extractedBy": "Claude (Claude Code session)"
     },
     {
       "id": "bilt-blue",

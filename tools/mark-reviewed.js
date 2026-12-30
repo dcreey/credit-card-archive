@@ -18,9 +18,9 @@ for (const c of db.cards) {
   const h = hByUrl[c.url.replace(/\/$/, '')];
   if (!h || !h.textHash) { if (!baseline) console.log(`${c.id}: no successful read of its page yet; not marked`); continue; }
   c.sourceHash = h.textHash;
-  c.reviewed = true;
-  if (!baseline) c.checked = today;
-  else c.checked = c.checked || db.checked;
+  if (!baseline) c.reviewed = true;
+  // --baseline only ties the details to the page's text; no person looked, so it never adds a date or a name.
+  if (!baseline) { c.checked = today; c.checkedBy = 'person'; } else if (!c.checked) c.checked = null;
   n++;
 }
 fs.writeFileSync(file, JSON.stringify(db, null, 2) + '\n');

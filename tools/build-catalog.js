@@ -82,11 +82,22 @@ const prev = fs.existsSync(path.join(root, 'data', 'catalog.json')) ? JSON.parse
 const prevByUrl = Object.fromEntries(prev.cards.map((c) => [c.url, c]));
 const detailed = new Set(JSON.parse(fs.readFileSync(path.join(root, 'data', 'cards.json'), 'utf8')).cards.map((c) => c.url.replace(/\/$/, '')));
 
+// lastSeen is the day a card was really seen: the day its bank's list was read, or, for a card sold on a partner's
+// own site, the day its page last loaded. A list that failed to load keeps the earlier date.
+const readData = (f, none) => { const p = path.join(root, 'data', f); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : none; };
+const listings = readData('listings.json', { issuers: {} }).issuers;
+const health = readData('health.json', { cards: {} }).cards;
+const seenOn = (issuer, old) => {
+  const l = listings[issuer];
+  const d = !l ? null : l.status === 'ok' ? l.checked.slice(0, 10) : (old || {}).lastSeen;
+  return d ? { lastSeen: d } : {};
+};
+
 const cards = [];
 const perIssuer = {};
 // Cards named on a listing page without their own link (Bilt's three cards share one page).
 for (const [issuer, fix] of Object.entries(FIX)) for (const a of fix.add || []) {
-  cards.push({ id: issuer + '-' + a.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-card-?$|-$/g, ''), issuer: ISSUER_NAMES[issuer], name: a.name, url: a.url, business: false, status: 'listed', firstSeen: (prevByUrl[a.url] || {}).firstSeen || today, lastSeen: today, details: detailed.has(a.url) });
+  cards.push({ id: issuer + '-' + a.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-card-?$|-$/g, ''), issuer: ISSUER_NAMES[issuer], name: a.name, url: a.url, business: false, status: 'listed', firstSeen: (prevByUrl[a.url] || {}).firstSeen || today, ...seenOn(issuer, prevByUrl[a.url]), details: detailed.has(a.url) });
   perIssuer[issuer] = (perIssuer[issuer] || 0) + 1;
 }
 for (const file of fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f)).sort()) {
@@ -108,7 +119,7 @@ for (const file of fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f)
     cards.push({
       id, issuer: ISSUER_NAMES[issuer] || issuer, name, url,
       business: /business|small-business|\/ink\//i.test(url) || /business/i.test(name),
-      status: 'listed', firstSeen: old ? old.firstSeen : today, lastSeen: today,
+      status: 'listed', firstSeen: old ? old.firstSeen : today, ...seenOn(issuer, old),
       details: detailed.has(url),
       ...(fix.program ? { program: true } : {}),
       ...(fix.storeOnly ? { storeOnly: true } : {}),
@@ -119,7 +130,9 @@ for (const file of fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f)
 // Cards sold on a partner's own site; each page was checked by tools/check-singles.js.
 const singles = JSON.parse(fs.readFileSync(path.join(__dirname, 'singles.json'), 'utf8'));
 for (const c of singles.cards) {
-  cards.push({ id: 'partner-' + c.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, ''), issuer: c.issuer, name: c.name, url: c.url, business: false, status: 'listed', source: "card's own page", firstSeen: (prevByUrl[c.url] || {}).firstSeen || today, lastSeen: today, details: detailed.has(c.url), ...(c.storeOnly ? { storeOnly: true } : {}) });
+  const id = 'partner-' + c.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
+  const loaded = (health[id] || {}).lastOk;
+  cards.push({ id, issuer: c.issuer, name: c.name, url: c.url, business: false, status: 'listed', source: "card's own page", firstSeen: (prevByUrl[c.url] || {}).firstSeen || today, ...(loaded ? { lastSeen: loaded.slice(0, 10) } : {}), details: detailed.has(c.url), ...(c.storeOnly ? { storeOnly: true } : {}) });
   perIssuer.partner = (perIssuer.partner || 0) + 1;
 }
 // Cards known to have closed to new applicants recently, with where that was reported.
