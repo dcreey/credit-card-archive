@@ -8,7 +8,7 @@ module.exports = [
   js.configs.recommended,
   // Leaving out a field by destructuring ({ archive, ...rest }) is intended.
   { rules: { 'no-unused-vars': ['error', { ignoreRestSiblings: true }] } },
-  { files: ['tools/**/*.js', 'eslint.config.js'], languageOptions: { sourceType: 'commonjs', globals: globals.node } },
+  { files: ['tools/**/*.js', 'test/**/*.js', 'eslint.config.js'], languageOptions: { sourceType: 'commonjs', globals: globals.node } },
   {
     files: ['common.js', '**/*.html'],
     plugins: { html },

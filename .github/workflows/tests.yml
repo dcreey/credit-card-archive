@@ -1,0 +1,33 @@
+# Unit tests (test/, Node's own test runner) and the site build, on every pull request and every push to main.
+# Read-only, no secrets and nothing to install, so it is safe on pull requests from forks.
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (v6.0.3+ needed: this repository uses SHA-256 commit IDs)
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          package-manager-cache: false   # no shared cache between jobs
+      - name: Tests
+        run: npm test
+      - name: Build
+        run: sh build.sh && test -f dist/index.html && test -f dist/data/cards.json
