@@ -9,66 +9,53 @@
 <body>
 <nav><div class="wrap">
   <a class="brand" href="./">Card Wallet</a>
-  <div class="links">
-  <a href="./">Wallet</a>
-  <a href="history.html">History</a>
-  <a href="coverage.html">Coverage</a>
-  <a href="status.html" aria-current="page">Status</a>
-  <a href="https://github.com/dcreey/credit-card-archive">GitHub</a>
-  </div>
+  <div class="links"><a href="./">Wallet</a><a href="history.html">History</a><a href="coverage.html">Coverage</a><a href="status.html" aria-current="page">Status</a><a href="https://github.com/dcreey/credit-card-archive">GitHub</a></div>
 </div></nav>
-
 <main class="wrap">
   <section class="hero">
     <h1>Page status</h1>
     <p class="lede">Every listed card's official page, and each bank's list of cards, is re-read once a week. If a page stops loading, moves, or blocks us, the card is flagged here and in the wallet, and its last good details stay up with the date they were checked. If a page's benefits change, the card is flagged until its details are read again.</p>
   </section>
-
   <h2>Last weekly read</h2>
   <p id="runsum" class="totals"></p>
-
   <h2>Cards that need attention</h2>
   <div class="scroll"><table id="problems"></table></div>
-
   <h2>Fee changes over the years</h2>
   <p class="muted">From the Internet Archive's copies of each card's page, about one a quarter. Only the dates and fees are kept here; the links open the archived pages.</p>
   <p class="totals" id="histsum"></p>
   <div class="scroll"><table id="changes"></table></div>
 </main>
-<footer><div class="wrap">
-  Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. Missing a card, or found a mistake? <a href="https://github.com/dcreey/credit-card-archive/issues/new/choose">Tell us</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.
-</div></footer>
+<footer><div class="wrap">Not financial advice. No affiliate links, no ads, no tracking. Open source: <a href="https://github.com/dcreey/credit-card-archive">code and data</a>. Missing a card, or found a mistake? <a href="https://github.com/dcreey/credit-card-archive/issues/new/choose">Tell us</a>. A <a href="https://usefulailab.org">Useful AI Lab</a> project.</div></footer>
 <script src="common.js"></script>
 <script>
 (async function () {
-  const { $, esc, day, pageState } = CW;
+  const { $, esc, money, day, pageState } = CW;
   const { health, listings, history, all } = await CW.load();
   const r = health.run;
   if (!r) { $('#runsum').textContent = 'No check has run yet.'; return; }
-  const lf = Object.entries(listings.issuers || {}).filter(([, v]) => v.status !== 'ok');
+  const issuers = listings.issuers || {}, lf = Object.entries(issuers).filter(([, v]) => v.status !== 'ok');
   $('#runsum').innerHTML = [
     `${day(r.date)}, from ${r.from}: ${r.ok} of ${r.pages} card pages read (${r.plain} with a plain request, ${r.chrome} with headless Chrome)`,
     `Not read: ${r.blocked} blocked, ${r.gone} gone, ${r.degraded} loaded without the card's terms, ${r.error} other errors`,
     `Details waiting for a re-read after the page changed: ${r.stale}`,
-    !Object.keys(listings.issuers || {}).length ? "Banks' card lists: not re-checked by the weekly job yet" : lf.length ? `Banks' card lists that failed to load (previous list kept): ${lf.map(([k, v]) => k + ' (' + v.note + ')').join('; ')}` : `Banks' card lists: all ${Object.keys(listings.issuers).length} loaded`,
+    !Object.keys(issuers).length ? "Banks' card lists: not re-checked by the weekly job yet" : lf.length ? `Banks' card lists that failed to load (previous list kept): ${lf.map(([k, v]) => k + ' (' + v.note + ')').join('; ')}` : `Banks' card lists: all ${Object.keys(issuers).length} loaded`,
   ].map(esc).join('<br>');
 
   const probs = all.filter((k) => { const h = health.cards[k.id]; return k.status === 'listed' && h && (h.status !== 'ok' || (k.detail && h.detailsStale)); })
     .sort((a, b) => (health.cards[b.id].failStreak || 0) - (health.cards[a.id].failStreak || 0));
   $('#problems').innerHTML = probs.length ? '<tr><th>Card</th><th>State</th><th>Since</th><th>Failed checks in a row</th><th>What happened</th></tr>' + probs.map((k) => {
     const h = health.cards[k.id];
-    return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a><div class="note">Page last tried ${day(h.checked)}</div></td><td><span class="pill bad">${h.status !== 'ok' ? h.status : 'changed'}</span></td><td class="n">${h.status !== 'ok' ? day(h.since) : h.changed || ''}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(health, k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
+    return `<tr><td><a href="${esc(k.url)}" rel="noopener">${esc(k.issuer)} ${esc(k.name)}</a><div class="note">Page last tried ${day(h.checked)}</div></td><td><span class="pill bad">${esc(h.status !== 'ok' ? h.status : 'changed')}</span></td><td class="n">${esc(h.status !== 'ok' ? day(h.since) : h.changed || '')}</td><td class="n">${h.failStreak || ''}</td><td class="note">${esc(pageState(health, k).filter((x) => x.warn).map((x) => x.text).join(' '))}</td></tr>`;
   }).join('') : '<tr><td class="note">Every listed card\'s page loaded on the last check, and no details are out of date.</td></tr>';
 
-  // Fee history per card, from the Internet Archive.
   const H = history.cards || {};
-  const withHist = all.filter((k) => k.status === 'listed' && (H[k.id] || {}).versions && H[k.id].versions.length);
+  const withHist = all.filter((k) => k.status === 'listed' && H[k.id]?.versions?.length);
   const feeChanged = withHist.filter((k) => H[k.id].versions.filter((v) => v.fee != null).length > 1)
-    .sort((a, b) => (H[a.id].versions.at(-1).from < H[b.id].versions.at(-1).from ? 1 : -1));
-  $('#histsum').textContent = withHist.length ? `${withHist.length} cards traced so far (updated ${history.updated}); ${feeChanged.length} changed their annual fee.` : 'Not traced yet.';
+    .sort((a, b) => H[b.id].versions.at(-1).from.localeCompare(H[a.id].versions.at(-1).from));
+  $('#histsum').textContent = withHist.length ? `${withHist.length} cards traced so far${history.updated ? ` (updated ${history.updated})` : ''}; ${feeChanged.length} changed their annual fee.` : 'Not traced yet.';
   $('#changes').innerHTML = feeChanged.length ? '<tr><th>Card</th><th>Annual fee over time</th><th>Archived pages</th></tr>' + feeChanged.map((k) => {
-    const v = H[k.id].versions.filter((x) => x.fee != null);
-    return `<tr><td>${esc(k.issuer)} ${esc(k.name)}<div class="note">${H[k.id].checked ? 'Updated ' + esc(H[k.id].checked) : 'Not checked yet'}</div></td><td class="n">${v.map((x) => `$${x.fee} <span class="note">${x.from.slice(0, 7)}</span>`).join(' → ')}</td><td><a href="https://web.archive.org/web/*/${esc(H[k.id].url)}" rel="noopener">all copies</a></td></tr>`;
+    const h = H[k.id], v = h.versions.filter((x) => x.fee != null);
+    return `<tr><td>${esc(k.issuer)} ${esc(k.name)}<div class="note">${h.checked ? 'Updated ' + esc(h.checked) : 'Not checked yet'}</div></td><td class="n">${v.map((x) => `${money(x.fee)} <span class="note">${esc(x.from.slice(0, 7))}</span>`).join(' → ')}</td><td><a href="https://web.archive.org/web/*/${esc(h.url)}" rel="noopener">all copies</a></td></tr>`;
   }).join('') : '<tr><td class="note">No fee changes found yet.</td></tr>';
 })();
 </script>

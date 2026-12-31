@@ -2,7 +2,7 @@
 
 > Fees, earn rates, statement credits and perks of US credit cards, read from each issuer's public page and re-checked every week. Free to use; no login, no tracking.
 
-Card Benefits is part of the [Useful AI Lab](https://usefulailab.org): free and open source, no ads or tracking. Its page on the lab's site: https://usefulailab.org/projects/card-benefits. Source: https://github.com/dcreey/credit-cards. Sitemap: https://wallet.usefulailab.org/sitemap.xml
+Card Benefits is part of the [Useful AI Lab](https://usefulailab.org): free and open source, no ads or tracking. Its page on the lab's site: https://usefulailab.org/projects/card-benefits. Source: https://github.com/dcreey/credit-card-archive. Sitemap: https://wallet.usefulailab.org/sitemap.xml
 
 ## Pages
 
